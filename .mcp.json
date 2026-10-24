@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "brahhm-studio": {
+      "command": "C:/Users/arpit/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+      "args": [
+        "D:/NITRO 4 BACKUP/IMPORTANT WORK/brahhm-content-studio/research/mcp_server.py"
+      ],
+      "description": "Python FastMCP server: SQLite access to studio_intelligence.db, DuckDuckGo web search, HTML product-page scraping, and the Apify Pinterest reference scraper."
+    }
+  }
+}

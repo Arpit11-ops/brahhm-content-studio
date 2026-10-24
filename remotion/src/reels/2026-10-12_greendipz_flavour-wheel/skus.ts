@@ -1,0 +1,78 @@
+import {BRAND, Sku} from './theme';
+
+// Every name and use line traces to the live biomart.in product page
+// (Protocol 3 audit, 2026-10-12). Pack ratios are width / height of the cut-outs.
+export const SKUS: Sku[] = [
+  {
+    key: 'ketchup',
+    pack: 'ketchup.png',
+    packH: 700,
+    packRatio: 590 / 1728,
+    name: 'TANGY TOMATO',
+    nameSize: 100,
+    use: 'Burgers · fries · sandwiches',
+    world: {bg: BRAND.green, band: '#168A0B', disc: '#FFD23F', title: '#FFE45C'},
+    ing: [
+      {src: 'ketchup-1.png', x: 110, y: 365, size: 150, rot: -10, from: [-520, -380]},
+      {src: 'ketchup-3.png', x: 945, y: 380, size: 100, rot: 15, from: [460, -420]},
+      {src: 'ketchup-2.png', x: 215, y: 985, size: 130, rot: -24, from: [-640, 40]},
+      {src: 'ketchup-6.png', x: 720, y: 690, size: 92, rot: -38, from: [380, -360]},
+      {src: 'ketchup-4.png', x: 935, y: 900, size: 112, rot: 8, from: [620, 0], front: true},
+      {src: 'ketchup-5.png', x: 945, y: 1170, size: 150, rot: 32, from: [520, 420], front: true},
+    ],
+  },
+  {
+    key: 'salsa',
+    pack: 'salsa.png',
+    packH: 510,
+    packRatio: 1358 / 1697,
+    name: 'ZESTY SALSA',
+    nameSize: 104,
+    use: 'Nachos · tacos · wraps',
+    world: {bg: '#F7C531', band: '#E8A912', disc: '#FFE58A', title: '#B5520E'},
+    ing: [
+      {src: 'salsa-3.png', x: 125, y: 400, size: 165, rot: -8, from: [-520, -380]},
+      {src: 'salsa-2.png', x: 955, y: 400, size: 105, rot: 35, from: [460, -420]},
+      {src: 'salsa-1.png', x: 215, y: 985, size: 120, rot: -18, from: [-640, 40]},
+      {src: 'salsa-4.png', x: 745, y: 670, size: 125, rot: 10, from: [380, -360]},
+      {src: 'salsa-5.png', x: 945, y: 905, size: 125, rot: 6, from: [620, 0], front: true},
+      {src: 'salsa-6.png', x: 945, y: 1175, size: 115, rot: 22, from: [520, 420], front: true},
+    ],
+  },
+  {
+    key: 'roganjosh',
+    pack: 'roganjosh.png',
+    packH: 640,
+    packRatio: 684 / 1626,
+    name: 'MUGHLAI ROGAN JOSH',
+    nameSize: 80,
+    use: 'Lamb · chicken · veggies',
+    world: {bg: '#EE7A1E', band: '#D2600E', disc: '#FFC94A', title: '#FFE07A'},
+    ing: [
+      {src: 'roganjosh-3.png', x: 130, y: 400, size: 150, rot: -10, from: [-520, -380]},
+      {src: 'roganjosh-1.png', x: 955, y: 395, size: 85, rot: 40, from: [460, -420]},
+      {src: 'roganjosh-2.png', x: 215, y: 985, size: 115, rot: -30, from: [-640, 40]},
+      {src: 'roganjosh-5.png', x: 735, y: 680, size: 85, rot: -20, from: [380, -360]},
+      {src: 'roganjosh-4.png', x: 935, y: 925, size: 175, rot: 70, from: [620, 0], front: true},
+      {src: 'roganjosh-6.png', x: 940, y: 1180, size: 95, rot: 25, from: [520, 420], front: true},
+    ],
+  },
+  {
+    key: 'sriracha',
+    pack: 'sriracha.png',
+    packH: 700,
+    packRatio: 589 / 1727,
+    name: 'FIERY SRIRACHA',
+    nameSize: 96,
+    use: 'Noodles · rice · street food',
+    world: {bg: BRAND.red, band: '#A8141B', disc: '#FFC233', title: '#FFD84D'},
+    ing: [
+      {src: 'sriracha-6.png', x: 135, y: 405, size: 175, rot: -8, from: [-520, -380]},
+      {src: 'sriracha-1.png', x: 955, y: 395, size: 62, rot: 35, from: [460, -420]},
+      {src: 'sriracha-3.png', x: 215, y: 985, size: 70, rot: -25, from: [-640, 40]},
+      {src: 'sriracha-5.png', x: 740, y: 680, size: 105, rot: -15, from: [380, -360]},
+      {src: 'sriracha-2.png', x: 945, y: 905, size: 62, rot: 20, from: [620, 0], front: true},
+      {src: 'sriracha-4.png', x: 950, y: 1175, size: 58, rot: 40, from: [520, 420], front: true},
+    ],
+  },
+];

@@ -59,9 +59,11 @@ def main():
     out = {}
     for key, text in load_lines(args.script):
         wav, words = render(pipe, text, args.voice, args.speed)
-        idx = np.where(np.abs(wav) > 0.01)[0]
+        # Trim silence, but gently: a 1% gate clipped soft final consonants
+        # ("gluten" -> "glute", trailing s/n/z). Gate at 0.4% and keep 220 ms of tail.
+        idx = np.where(np.abs(wav) > 0.004)[0]
         lead = max(idx[0] - int(0.03 * SR), 0) if len(idx) else 0
-        tail = idx[-1] + int(0.12 * SR) if len(idx) else len(wav)
+        tail = min(idx[-1] + int(0.22 * SR), len(wav)) if len(idx) else len(wav)
         wav = wav[lead:tail]
         shift = lead / SR
         raw = args.out / f"{key}.raw.wav"

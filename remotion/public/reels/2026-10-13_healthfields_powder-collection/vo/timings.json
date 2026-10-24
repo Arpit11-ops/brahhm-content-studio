@@ -1,0 +1,235 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "hook": {
+      "duration": 1.167,
+      "words": [
+        {
+          "text": "Three",
+          "start": 0,
+          "end": 0.217
+        },
+        {
+          "text": "new",
+          "start": 0.217,
+          "end": 0.392
+        },
+        {
+          "text": "powders",
+          "start": 0.392,
+          "end": 1.117
+        }
+      ]
+    },
+    "add": {
+      "duration": 1.021,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.008,
+          "end": 0.183
+        },
+        {
+          "text": "additives",
+          "start": 0.183,
+          "end": 0.983
+        }
+      ]
+    },
+    "fill": {
+      "duration": 1.002,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.005,
+          "end": 0.193
+        },
+        {
+          "text": "fillers",
+          "start": 0.193,
+          "end": 0.98
+        }
+      ]
+    },
+    "org": {
+      "duration": 1.299,
+      "words": [
+        {
+          "text": "Certified",
+          "start": 0.038,
+          "end": 0.513
+        },
+        {
+          "text": "organic",
+          "start": 0.513,
+          "end": 1.238
+        }
+      ]
+    },
+    "triphala": {
+      "duration": 0.806,
+      "words": [
+        {
+          "text": "Triphala",
+          "start": 0,
+          "end": 0.771
+        }
+      ]
+    },
+    "amla": {
+      "duration": 0.677,
+      "words": [
+        {
+          "text": "Amla",
+          "start": 0,
+          "end": 0.624
+        }
+      ]
+    },
+    "bibhitaki": {
+      "duration": 0.914,
+      "words": [
+        {
+          "text": "Bibhitaki",
+          "start": 0,
+          "end": 0.871
+        }
+      ]
+    },
+    "haritaki": {
+      "duration": 0.917,
+      "words": [
+        {
+          "text": "Haritaki",
+          "start": 0,
+          "end": 0.874
+        }
+      ]
+    },
+    "moringa": {
+      "duration": 1.035,
+      "words": [
+        {
+          "text": "Moringa",
+          "start": 0,
+          "end": 0.39
+        },
+        {
+          "text": "leaf",
+          "start": 0.39,
+          "end": 0.99
+        }
+      ]
+    },
+    "ashwa": {
+      "duration": 1.254,
+      "words": [
+        {
+          "text": "Ashwagandha",
+          "start": 0,
+          "end": 0.668
+        },
+        {
+          "text": "root",
+          "start": 0.668,
+          "end": 1.218
+        }
+      ]
+    },
+    "stir": {
+      "duration": 0.717,
+      "words": [
+        {
+          "text": "Stir",
+          "start": 0.032,
+          "end": 0.682
+        }
+      ]
+    },
+    "blend": {
+      "duration": 0.698,
+      "words": [
+        {
+          "text": "Blend",
+          "start": 0,
+          "end": 0.662
+        }
+      ]
+    },
+    "sip": {
+      "duration": 0.665,
+      "words": [
+        {
+          "text": "Sip",
+          "start": 0.045,
+          "end": 0.57
+        }
+      ]
+    },
+    "end": {
+      "duration": 1.49,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.081
+        },
+        {
+          "text": "new",
+          "start": 0.081,
+          "end": 0.281
+        },
+        {
+          "text": "powder",
+          "start": 0.281,
+          "end": 0.656
+        },
+        {
+          "text": "collection",
+          "start": 0.656,
+          "end": 1.456
+        }
+      ]
+    },
+    "cta": {
+      "duration": 1.883,
+      "words": [
+        {
+          "text": "Shop",
+          "start": 0.051,
+          "end": 0.301
+        },
+        {
+          "text": "now",
+          "start": 0.301,
+          "end": 0.476
+        },
+        {
+          "text": "on",
+          "start": 0.476,
+          "end": 0.589
+        },
+        {
+          "text": "health",
+          "start": 0.589,
+          "end": 0.826
+        },
+        {
+          "text": "fields",
+          "start": 0.826,
+          "end": 1.151
+        },
+        {
+          "text": "dot",
+          "start": 1.151,
+          "end": 1.401
+        },
+        {
+          "text": "in",
+          "start": 1.401,
+          "end": 1.851
+        }
+      ]
+    }
+  }
+}

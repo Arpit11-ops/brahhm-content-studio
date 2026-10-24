@@ -2358,5 +2358,316 @@ T93 — Snack City Three-Panel Poster Trio (assigned 2026-09-24)
   reinterpreted for premium Indian organic. First deployed: 2026-09-24 ·
   Caveman · Bakkit trio (Ajwain + Jeera + Cashew & Pista) RELATE poster.
 
-Last assigned template: T93 (Snack City Three-Panel Poster Trio — assigned 2026-09-24)
-Next new template: T94
+Last assigned template: T107 (Caveman Bold-Typographic Carousel Set — assigned 2026-10-17)
+Next new template: T108
+
+T96 — Grain Colour Wheel (assigned 2026-10-07)
+Motion-graphics flavour-wheel loop for Remotion, 1080x1920. Adapted from the National
+Chunky Jam reference. Fixed brand chrome (logo plate + website CTA pill) locked at the
+top for the whole reel. Concentric ring assembly centred low in frame: mid-tone field
+circle, three rotating hairline rings, solid light inner disc. The product pack rises
+out of the inner disc with a slight overshoot and then bobs. Curved product name arcs
+over the top of the ring; a fixed strapline arcs the lower left. Cut-out product
+elements orbit the ring and drift. Each variant beat opens on a centre dot that bursts
+into a comic radial splash, then hard-cuts to the next variant on a new colour.
+Per-beat colour is derived from the product itself and pushed to poster saturation;
+brand colour bookends the open and close. Use when a brand has a family of variants to
+run through. Works even when the packs are visually identical — the colour then comes
+from the contents, and the identical pack becomes the point.
+First used: Biomart four-millet reel, 2026-10-07.
+
+----------------------------------------------------------------------
+T98 — Pusht Rice Spectrum (Vida Natural adaptation) — assigned 2026-10-09
+Format: 7-slide IG carousel, 4:5 (1080x1350). Angle: EDUCATE "Five rices, five meals".
+Design DNA (from Pinterest scrape ref "Vida Natural"): forest-green + warm-cream world,
+golden-hour Portra 400 warmth, serif headline + script accent + sans sub, colour-forward
+grain-spectrum hero slide, upright pack spotlights (no tilt), rotating "Certified Organic"
+seal, baked CTA upper-left (watermark-safe, not bottom). NO star/rating cards (removed per
+client). Price = caption + Canva overlay only, never baked (Protocol 5).
+Slides: S1 cover grain-spectrum (white>sona>brown>red>black) | S2 White Basmati | S3 Brown
+Basmati | S4 Sona Masoori | S5 Red Rice | S6 Black Rice | S7 5-pack close + seal + CTA.
+Assets: research/prompts/assets/2026-10-09_pusht_rice-spectrum/
+Rendered via codex-image-gen (gpt-image-2.5), single-pack flare + 5-pack close, all upright,
+pack fidelity held across batch. Next new template: T99.
+----------------------------------------------------------------------
+
+----------------------------------------------------------------------
+T99 — greendipz Indo-Chinese Colour-Block Carousel — assigned 2026-10-10
+Format: 5-slide IG carousel, 4:5 (1080x1350). Angle: RELATE "Indo-Chinese night, handled".
+Design DNA (Pinterest scrape): McDonald's "HERE FOR THE SAUCE" colour-block lockup system
+(one saturated flavour per panel, consistent headline lockup) + Country trio dark-table cover.
+System: S1 trio cover on dark warm restaurant table, night-market lanterns (3-pack, sunburst) |
+S2-S4 one sauce each in its own total-immersion colour world (Schezwan=fiery red, Manchurian=teal,
+Kung Pao=amber) with the dish b-roll + one sweeping sauce ribbon + oversized condensed caps flavour
+headline + one use-line + 3-word descriptor strip | S5 type-only wok-flame CTA end card.
+One pack per flavour slide (no multi-pack row risk except cover). Quiet biomart.in baked on every slide.
+Assets: research/prompts/assets/2026-10-10_greendipz_indo-chinese-carousel/
+Rendered via codex-image-gen (gpt-image-2.5), single-pack flare + 3-pack sunburst cover, all upright,
+pack fidelity + correct per-SKU ground colour held across batch. NO DOTS RULE honoured.
+----------------------------------------------------------------------
+T100 — Caveman Raw-Editorial Seed-Hero Poster — assigned 2026-10-10
+Format: single static poster, 4:5 (1080x1350). Angle: RELATE (snack-swap, Caveman blunt edge).
+Design DNA (Pinterest scrape): "HER" halftone-grain + oversized stacked type + torn-editorial energy.
+Clear PET seed jar hero right-of-centre, hard ARRI key + warm Cave Red rim, deep charcoal-to-Cave-Red
+world, heavy Portra 400 grain, small mound of loose seeds at base. Oversized condensed caps headline
+stacked down the left, Cave-Red kicker upper-left, middot descriptor strip lower-left, quiet website
+CTA bottom-left. Cream type is the only bright break in a dark red-charcoal colour world.
+Assets: research/prompts/assets/2026-10-10_caveman_sunflower-seeds/
+Rendered via codex-image-gen (gpt-image-2.5-sunburst, xhigh), single pack, pack fidelity held
+(logo, veg dot, "WITH REAL SPICES", tagline preserved). Health claims stripped per Protocol 3. NO DOTS.
+----------------------------------------------------------------------
+
+TEMPLATE 103 — FESTIVE DIYA EDITORIAL HERO (Caveman)
+Assigned 2026-10-12. Reverse-engineered (Protocol 7) from a fully-AI-generated Pinterest
+Navratri "Coming Soon" event poster, adapted to Caveman's Cave Red dark-editorial world.
+Best for: Caveman festive-season heritage posts where an ingredient carries cultural memory.
+Layout: Vertical 2:3. Single pack as centre-low hero, slightly angled, standing on a warm
+stone step. Lit brass diya at the pack base. Whole raw water chestnuts mounded foreground-left
+with a few loose sesame cookies; marigold blooms, loose marigold petals, 2-3 rose petals on the
+step. Gold fine-line mandala upper-right; gold single-line garba-dancer illustration down the
+right edge. Crimson-to-near-black background, warm black corners.
+Lighting: ARRI-quality warm key pooled on pack + diya flame, Kodak Portra 400 warmth, heavy grain.
+Typography: large cream-gold serif headline (upper third) + italic cream sub-line + single row of
+3 cream caps callouts with tiny gold icons + small quiet cream website CTA bottom-centre.
+Top-centre left clean (logo added in Canva — no wordmark baked). NO DOTS. No vrat/fasting wording.
+Assets: research/prompts/assets/2026-10-12_caveman_singhada-navratri/
+Rendered via codex-image-gen (gpt-image-2.5-sunburst, xhigh), single pack, fidelity held
+(CAVE MAN logo, Bakkit SINGHADA wordmark, sesame cookies on white tray, GLUTEN FREE badge,
+veg dot, "Bridging superfoods & your lifestyle" preserved). RELATE angle, no fasting claim.
+----------------------------------------------------------------------
+
+TEMPLATE 104 — HF CLINICAL GRAIN CAROUSEL (Health Fields)
+Assigned 2026-10-13. Blend of The Ordinary minimalist grid + Coral Club certification-chip
+trust framing (Pinterest refs), in HF teal-cream Aesop apothecary world.
+Best for: HF EDUCATE carousels on grains/pantry SKUs where certification + clean cultivation
+carry the story (no nutrition claims). 7 slides, 4:5 (1080x1350). First used: Organic Quinoa 1kg.
+Design DNA: seamless warm-cream ground + thin teal hairline baseline rule across all slides for
+grid coherence; deep negative space; giant deep-teal serif headlines; teal small-caps kickers;
+quiet "healthfields.in" footer every slide. Pack hero on cream, soft diffused studio light,
+teal-grey shadow.
+Slide system: S1 cover pack-hero + hook | S2 benefits — 5 hairline arrow callouts around pack
+(CERTIFIED ORGANIC / GROWN WITHOUT PESTICIDES / NATURALLY GLUTEN-FREE / PLANT-BASED, VEGAN /
+NO ADDED PRESERVATIVES) | S3 heritage type-slide over soft out-of-focus field | S4 clean-
+cultivation pack shot ("no pesticides" on-pack line as headline) | S5 certification pills —
+hairline-outline transparent capsules (USDA ORGANIC / INDIA ORGANIC / JAIVIK BHARAT / FSSAI),
+never solid blocks | S6 how-to — 3 pale-ceramic bowls, numbered 01/02/03 | S7 CTA end card,
+clean mid-lower band reserved for Canva price overlay (price never baked per Protocol 5).
+Chips/callouts hairline-only mode (no solid colour blocks, never mixed). NO DOTS RULE honoured.
+Assets: research/prompts/assets/2026-10-13_healthfields_quinoa/ (hero_s1..hero_s7.png)
+Rendered via codex-image-gen (gpt-image-2.5, flare default; sunburst-class fidelity target,
+xhigh register), single pack ref on S1/S2/S4/S7, pack fidelity held across batch (SINCE 2003
+crest, Health Fields laurel wordmark, "Organic QUINOA", "no pesticides & chemicals used in
+cultivation" box, NET WEIGHT 1 kg, grain window all preserved — no SKU swap, no duplicate text).
+EDUCATE angle, verified attributes only (protein/nutrition claims stripped per Protocol 3).
+S4 needed one re-run (OpenAI "model at capacity" transient, not a prompt fault).
+----------------------------------------------------------------------
+TEMPLATE 106 — GREENDIPZ SAUCE-HERO POSTER (greendipz)
+Assigned 2026-10-15. Reverse-engineered from a Pinterest "Simple as Sauce" food-brand ad
+(hero dish drenched in sauce on a flat punchy field + big brush-script headline + corner product
+lockup + hairline callouts). First used: greendipz Schezwan Sauce 240g. CONVERT angle.
+Design DNA: flat vivid-green field (#1FAD10, the brand's non-negotiable green) with Chili Red
+(#CC2229) as the ONLY contrast accent — on-brand Indo-Chinese green+red world, NEVER dull/muted
+greens. Bold red brush-script headline upper-third, left-weighted. Hero = dark ceramic bowl of
+glossy sauced hakka noodles centre-low, spring-onion + chilli flecks, steam. Single dramatic red
+sauce RIBBON arcs in from upper-right in one sweeping motion (sauce-in-motion mandatory for
+greendipz; never scattered droplets). Pack jar bottom-left, slightly tilted for energy, label
+fully lit. Hairline-callout mode only (bold sans caps on thin pointers, NO chips/boxes/pills,
+never mixed): one callout to the dish, one to the jar. Quiet baked website CTA "Shop now on
+biomart.in" bottom-anchored. NO DOTS RULE honoured. No price, no discount code (Protocol 5),
+no comment/DM trigger (Protocol 10 — all CTAs to biomart.in).
+Text zones (5): headline "Bring the Heat Home" | callout "SCHEZWAN NOODLES IN MINUTES" (dish) |
+callout "JUST REAL INGREDIENTS" (jar) | lockup "greendipz Schezwan Sauce" | CTA "Shop now on
+biomart.in". Best for: greendipz single-SKU sauce/gravy hero posts, appetite-first CONVERT.
+Assets: research/prompts/assets/2026-10-15_greendipz_schezwan/ (hero.png 2:3, hero_v2.png 1080x1350 4:5 feed version, prompt.txt, prompt_v2.txt, pack_front.jpg)
+Rendered via codex-image-gen (gpt-image-2.5, flare default, xhigh register — 5 text zones),
+single pack ref, pack fidelity held (greendipz wordmark + red petal-leaves + blue drop, brown
+"Schezwan Sauce" block, chilli/garlic/ginger/basil illustrations, veg dot, "GUILT FREE CLEAN
+FOOD", vertical "JUST REAL INGREDIENTS", dark-bowl photo, three "NO ... ARTIFICIAL" lines all
+preserved — no SKU swap, no duplicate text). Rendered 1024x1536 (2:3); crop to 4:5 for feed.
+Claims audit: flavour + ingredient + use-case + clean-label claims only; "delicious" cut
+(Protocol 9 banned); no health/therapeutic claims present.
+----------------------------------------------------------------------
+
+TEMPLATE 107 — CAVEMAN BOLD-TYPOGRAPHIC CAROUSEL SET (Caveman)
+Assigned 2026-10-17. Reverse-engineered from a Pinterest bold-typographic food carousel
+(blobby/condensed giant display wordmark + repeated background wordmark echo + product centred
++ high-contrast flat world, cohesive multi-slide set). First used: Caveman Kodo Coco Fun,
+RELATE "11PM study snack" 6-slide carousel.
+Design DNA: dark editorial Caveman world — near-black charcoal ground bleeding to deep crimson
+at edges, Cave Red #D20000 (Firefly-safe approx of brand #BE1A1A) giant condensed display caps
+alternating with cream condensed caps, oversized faint tiled background wordmark echo (e.g.
+"KODO" / "AGAIN") as a ghosted low-contrast texture layer behind the hero. ARRI-style warm key
+light + heavy Kodak Portra 400 film grain, matte dark-slate surfaces, NO rustic props (Caveman
+AI rule). Green SKU pack preserved exactly on product slides (reference-role + preservation
+clause mandatory); loose cookie macros / lifestyle macros on the type-led slides. Quiet baked
+website CTA "Order at caveman.co.in" on cover + end-frame only. NO DOTS RULE honoured (middot
+separators allowed). No price, no code (Protocol 5), all CTAs to caveman.co.in (Protocol 10).
+Slide arc (6): S1 cover (pack hero + "STUDY FUEL / NOT MAIDA BISCUITS") | S2 relate tension
+(cookie-on-textbook macro + "11PM / THE TEXTBOOK WON'T CLOSE") | S3 the enemy (plain maida
+biscuit in hand + "SO YOU GRAB THE SAME MAIDA BISCUIT", MAIDA in Cave Red) | S4 clean-label
+pack truth (pack + "KODO MILLET · COCONUT · REAL BUTTER" / "No wheat · Gluten free · Certified
+organic") | S5 crunch payoff (broken-cookie macro + "A CRUNCH THAT EARNS ITS SPOT ON YOUR DESK")
+| S6 CTA end-frame (pack + "SNACK LIKE YOU MEAN IT" + CTA + @cavemanorganic).
+Best for: Caveman RELATE/EDUCATE multi-slide story carousels, Gen Z bold-type attitude, any
+single-SKU snack-swap or late-night/study/desk scenario. 4:5 feed (1080x1350).
+Assets: research/prompts/assets/2026-10-17_caveman_kodo-coco-fun/ (slide1-slide6.png 1080x1350,
+kodo_s1-s6_prompt.txt in session scratchpad). Reference scrape:
+research/reference_library/20261017-083000_caveman-oct17-kodo-coco-fun-studysnack-carousel-apify.json
+Rendered via codex-image-gen (gpt-image-2.5, Codex built-in tool), pack ref on S1/S4/S6, pack
+fidelity held across all three (Caveman red logo, Millets Cookies gold band, Kodo Coco Fun
+wordmark, green veg dot, NO WHEAT + GLUTEN FREE badge, subcopy all preserved — no SKU swap, no
+duplicate text). Rendered ~4:5 native, normalized to 1080x1350.
+Cookie-fidelity technique (S2/S5): the loose-cookie macro slides use a cropped cookie reference
+(cookie_ref.png — the on-pack cookie photo cropped from the pack front) as Image 1 so the rendered
+cookies match the real product (dark cocoa-brown domed millet cookies, coarse craggy surface,
+chopped-nut + shredded-white-coconut topping). v1 (generic oat-look cookies) archived as
+slide2_v1.png / slide5_v1.png. S3 deliberately keeps a GENERIC pale maida biscuit (the "enemy" —
+must NOT match our cookie). Reusable pattern: for any loose-product macro, crop the product from
+the pack photo and pass it as the cookie/product reference, separate from the full-pack ref.
+Claims audit: organic + kodo millet/coconut/real butter + no wheat/gluten free + millet crunch +
+study-break use-case + no maida/no palm oil (brand-provable) only. CUT: "zero crash" (calendar
+hook — unverified health claim), "superfoods"/"tasty"/"deliciously substantial" (Protocol 9
+banned / on-pack only), "traditional grain goodness" (vague wellness).
+----------------------------------------------------------------------
+
+TEMPLATE 108 — NAVRATRI BHOG PANTRY GROUPED-CHECKLIST CAROUSEL (Biomart)
+Assigned 2026-10-19. Biomart curator-voice cross-brand carousel that holds a LARGE pantry set
+(7-9 packs) without overwhelm by grouping packs into 3 jobs across 5 slides, instead of ranking
+them one-per-slide (the T85 recap pattern). Cover + close show the full shelf; interior slides
+group the packs (3/3/2 here) with hairline use-callouts. First used: Durga Ashtami + Maha Navami
+EDUCATE/CONVERT "Navratri Bhog Shelf" 8-pack carousel.
+Design DNA: Biomart market-green curator world reused from T85/T79 — Market Green #1B8A3E field
+bleeding to a soft apple-green spotlight glow, Warm Gold #8B6427 accent (eyebrows + CTA band),
+cream ivory #FAFAD2 ground + typography, a faint warm-gold diya-light festive bokeh kept strictly
+inside the green/gold family (total monochrome immersion). Soft ARRI-diffused key top-left, gentle
+rim glow per pack, subtle film grain, Whole Foods editorial calm. Zero rustic props, zero
+ingredient scatter, no liquid drizzle. Packs upright, front-facing, matched height per silhouette,
+full label lit, reproduced exactly from uploaded refs (reference-role + preservation clause
+mandatory on every slide; multi-pack slides name each pack's role in attachment order).
+Slide arc (5): S1 cover (full shelf hero + top green ribbon + 3-line cream serif headline + sub +
+corner CTA) | S2-S4 grouped-job slides (warm-gold serif eyebrow top-left naming the job; 2-3 packs
+with bold cream sans-caps hairline callouts "SKU · use", ~1.5x footer, no chip backgrounds; green
+footer strip CTA) | S5 close (full shelf reprise matching S1 + top ribbon + 2-line headline +
+dominant warm-gold bottom CTA band). Group-eyebrow + callout language is the only thing that
+changes to re-skin for a new occasion/pantry.
+Callout mode: hairline callouts only on all slides (no chip backgrounds, no pills, no colour
+blocks). Solid strips allowed ONLY for the top ribbon and the S5 warm-gold CTA band.
+Type system: cream serif display for headlines, warm-gold serif for group eyebrows, tracked cream
+sans caps for ribbons/callouts/CTA, cream serif italic for the S4 why-line. NO DOTS RULE (middot
+separators allowed).
+Baked CTA: every slide carries biomart.in — S1 corner line, S2-S4 footer strip, S5 dominant gold
+band (Protocol 10). No price, no BIOMART10, no rupee symbols (Protocol 5).
+Model/quality: gpt-image-2.5-sunburst; xhigh on interiors (callout density).
+HARD CONSTRAINT (learned 2026-10-19): the Codex built-in image tool accepts AT MOST 5 reference
+images per call. Never put more than 5 real packs on one frame. For sets of 6-9 SKUs the cover
+and close must be TYPE-ONLY (no packs) — a festive type-forward card in the brand world — and the
+interior grouped slides carry the packs, each with <=5 real refs. Putting 8 packs on one shelf
+forces the extras to be AI-invented (validated hallucination 2026-10-19). Do NOT describe
+"stand-in" packs on a hero shelf; either reference them or leave the frame type-only.
+Palette-swap protocol: inherits T85 — swap ground+accent for a single-brand variant (Caveman
+cave red+cream+charcoal; HF deep teal+honey gold+cream; Pusht forest green+wheat gold+cream;
+greendipz forest green ribbon+bold red accent). Cross-brand defaults to Biomart market green+gold.
+Best for: Biomart curator EDUCATE/CONVERT carousels where a sizeable curated pantry (festival
+bhog/vrat kit, weekly haul, seasonal reset, restock list) must read as a tick-list, not a catalog.
+Saves + site clicks KPI. Adaptable to 6-9 SKUs by re-grouping the interior slides.
+Source DNA: T85 Biomart market-green curator world + T79 shelf discipline, restructured from
+ranked-one-per-slide to grouped-job slides for large sets.
+First deployed: 2026-10-19 · Biomart · Navratri Bhog Shelf 8-pack carousel · Pusht White Basmati
+Rice + HF Rajgira Atta + Pusht Cold-Pressed Groundnut Oil + HF Rozana Honey + Pusht Green Cardamom
++ HF Raw Cashew + Pusht Pink Rock Salt + HF Murmura (all live-verified in-stock biomart.in;
+ghee not stocked + jaggery OOS were dropped after verification).
+Full spec: research/prompts/generated_2026-10-19_biomart_navratri-bhog-shelf.md
+Claims audit: organic/certified (category-level) + form/type + festival use (kheer/vrat puri/
+prasad/falahari) only. CUT: any health/therapeutic framing, "pure ghee benefit" lines, pricing.
+
+----------------------------------------------------------------------
+T109 — Annotated Oil-Label Teardown Carousel — assigned 2026-10-21
+EDUCATE 5-slide carousel that teaches label-reading by annotating an oil bottle, built for
+saves. Reverse-engineered from a Pinterest "how to read a nutrition label" infographic (hairline
+pointer-into-the-label mechanic) executed in a premium editorial register (Ponlu-style restraint),
+not the loud clip-art infographic look. Structure: Slide 1 cover (real pack hero in warm field,
+giant serif headline "Read the back / not the front" + subhead + baked CTA + 5-dot pagination) →
+Slides 2-4 each isolate ONE label line on a plain amber bottle in a forest-green studio world,
+with two hairline callouts (one cream = good, one muted-warm-red = misleading, pure text on a thin
+pointer, NO chips) → Slide 5 payoff (real pack + 3-tick checklist + baked CTA). Pack slides (1,5)
+use the real brand pack ref with full preservation clause; teaching slides (2-4) are type-only on a
+generic unbranded bottle so no claim is misattributed. Hairline callouts (EDUCATE density rule), no
+chips ever. 4:5 portrait. Active pagination dot advances per slide. First used: Pusht Organic Cold
+Pressed Sunflower Oil — "Read the back, not the front" oil-label teardown, assigned 2026-10-21.
+Brand world adapts via the brand's Protocol 6 style-tag cluster (here: Pusht forest-green + warm
+cream, golden-hour farm editorial, Portra 400 grain).
+Assets: research/prompts/assets/2026-10-21_pusht_oil-label-teardown/ (slide1-5.png + prompts)
+
+----------------------------------------------------------------------
+T110 — Cream-Teal Dish-Hero Product Poster — assigned 2026-10-21
+EDUCATE single-SKU product hero reverse-engineered from a Tito's Organic "Flavor of Goodness"
+rice ad (cooked-dish + grain-pack hero on a two-tone field). Composited reference (real pack photo
++ real cooked-dish photo + vector arrow/swirl/icon graphics + type overlays) regenerated as ONE
+GPT Image 2.5 create-new scene: pack ref uploaded with full preservation clause, all text baked.
+Structure: vertical 4:5 split — warm cream paper on the left/top for negative space, a single smooth
+deep organic disc on the right/bottom that the real pack rises from (slight tilt, centre). Props
+cascade: cooked deep-purple grain bowl lower-left half-overlapping the disc, a pale ceramic pinch-
+dish of raw grain right, 2-3 soft out-of-focus paddy stalks behind upper-right, light grain scatter
++ one thin dotted cream swirl accent on the disc. Typography: two-tone bold-script headline top-right
+(line 1 brand-teal, line 2 warm gold) with a hand-drawn gold curved arrow onto the pack; a three-word
+stacked serif descriptor mid-left with a short gold underline; THREE certification-anchored badges
+along the bottom as white line-icon + caps labels divided by hairline vertical rules (NO chips); a
+quiet baked website CTA bottom corner. NO DOTS RULE + no exclamation. Props swap the reference's
+rustic wooden spoon for a clean ceramic dish (Protocol 6 rustic-prop ban). Brand world adapts via
+that brand's Protocol 6 style-tag cluster. First used: Health Fields Organic Black Rice (Kavuni Arisi)
+1Kg — "Deep colour / Deep flavour" dish-hero, assigned 2026-10-21 (HF cream + deep-teal world, Aesop-
+minimal clinical wellness editorial; render gpt-image-2.5-sunburst / xhigh).
+Assets: research/prompts/assets/2026-10-21_healthfields_black-rice/ (hero.png + prompt.txt)
+
+T111 — Deep-Field Shadow-Play Product Ad Poster — assigned 2026-10-22
+CONVERT/RELATE single-SKU product-ad poster reverse-engineered from a flat colour-field tea ad
+("MONATEA · SIP RELAX REBALANCE"). ONE GPT Image 2.5 create-new scene: pack ref uploaded with full
+preservation clause, all text baked. Structure: vertical 4:5, a matte deep single-colour field fills
+the whole frame with soft out-of-focus botanical leaf/sprig shadows raking diagonally from the upper
+corners (shadow play only, no hard background objects); the real pack stands upright dead-centre as
+the single lit hero throwing one long gentle shadow; an offset small glass cup of the brewed product
+with a thin steam curl sits below-right; a few loose blooms/petals at the pack base. Colour-world
+immersion: the whole frame stays in one deep tonal family, the pack's own colours + the natural
+ingredient the only saturated notes. Typography (all ivory/tonal, NO DOTS): light editorial serif
+headline centred below the pack, a small spaced sans subline under it, then a bottom row of THREE
+hairline callouts — minimal single-line icon above a bold sans all-caps label on a fine rule, tight
+letter-spacing, sized to read at feed-thumbnail scale (NO chips, NO pills, pure type on rules); quiet
+baked website CTA at the very bottom. Callout labels must all come from the Protocol 3 KEEP column.
+Brand world adapts via that brand's palette (here the pack's own plum, so deep-plum field + ivory type).
+First used: Health Fields Organic Calming Chamomile — "A fasting day, made kind" Papankusha Ekadashi
+fasting-day ad, assigned 2026-10-22 (render gpt-image-2.5-sunburst / xhigh).
+Assets: research/prompts/assets/2026-10-22_healthfields_calming-chamomile/ (hero_v2.png + prompt_v2.txt; v1 hero.png is the pre-poster studio version)
+
+----------------------------------------------------------------------
+T111 — Airy-to-Editorial "What Is It" Explainer Carousel (Cover + Set) — assigned 2026-10-22
+EDUCATE ingredient-education carousel reverse-engineered from a RevivaRenew Sea Moss wellness
+carousel cover (soft sage/beach palette). Composited reference (real/stock product-on-stone-podium
+photo + Canva headline/callout/CTA/page-indicator overlays) regenerated as single GPT Image 2.5
+create-new renders per slide, all text baked. Layout grammar carried over, world re-skinned per
+brand: hero pack front-facing on a raw stone-slab podium; big condensed display headline with a
+single brushed underline-swipe under the key word + lighter sub-question; centred category label
+between hairlines; THREE hairline icon-circle callouts (dark badge + line-icon + bold sans-caps
+label, NO chips, pointer-into-pack, EDUCATE density rule); rounded pill CTA; outlined page-count
+pill top-right. Pack slides use the real pack ref + full preservation clause; type/ingredient-macro
+slides are pack-free. 4:5 portrait, pagination advances per slide. NO DOTS RULE (reference's headline
+full stop dropped). Brand world adapts via that brand's Protocol 6 style-tag cluster. First used:
+Caveman Bakkit Jowar Pista Cookies — "Jowar is everywhere / but what's it doing in a cookie?" 4-slide
+EDUCATE carousel, re-skinned from the sage/beach reference into Caveman's dark Cave Red editorial
+world (ember-to-black, ARRI key + Portra 400 grain, bone type + Cave Red accent); render slides 1 & 4
+gpt-image-2.5-sunburst (pack fidelity), slide 1 xhigh (8 text zones + 3 callouts), slides 2-3
+gpt-image-2.5-flare / high. Assigned 2026-10-22.
+Claims audit: certified organic + gluten-free + jowar/sorghum millet + real butter + real pistachios
++ 7-ingredient list + no maida only. CUT: "superfood" (pack art only, never our text), and all
+energy/brain/immunity framing (that was the reference competitor's bottle, never ours).
+Assets: research/prompts/assets/2026-10-22_caveman_jowar-pista-carousel/ (slide1-4.png + prompts)
+
+Last assigned template: T111 (Airy-to-Editorial "What Is It" Explainer Carousel — assigned 2026-10-22)
+Next new template: T112
+----------------------------------------------------------------------
+
+T112 — MOOD-RING TEA RANGE CAROUSEL (Health Fields primary — 7-slide EDUCATE/RELATE tea-range carousel) — assigned 2026-10-24
+Reverse-engineered from three refs (locked by Puran): a mood-wheel "tea drinking schedule" clock, a matcha-mood seamless carousel, and a Serene-Leaf oversized-type poster.
+Structure: S1 cover = top-down mood wheel, five ceramic teacups in a clock ring on cream linen, each cup a different real tea-liquor colour, hour-labels around the ring, serif headline inside the ring, baked website CTA. S2-S6 = one tea per slide, Serene-Leaf treatment: one giant cream condensed mood word (CLEAR / GOLDEN / SETTLE / WIND DOWN / SLOW) sitting centre-dominant behind a single steaming matte ceramic cup, the field tinted to that cup's liquor colour inside a teal-and-cream world, thin vertical teal tea-name side label, 2-3 hairline ingredient callouts on pointer lines (NO chips, NO background blocks), one small italic serif mood descriptor. S7 = shop-the-range pack row, five real HF tea cartons in a row on cream, serif headline + since-2003 subline + baked website CTA (upload all 5 packs, role assignment + preservation clause, distinct SKU no-swap).
+Colour world: teal #1A6B5A + cream #F5F2E8 system, each mood slide tints its field toward that cup's colour while type stays cream/teal. Aesop-minimal apothecary, soft diffused light, subtle grain, no rustic props, no dark backgrounds.
+Model/quality: gpt-image-2.5-sunburst; xhigh for the callout-dense type slides, max for the 5-pack fidelity row. All on-image text baked. NO DOTS RULE on every line; middot separators allowed. KPI Saves.
+First used: Health Fields "A slow Saturday, in five cups" — Tulsi Green Tea Premium, Turmeric Ginger Wellness Guard, Tummy Relax, Dream Infusion, Calming Chamomile mapped to the hours of a slow Saturday (research/prompts/generated_2026-10-24_healthfields_5teas-autumn-moods-carousel.md).

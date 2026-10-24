@@ -1,0 +1,13 @@
+{
+ "timestamp": "20261014-162851",
+ "tag": "biomart-ecommerce-posters-apify",
+ "source": "apify/automation-lab~pinterest-scraper",
+ "apify_dataset_id": "dh4wPbDf5sWk7o3wa",
+ "queries": [
+  "ecommerce product poster",
+  "food product poster",
+  "grocery brand poster"
+ ],
+ "pin_count": 90,
+ "note": "Fresh Pinterest scrape via Apify (brahhm-studio MCP was offline). Full items live in Apify dataset dh4wPbDf5sWk7o3wa; top picks downloaded to scratchpad/pin_fresh."
+}

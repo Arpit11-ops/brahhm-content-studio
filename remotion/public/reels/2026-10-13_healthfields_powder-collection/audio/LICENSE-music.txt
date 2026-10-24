@@ -1,0 +1,8 @@
+Track:    Upbeat Joy (30s)
+Artist:   Universfield
+Source:   https://pixabay.com/music/upbeat-upbeat-joy-30s-239706/
+File:     https://cdn.pixabay.com/download/audio/2024/09/11/audio_36c5186b32.mp3 (30.07s)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-10-13, for reel 2026-10-13_healthfields_powder-collection
+Processing: loudnorm to -16 LUFS -> music.wav; ducked under VO in Reel.tsx

@@ -1,0 +1,17 @@
+Track:    Folk Acoustic Upbeat
+Artist:   331music
+Source:   https://pixabay.com/music/folk-folk-acoustic-upbeat-591941/
+CDN URL:  https://cdn.pixabay.com/download/audio/2026/08/26/audio_4df2b7e73b.mp3
+File:     folk-acoustic-upbeat.mp3 (128.18s, 256 kbps)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-10-07, requested by Puran for the Biomart four-millet Remotion reel
+Selection: chosen over two alternates on energy profile. Per-second RMS over the first
+          24s is flat at about -16 dB from the first second (the alternates open 5-6 dB
+          quieter and spend most of a 20s reel building), and the track lifts to -12 dB
+          at 18s, which lands on the CTA beat at 17.1s.
+Alternates considered (not downloaded into the repo):
+          Acoustic Folk — PaulYudin — https://pixabay.com/music/upbeat-acoustic-folk-160684/
+          Upbeat Inspiring Folk Acoustic Guitar — Music_for_Creators — https://pixabay.com/music/acoustic-group-upbeat-inspiring-folk-acoustic-guitar-337290/
+Use:      plays from 0s, 0.8s fade-in, 1.0s fade-out at the close, ducked to 0.16 under
+          each voiceover line and sitting at 0.46 between lines

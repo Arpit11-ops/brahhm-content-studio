@@ -1,0 +1,225 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "hook": {
+      "duration": 1.96,
+      "words": [
+        {
+          "text": "Three",
+          "start": 0,
+          "end": 0.304
+        },
+        {
+          "text": "new",
+          "start": 0.304,
+          "end": 0.491
+        },
+        {
+          "text": "powders",
+          "start": 0.491,
+          "end": 0.879
+        },
+        {
+          "text": "from",
+          "start": 0.879,
+          "end": 1.016
+        },
+        {
+          "text": "Health",
+          "start": 1.016,
+          "end": 1.266
+        },
+        {
+          "text": "Fields",
+          "start": 1.266,
+          "end": 1.941
+        }
+      ]
+    },
+    "add": {
+      "duration": 1.052,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.039,
+          "end": 0.214
+        },
+        {
+          "text": "additives",
+          "start": 0.214,
+          "end": 1.039
+        }
+      ]
+    },
+    "fill": {
+      "duration": 1.037,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.037,
+          "end": 0.224
+        },
+        {
+          "text": "fillers",
+          "start": 0.224,
+          "end": 1.037
+        }
+      ]
+    },
+    "org": {
+      "duration": 1.329,
+      "words": [
+        {
+          "text": "Certified",
+          "start": 0.058,
+          "end": 0.533
+        },
+        {
+          "text": "organic",
+          "start": 0.533,
+          "end": 1.283
+        }
+      ]
+    },
+    "tri": {
+      "duration": 1.657,
+      "words": [
+        {
+          "text": "Triphala",
+          "start": 0,
+          "end": 0.494
+        },
+        {
+          "text": "is",
+          "start": 0.494,
+          "end": 0.657
+        },
+        {
+          "text": "three",
+          "start": 0.657,
+          "end": 0.932
+        },
+        {
+          "text": "fruits",
+          "start": 0.932,
+          "end": 1.619
+        }
+      ]
+    },
+    "herb": {
+      "duration": 2.217,
+      "words": [
+        {
+          "text": "Moringa",
+          "start": 0,
+          "end": 0.385
+        },
+        {
+          "text": "leaf",
+          "start": 0.385,
+          "end": 0.81
+        },
+        {
+          "text": "Ashwagandha",
+          "start": 0.923,
+          "end": 1.635
+        },
+        {
+          "text": "root",
+          "start": 1.635,
+          "end": 2.185
+        }
+      ]
+    },
+    "use": {
+      "duration": 2.912,
+      "words": [
+        {
+          "text": "Stir",
+          "start": 0.03,
+          "end": 0.243
+        },
+        {
+          "text": "into",
+          "start": 0.243,
+          "end": 0.48
+        },
+        {
+          "text": "warm",
+          "start": 0.48,
+          "end": 0.755
+        },
+        {
+          "text": "milk",
+          "start": 0.755,
+          "end": 1.18
+        },
+        {
+          "text": "a",
+          "start": 1.28,
+          "end": 1.393
+        },
+        {
+          "text": "smoothie",
+          "start": 1.393,
+          "end": 1.83
+        },
+        {
+          "text": "or",
+          "start": 1.88,
+          "end": 2.03
+        },
+        {
+          "text": "warm",
+          "start": 2.03,
+          "end": 2.305
+        },
+        {
+          "text": "water",
+          "start": 2.305,
+          "end": 2.905
+        }
+      ]
+    },
+    "cta": {
+      "duration": 1.94,
+      "words": [
+        {
+          "text": "Shop",
+          "start": 0.059,
+          "end": 0.309
+        },
+        {
+          "text": "now",
+          "start": 0.309,
+          "end": 0.484
+        },
+        {
+          "text": "on",
+          "start": 0.484,
+          "end": 0.609
+        },
+        {
+          "text": "health",
+          "start": 0.609,
+          "end": 0.859
+        },
+        {
+          "text": "fields",
+          "start": 0.859,
+          "end": 1.209
+        },
+        {
+          "text": "dot",
+          "start": 1.209,
+          "end": 1.459
+        },
+        {
+          "text": "in",
+          "start": 1.459,
+          "end": 1.934
+        }
+      ]
+    }
+  }
+}

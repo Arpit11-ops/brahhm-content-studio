@@ -1,0 +1,9 @@
+Track:    Acoustic Guitar Sunrise Travel
+Artist:   alex-morgan
+Source:   https://pixabay.com/music/folk-acoustic-guitar-sunrise-travel-573651/
+File:     acoustic-guitar-sunrise-travel.mp3 (148.92s, 256 kbps)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Origin:   Reused from the local copy downloaded 2026-10-05 for the Pusht Red Basmati reel.
+Used in:  Health Fields tea heritage Vox reel (2026-10-09), bed under VO, trimmed to
+          start at 7.0 s (where the guitar enters), ducked under every spoken word.

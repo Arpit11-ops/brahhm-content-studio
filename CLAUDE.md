@@ -632,6 +632,42 @@ Health Fields Seeds Trio (Raw Cashew + Sunflower + Watermelon Seeds 250g) — Sn
 greendipz Paneer Makhani Gravy 370g (Sunday Menu 3-pack reel, 2026-09-12)
 greendipz Arrabbiata Pasta Sauce 325g (Sunday Menu 3-pack reel, 2026-09-12)
 Health Fields Calming Chamomile (Remotion "your 9pm cup" reel, 2026-10-01)
+Pusht Organic Red Basmati Rice 1Kg (Remotion EDUCATE accumulative illustrated reel, 2026-10-05)
+Caveman Bakkit Jowar Pista Millet Cookies (Remotion Pinterest-style animated poster reel, 2026-10-05)
+Pusht Organic Ragi Millet (Biomart four-millet colour-wheel Remotion reel, 2026-10-07)
+Pusht Organic Sorghum (Jowar) Millet (Biomart four-millet colour-wheel Remotion reel, 2026-10-07)
+Pusht Organic Pearl (Bajra) Millet (Biomart four-millet colour-wheel Remotion reel, 2026-10-07)
+Pusht Organic BrownTop Millet (Biomart four-millet colour-wheel Remotion reel, 2026-10-07)
+Caveman Bakkit Singhada Millet Cookies (Vox-style Remotion explainer reel, 2026-10-08)
+Health Fields Dream Infusion (HF tea-range "Since 2003" Vox Remotion reel, 2026-10-09)
+Health Fields Tulsi Green Tea Lemon Ginger Hint (HF tea-range "Since 2003" Vox Remotion reel, 2026-10-09)
+Health Fields Tummy Relax (HF tea-range "Since 2003" Vox Remotion reel, 2026-10-09)
+Health Fields Liv Detox (HF tea-range "Since 2003" Vox Remotion reel, 2026-10-09)
+Pusht Organic Amaranth (Rajgira) Flour 500g (Navratri Google Flow stills + Remotion assembly reel, 2026-10-12)
+greendipz Tomato Ketchup (Remotion "Flavour Wheel" 4-SKU range reel, 2026-10-12)
+greendipz Salsa Mexicana 325g (Remotion "Flavour Wheel" 4-SKU range reel, 2026-10-12)
+greendipz Rogan Josh Gravy (Remotion "Flavour Wheel" 4-SKU range reel, 2026-10-12)
+greendipz Sriracha Hot Chilli Sauce (Remotion "Flavour Wheel" 4-SKU range reel, 2026-10-12)
+Health Fields Organic Moringa Powder 100g (Remotion Pluckk-style powder collection reel, 2026-10-13)
+Health Fields Organic Triphala Powder 100g (Remotion Pluckk-style powder collection reel, 2026-10-13)
+Health Fields Organic Ashwagandha Powder 100g (Remotion Pluckk-style powder collection reel, 2026-10-13)
+Health Fields Organic Barnyard (Sanwa) Millet (Biomart Navratri "5 things that run out" countdown Remotion reel, 2026-10-16)
+Pusht Organic Besan 500gm (Biomart Navratri "5 things that run out" countdown Remotion reel, 2026-10-16)
+Pusht Organic Chana Whole / Kala Chana (Biomart Navratri "5 things that run out" countdown Remotion reel, 2026-10-16)
+Health Fields Organic Black Mustard Oil 1L (Biomart Navratri "5 things that run out" countdown Remotion reel, 2026-10-16)
+Pusht Organic Sona Masoori Rice 1kg (Biomart Navratri "5 things that run out" countdown Remotion reel, 2026-10-16)
+greendipz Paneer Makhani Gravy 370g (Remotion hybrid deconstruction reel — "restaurant makhani, skip the restaurant", 2026-10-18 — deliberate reuse approved; all other in-stock greendipz SKUs already used, only unused SKU sold out)
+Caveman Organic Fit-o-Milleto Cookies (Caveman Dussehra "Shera" survivor-squad reel — Google Flow stills + Remotion assembly, 2026-10-20)
+Caveman Kodo Coco Fun Cookies (Caveman Dussehra "Shera" survivor-squad reel — Google Flow stills + Remotion assembly, 2026-10-20 — deliberate reuse approved for this reel)
+Caveman Organic Roasted Pumpkin Seeds (Caveman Dussehra "Shera" survivor-squad reel — Google Flow stills + Remotion assembly, 2026-10-20 — deliberate reuse approved for this reel)
+Caveman Bakkit Fruit & Nut Millet Cookies (Caveman Dussehra "Shera" survivor-squad reel — Google Flow stills + Remotion assembly, 2026-10-20)
+Pusht Organic Arhar Dal / Toor Dal (RELATE "you cook this without thinking" reel — Google Flow image-to-video clips with baked VO+SFX + Remotion assembly: text, music, CTA, 2026-10-21)
+greendipz Butter Chicken Gravy 370g (RELATE/DEBATE "Pick a side" BC-vs-PM reel — Google Flow image-to-video clips with baked VO+SFX + Remotion assembly: Anton/Inter typography, VS face-off, music, CTA, 2026-10-23 — deliberate reuse approved; all in-stock greendipz SKUs already used)
+greendipz Paneer Makhani Gravy 370g (RELATE/DEBATE "Pick a side" BC-vs-PM reel — Google Flow image-to-video clips with baked VO+SFX + Remotion assembly, 2026-10-23 — deliberate reuse approved)
+Health Fields Organic Tulsi Green Tea Premium (Biomart "One Saturday cart, three weeks of guests" FOR-EVERYBODY cross-brand cart reel — Google Flow image-to-video clips with baked VO+SFX + Remotion assembly, 2026-10-24 — light reuse of Tulsi Green Tea family approved; welcome-chai beat)
+CaveMan Organic Roasted Cashews 200g (Biomart "One Saturday cart" FOR-EVERYBODY cart reel — Google Flow + Remotion, 2026-10-24 — light reuse approved; nibbles-bowl beat)
+Caveman Bakkit Cashew & Pista Cookies (Biomart "One Saturday cart" FOR-EVERYBODY cart reel — Google Flow + Remotion, 2026-10-24 — fresh; cookie-tray beat)
+Pusht Organic Cold-Pressed Groundnut Oil 1L (Biomart "One Saturday cart" FOR-EVERYBODY cart reel — Google Flow + Remotion, 2026-10-24 — fresh; fry-up beat)
 ```
 
 Add new products to this list immediately after each reel is built.
@@ -837,8 +873,20 @@ Available formats — select based on product and content angle:
 ## CURRENT STATE TRACKING
 
 ### VEE Template Count
-Last assigned template: **T90** (Cinematic Cuisine Hero Trio — greendipz, assigned 2026-09-08)
-Next new template: **T91**
+Last assigned template: **T112** (Mood-Ring Tea Range Carousel — EDUCATE/RELATE 7-slide HF tea-range carousel reverse-engineered from a mood-wheel clock reference + matcha-mood seamless carousel + Serene-Leaf oversized-type poster; clock-ring mood-wheel cover of 5 real-liquor teacups on cream, 5 Serene-Leaf oversized-type-behind-cup mood slides with hairline no-chip ingredient callouts, pack-row shop close with 5 pack refs + preservation clause; teal #1A6B5A + cream world tinted per cup colour, model gpt-image-2.5-sunburst, quality xhigh for type slides / max for pack row; all text baked, NO DOTS; first used Health Fields "A slow Saturday, in five cups" herbal tea range mood carousel, assigned 2026-10-24)
+
+Previous: **T111** (Deep-Field Shadow-Play Product Ad Poster — CONVERT/RELATE single-SKU product-ad poster reverse-engineered from a flat colour-field tea ad ("MONATEA · SIP RELAX REBALANCE"); one GPT Image 2.5 create-new scene with pack ref + preservation clause, all text baked; vertical 4:5 matte deep single-colour field with raking botanical leaf-shadows, centred lit pack hero throwing one long shadow, offset steaming cup, loose blooms at base; ivory tonal type — serif headline + spaced sans subline below the pack, bottom row of three hairline line-icon callouts (no chips, labels from the Protocol 3 KEEP column), quiet baked website CTA; brand world adapts via the pack's own palette; first used Health Fields Calming Chamomile "A fasting day, made kind" Papankusha Ekadashi fasting-day ad, assigned 2026-10-22)
+
+Previous: **T110** (Cream-Teal Dish-Hero Product Poster — EDUCATE single-SKU product hero reverse-engineered from a Tito's Organic "Flavor of Goodness" rice ad; one GPT Image 2.5 create-new scene with pack ref + preservation clause, all text baked; vertical 4:5 split of warm cream negative space + a deep organic disc the real pack rises from, cooked-dish bowl + ceramic pinch-dish of raw grain + soft paddy stalks + dotted-swirl accent; two-tone bold-script headline with gold arrow, stacked serif descriptor, three certification-anchored white line-icon badges on hairline dividers (no chips), quiet baked website CTA; rustic wooden spoon swapped for clean ceramic per the prop ban; brand world adapts via the brand's style-tag cluster; first used Health Fields Organic Black Rice "Deep colour / Deep flavour" dish-hero, assigned 2026-10-21)
+
+Previous: **T109** (Annotated Oil-Label Teardown Carousel — EDUCATE 5-slide save-bait carousel that teaches label-reading by annotating an oil bottle with hairline pointers; real brand pack hero on cover + payoff slides with preservation clause, generic unbranded bottle on the 3 teaching slides so no claim is misattributed; one cream "good" callout vs one muted-red "misleading" callout per teaching slide, no chips; premium editorial register not clip-art infographic; brand world adapts via that brand's style-tag cluster; first used Pusht Organic Cold Pressed Sunflower Oil "Read the back, not the front" oil-label teardown, assigned 2026-10-21)
+
+Previous: **T108** (Navratri Bhog Pantry Grouped-Checklist Carousel — Biomart curator-voice cross-brand carousel that holds 7-9 packs without overwhelm by grouping them into 3 jobs across 5 slides instead of ranking one-per-slide; reuses the T85/T79 market-green world; first used Durga Ashtami + Maha Navami "Navratri Bhog Shelf" 8-pack EDUCATE/CONVERT carousel, assigned 2026-10-19)
+
+Previous: **T107** (Caveman Bold-Typographic Carousel Set — RELATE 6-slide story carousel reverse-engineered from a Pinterest bold-typographic food carousel; dark Cave Red + cream world, giant condensed display caps + tiled background wordmark echo, green pack preserved on product slides, cookie macros on type slides, baked caveman.co.in CTA on cover + end-frame, first used Caveman Kodo Coco Fun study-snack carousel, assigned 2026-10-17)
+
+Previous: **T106** (greendipz Sauce-Hero Poster — CONVERT single-SKU sauce hero reverse-engineered from a Pinterest "Simple as Sauce" food-brand ad; flat vivid-green field + red brush-script headline + drenched sauced-noodle bowl + single red sauce ribbon arc + corner jar lockup + hairline callouts, in greendipz green+red world, first used greendipz Schezwan Sauce 240g, assigned 2026-10-15)
+Next new template: **T113**
 Always grep `Visual_Execution_Engine_v4_txt.txt` for the last T-number before assigning new ones.
 T56-T60 are reel thumbnail templates (1:1 square) for grid coherence.
 

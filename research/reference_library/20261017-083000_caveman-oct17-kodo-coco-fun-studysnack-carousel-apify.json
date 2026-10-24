@@ -1,0 +1,18 @@
+{
+  "timestamp": "20261017-083000",
+  "tag": "caveman-oct17-kodo-coco-fun-studysnack-carousel-apify",
+  "source": "apify:epctex/pinterest-scraper (manual run — brahhm-studio MCP offline this session)",
+  "run_id": "1GN2bTsU10vevtDmy",
+  "queries": [
+    "snack carousel design",
+    "food carousel instagram",
+    "instagram carousel design"
+  ],
+  "pin_count": 10,
+  "shortlisted": [
+    {"ref": "A", "pin": "https://www.pinterest.com/pin/e1_AfqPShz_LufaJ8RvzIihEComFHt91HOfUhOYyvmoPrkzr9C6SYpw/", "note": "narrative story-arc carousel (cafe/sandwich) — light+dark panels, serif + italic script", "img": "https://i.pinimg.com/originals/80/01/1e/80011e68d7a469774a8b1b4134b1a4b9.jpg"},
+    {"ref": "B_CHOSEN", "pin": "https://www.pinterest.com/pin/e1_AfqPShzJx7wGYdZeoNmjY-bCkXLpXcAVPVc1br-25KTOAteqH3LWOw/", "note": "bold typographic 6-slide set (pizza) — blobby display wordmark, repeated bg type echo, product centered, high contrast. Chosen for Caveman Kodo Coco Fun -> T107", "img": "https://i.pinimg.com/originals/89/fc/5e/89fc5e17d53662e2ef510381a9af07df.jpg"},
+    {"ref": "C", "pin": "https://www.pinterest.com/pin/e1_AfqPShxrOEMXmhums5-6-JdRKBLaF7KFwPbPtE6A5q3KYdOVWm-kjg/", "note": "numbered-list carousel (yellow burgers) — 01/02/03 photo tiles", "img": "https://i.pinimg.com/originals/77/21/bd/7721bdefe019ffc5e846f498650464f1.jpg"}
+  ],
+  "used_for": "2026-10-17 Caveman Kodo Coco Fun RELATE student-snack carousel (VEE T107)"
+}

@@ -1,6 +1,25 @@
 import {Composition, Folder} from 'remotion';
 import {SetupCheck} from './SetupCheck';
 import {Reel as HFChamomileReel} from './reels/2026-10-01_healthfields_chamomile-9pm-cup/Reel';
+import {Reel as PushtRedBasmatiReel, PUSHT_RED_BASMATI_DURATION} from './reels/2026-10-05_pusht_red-basmati/Reel';
+import {Reel as CavemanJowarPistaReel, CAVEMAN_JOWAR_PISTA_DURATION} from './reels/2026-10-05_caveman_jowar-pista/Reel';
+import {Reel as BiomartFourMilletsReel, BIOMART_FOUR_MILLETS_DURATION} from './reels/2026-10-07_biomart_four-millets/Reel';
+import {Reel as CavemanSinghadaReel, CAVEMAN_SINGHADA_DURATION} from './reels/2026-10-08_caveman_singhada/Reel';
+import {Reel as CavemanSinghadaV2, CAVEMAN_SINGHADA_V2_DURATION} from './reels/2026-10-08_caveman_singhada/v2/Reel';
+import {Reel as HFTeaHeritageReel, HF_TEA_HERITAGE_DURATION} from './reels/2026-10-09_healthfields_tea-heritage/Reel';
+import {Reel as PushtOilsReel, PUSHT_OILS_DURATION} from './reels/2026-10-10_pusht_cold-pressed-oils/Reel';
+import {Reel as PushtOilsReelV4} from './reels/2026-10-10_pusht_cold-pressed-oils/ReelV4';
+import {VoxReel as PushtOilsVoxReel, PUSHT_OILS_DURATION as PUSHT_OILS_VOX_DURATION} from './reels/2026-10-10_pusht_cold-pressed-oils/VoxReel';
+import {Reel as PushtAmaranthReel, AMARANTH_RAJGIRA_DURATION} from './reels/2026-10-12_pusht_amaranth-rajgira/Reel';
+import {ReelV2 as PushtAmaranthReelV2, AMARANTH_RAJGIRA_V2_DURATION} from './reels/2026-10-12_pusht_amaranth-rajgira/ReelV2';
+import {Reel as GreendipzFlavourWheelReel, GREENDIPZ_FLAVOUR_WHEEL_DURATION} from './reels/2026-10-12_greendipz_flavour-wheel/Reel';
+import {Reel as HFPowderCollectionReel, HF_POWDER_COLLECTION_DURATION} from './reels/2026-10-13_healthfields_powder-collection/Reel';
+import {Reel as BiomartNavratri5Reel, NAVRATRI_5_DURATION} from './reels/2026-10-16_biomart_navratri-5-essentials/Reel';
+import {Reel as GreendipzPaneerMakhaniReel, PANEER_MAKHANI_DURATION} from './reels/2026-10-18_greendipz_paneer-makhani/Reel';
+import {Reel as CavemanSheraReel, CAVEMAN_SHERA_DURATION} from './reels/2026-10-20_caveman_shera/Reel';
+import {Reel as PushtArharDalReel, ARHAR_DAL_DURATION} from './reels/2026-10-21_pusht_arhar-dal/Reel';
+import {Reel as GreendipzBcVsPmReel, BC_VS_PM_DURATION} from './reels/2026-10-23_greendipz_bc-vs-pm/Reel';
+import {Reel as BiomartFestivalCartReel, FESTIVAL_CART_DURATION} from './reels/2026-10-24_biomart_festival-cart/Reel';
 
 // Register every reel here as its own <Composition>, inside the "Reels" folder.
 // Each reel's code lives in src/reels/<YYYY-MM-DD>_<brand>_<slug>/ (see skills/remotion-reels/SKILL.md).
@@ -9,12 +28,182 @@ export const RemotionRoot: React.FC = () => {
     <>
       <Folder name="Reels">
         <Composition
+          id="reel-2026-10-24-biomart-festival-cart"
+          component={BiomartFestivalCartReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={FESTIVAL_CART_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-23-greendipz-bc-vs-pm"
+          component={GreendipzBcVsPmReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={BC_VS_PM_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-21-pusht-arhar-dal"
+          component={PushtArharDalReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={ARHAR_DAL_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-20-caveman-shera"
+          component={CavemanSheraReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={CAVEMAN_SHERA_DURATION}
+        />
+        <Composition
           id="reel-2026-10-01-healthfields-chamomile-9pm-cup"
           component={HFChamomileReel}
           width={1080}
           height={1920}
           fps={30}
           durationInFrames={738}
+        />
+        <Composition
+          id="reel-2026-10-05-pusht-red-basmati"
+          component={PushtRedBasmatiReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={PUSHT_RED_BASMATI_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-05-caveman-jowar-pista"
+          component={CavemanJowarPistaReel}
+          width={1080}
+          height={1350}
+          fps={30}
+          durationInFrames={CAVEMAN_JOWAR_PISTA_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-07-biomart-four-millets"
+          component={BiomartFourMilletsReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={BIOMART_FOUR_MILLETS_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-08-caveman-singhada"
+          component={CavemanSinghadaReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={CAVEMAN_SINGHADA_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-08-caveman-singhada-v2"
+          component={CavemanSinghadaV2}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={CAVEMAN_SINGHADA_V2_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-09-healthfields-tea-heritage"
+          component={HFTeaHeritageReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={HF_TEA_HERITAGE_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-10-pusht-cold-pressed-oils"
+          component={PushtOilsReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={PUSHT_OILS_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-10-pusht-cold-pressed-oils-v4"
+          component={PushtOilsReelV4}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={PUSHT_OILS_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-10-pusht-cold-pressed-oils-vox-v5"
+          component={PushtOilsVoxReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={PUSHT_OILS_VOX_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-12-pusht-amaranth-rajgira"
+          component={PushtAmaranthReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={AMARANTH_RAJGIRA_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-12-pusht-amaranth-rajgira-v2"
+          component={PushtAmaranthReelV2}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={AMARANTH_RAJGIRA_V2_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-12-greendipz-flavour-wheel"
+          component={GreendipzFlavourWheelReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={GREENDIPZ_FLAVOUR_WHEEL_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-13-healthfields-powder-collection"
+          component={HFPowderCollectionReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={HF_POWDER_COLLECTION_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-16-biomart-navratri-5-essentials"
+          component={BiomartNavratri5Reel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={NAVRATRI_5_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-18-greendipz-paneer-makhani"
+          component={GreendipzPaneerMakhaniReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={PANEER_MAKHANI_DURATION}
+          defaultProps={{}}
         />
       </Folder>
       <Folder name="Utilities">
@@ -23,3 +212,5 @@ export const RemotionRoot: React.FC = () => {
     </>
   );
 };
+
+

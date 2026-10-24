@@ -1,0 +1,140 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "kala_A_ipa": {
+      "duration": 1.048,
+      "words": [
+        {
+          "text": "kala",
+          "start": 0,
+          "end": 0.321
+        },
+        {
+          "text": "chana",
+          "start": 0.321,
+          "end": 1.046
+        }
+      ]
+    },
+    "kala_B_spelled": {
+      "duration": 0.929,
+      "words": [
+        {
+          "text": "kaala",
+          "start": 0,
+          "end": 0.272
+        },
+        {
+          "text": "chaana",
+          "start": 0.272,
+          "end": 0.922
+        }
+      ]
+    },
+    "kala_C_syllables": {
+      "duration": 0.972,
+      "words": [
+        {
+          "text": "kaa",
+          "start": 0,
+          "end": 0.115
+        },
+        {
+          "text": "laa",
+          "start": 0.115,
+          "end": 0.253
+        },
+        {
+          "text": "chaa",
+          "start": 0.253,
+          "end": 0.465
+        },
+        {
+          "text": "naa",
+          "start": 0.465,
+          "end": 0.928
+        }
+      ]
+    },
+    "kala_D_longvowel": {
+      "duration": 1.091,
+      "words": [
+        {
+          "text": "kala",
+          "start": 0,
+          "end": 0.341
+        },
+        {
+          "text": "chana",
+          "start": 0.341,
+          "end": 1.091
+        }
+      ]
+    },
+    "samak_A_ipa": {
+      "duration": 1.037,
+      "words": [
+        {
+          "text": "samak",
+          "start": 0.001,
+          "end": 0.376
+        },
+        {
+          "text": "millet",
+          "start": 0.376,
+          "end": 1.001
+        }
+      ]
+    },
+    "samak_B_spelled": {
+      "duration": 1.062,
+      "words": [
+        {
+          "text": "saamak",
+          "start": 0.062,
+          "end": 0.412
+        },
+        {
+          "text": "millet",
+          "start": 0.412,
+          "end": 1.037
+        }
+      ]
+    },
+    "samak_C_syllables": {
+      "duration": 1.056,
+      "words": [
+        {
+          "text": "saa",
+          "start": 0.045,
+          "end": 0.183
+        },
+        {
+          "text": "mak",
+          "start": 0.183,
+          "end": 0.37
+        },
+        {
+          "text": "millet",
+          "start": 0.37,
+          "end": 1.02
+        }
+      ]
+    },
+    "samak_D_longvowel": {
+      "duration": 1.043,
+      "words": [
+        {
+          "text": "samak",
+          "start": 0.057,
+          "end": 0.382
+        },
+        {
+          "text": "millet",
+          "start": 0.382,
+          "end": 1.007
+        }
+      ]
+    }
+  }
+}

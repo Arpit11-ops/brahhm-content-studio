@@ -15,14 +15,18 @@ This skill assumes:
 - The pack reference file path(s) is known (Point 7's upload flag line, sourced from `C:\Users\arpit\Documents\storage\arpan organic\[brand]\...`). Multi-pack renders may attach 2-5 refs — order matters (Image 1 first, Image 2 second, etc, matching the role assignment in the prompt).
 - Puran has already confirmed Point 6 (in-image text table). Do not run this skill before Point 6 confirmation — that is a Protocol 6 gate.
 
-## Model tier picker (2.5 API)
+## Model and quality tiers — API / ChatGPT only, never sent to Codex
+
+> **Codex's built-in image tool has no model, size or quality settings.** If the exec instruction *demands* `gpt-image-2.5-flare`, a size or a quality tier, Codex reads the request as unmet and **refuses to call the tool at all**. It reports "no controls to select…", saves nothing, and exits in about 30 s. This was confirmed 2026-10-08: 2 of 7 renders refused under the old wording, and 7 of 7 succeeded once it was relaxed. Keep the tiers below in the Point 7 header for Puran's reference and the manual ChatGPT path. Do **not** put them in the Codex exec instruction. Shape goes in the prompt text ("Square 1:1", "Vertical 2:3") plus a soft "Preferred shape" line.
+
+### Model tier picker (2.5 API)
 
 - **Default → `gpt-image-2.5-flare`** — daily posts, single-pack heroes, most carousels. Speed-optimized, same quality as the ChatGPT UI, 50% lower latency than 2.0.
 - **Premium → `gpt-image-2.5-sunburst`** — HF wellness hero, Caveman lookbook, any multi-pack composition, any post where label distortion is fatal. Longer generation, tighter edit precision.
 
 Puran can request premium explicitly ("run sunburst" / "premium render") or the skill auto-routes to sunburst when the prompt contains 2+ pack references OR the brand is HF or Caveman AND the render is a hero shot.
 
-## Quality tier picker
+### Quality tier picker
 
 - `high` (default) — standard posts
 - `xhigh` — information-dense EDUCATE posts, T75 Amazon A+ carousels, HF callout-heavy hero shots, price-pill + trust-ribbon + multi-callout compositions
@@ -32,8 +36,13 @@ Puran can override ("run xhigh" / "max quality") or the skill auto-bumps to xhig
 
 ## Binary and paths
 
-- Codex CLI binary: `C:/Users/arpit/AppData/Local/OpenAI/Codex/bin/c6fe824d725f02d7/codex.exe` — the live desktop binary. The old sandbox binary at `/c/Users/arpit/.codex/.sandbox-bin/codex.exe` is outdated (uses a stale model whitelist that server-side rolled off ChatGPT-account tier on 2026-09-25) and MUST NOT be used. If the live-binary path changes on a Codex desktop update, re-derive it from `CODEX_CLI_PATH` in `~/.codex/config.toml`.
-- Scratchpad root for prompt files: `C:\Users\arpit\AppData\Local\Temp\claude\C--NITRO-4-BACKUP-IMPORTANT-WORK-brahhm-content-studio\<session>\scratchpad\` — Claude Code sets this per session, use whatever value appears in the `Scratchpad Directory` note at the top of the session.
+- **Codex CLI binary: never hardcode it. Resolve it from config on every run.** The desktop app moves the binary to a new hashed folder on each update (`c6fe…` → `a51e…` → `5ea2…` within two weeks), so any path written here goes stale. Always run:
+  ```bash
+  CODEX="$(sed -n "s/^CODEX_CLI_PATH = '\(.*\)'/\1/p" ~/.codex/config.toml | sed 's#\\#/#g')"
+  ```
+  Never use the sandbox binary at `/c/Users/arpit/.codex/.sandbox-bin/codex.exe`. Its model whitelist went stale server-side on 2026-09-25.
+- **Codex saves to a path without spaces; you copy it into the repo.** Codex's internal `cmd.exe /c copy` breaks on paths with spaces (`NITRO 4 BACKUP`, `IMPORTANT WORK`). The render succeeds but delivery fails. So point Codex at the session scratchpad, which has no spaces, then `cp` the PNG into the repo asset folder yourself.
+- Scratchpad root: `C:\Users\arpit\AppData\Local\Temp\claude\C--NITRO-4-BACKUP-IMPORTANT-WORK-brahhm-content-studio\<session>\scratchpad\`. Use whatever value appears in the `Scratchpad Directory` note at the top of the session.
 - Asset output root: `research/prompts/assets/`
 - Per-post asset folder: `research/prompts/assets/YYYY-MM-DD_<brand>_<slug>/`
 - File naming: `hero.png` for the first attempt, `hero_v2.png`, `hero_v3.png`, etc. for iteration re-runs after feedback.
@@ -65,44 +74,55 @@ Use the same folder across iterations of the same post so `hero.png`, `hero_v2.p
 
 ### 3. Invoke Codex
 
-Call Codex CLI with `exec --dangerously-bypass-approvals-and-sandbox` so it runs non-interactively without prompting Puran for approvals mid-turn. The instruction to Codex must be direct: read the prompt file verbatim, use the pack as a visual reference, call the image tool once, save to the exact output path. Do not let Codex summarise or rewrite the prompt.
+Call Codex CLI with `exec --dangerously-bypass-approvals-and-sandbox` so it runs non-interactively. The instruction must be direct (read the prompt file verbatim, attach refs in order, call the tool once, save to the given path) and must **not** ask for a model, size or quality the tool can't set.
 
 ```bash
-"C:/Users/arpit/AppData/Local/OpenAI/Codex/bin/c6fe824d725f02d7/codex.exe" exec \
-  --dangerously-bypass-approvals-and-sandbox \
-  "Generate a single image using your native image generation tool with model gpt-image-2.5-flare (or gpt-image-2.5-sunburst for premium renders). The full image prompt is in this file: <PROMPT_FILE_PATH> — read it and pass it verbatim to your image tool. Use the product pack photo(s) at these paths as visual references in the exact order given: Image 1 = <PACK_1_PATH>, Image 2 = <PACK_2_PATH> (add more numbered entries only if the prompt's reference-role assignment lists more). Aspect ratio 4:5 vertical (or 1:1 / 9:16 per the prompt's stated ratio), quality high (or xhigh / max per skill directive). Save the generated PNG to: <OUTPUT_PATH>. Do not modify the prompt text, do not summarize it, do not swap the model, do not write any code, do not reorder or drop reference images, just call your image generation tool once with the exact prompt and reference image(s) in the given order." \
-  2>&1 | tail -30
+CODEX="$(sed -n "s/^CODEX_CLI_PATH = '\(.*\)'/\1/p" ~/.codex/config.toml | sed 's#\\#/#g')"
+"$CODEX" exec --dangerously-bypass-approvals-and-sandbox \
+  "Use your built-in image generation tool to create exactly one image. The full image prompt is in this file: <PROMPT_FILE_PATH> — read it and pass it to the image tool verbatim, character for character, without condensing or rewriting it. Use the reference image(s) at these paths, attached in this exact order: Image 1 = <PACK_1_PATH>, Image 2 = <PACK_2_PATH>. Your image tool has no model, size or quality settings; that is expected and fine — use its defaults and proceed with the call. Preferred shape for this image: <1024x1024 | 1024x1536 | 1536x1024>. After the tool returns, save the resulting PNG to exactly this path: <SCRATCHPAD_OUTPUT_PATH_NO_SPACES> . Call the image tool exactly once. Do not write code, do not use Python, do not call any API directly." \
+  > "<SCRATCHPAD>/<name>.codex.log" 2>&1
 ```
 
-Wrap this in a single Bash tool call with `timeout: 420000` (7 minutes) — image gen typically finishes in 60–120 seconds but occasionally takes longer under load.
+Wrap this in one Bash call with `timeout: 420000`. A render normally takes 60–100 s. Drop the reference line entirely for asset renders that have no pack ref.
 
 Notes on the instruction wording:
-- **"Read it and pass it verbatim"** — Codex has a tendency to condense long prompts before sending them to the image tool. The explicit "verbatim" plus "do not modify, do not summarise" fights that instinct. Protocol 6 v3.4 prompts (with preservation clauses + ref-role assignments + appears-exactly-once specs) are engineered for GPT Image 2.5, not for a summariser.
-- **"Do not write any code"** — Codex will otherwise sometimes try to write a Python wrapper that calls the OpenAI API directly. That wastes tokens and fails. Its built-in image tool is faster and correctly authenticated.
-- **"Do not reorder or drop reference images"** — 2.5 respects role assignments (Image 1 / Image 2) cleanly ONLY when the attachment order matches the prompt's assignment. Codex will occasionally strip refs or reorder them.
-- **"Do not swap the model"** — Codex sometimes falls back to older models when the requested one is congested. Explicit lock stops that.
-- **Aspect ratio** — 4:5 vertical is the Content Studio default for feed posts. For carousels use 4:5. For stories or reel end-frames use 9:16. For 1:1 grid coherence thumbnails, 1:1. Pass the correct ratio explicitly.
+- **"Has no model, size or quality settings; that is expected and fine"**: this line is what stops the refusal. Remove it and Codex may decline the call.
+- **"Verbatim, character for character, without condensing"**: Codex otherwise tends to summarise long Protocol 6 prompts before sending them.
+- **"Do not write code / Python / API"**: otherwise Codex sometimes writes a wrapper script instead of using its tool.
+- **"Attached in this exact order"**: 2.5 respects Image 1 / Image 2 role labels only when the attachment order matches the prompt.
+- **Shape**: put the ratio in the prompt text itself ("Square 1:1", "Vertical 2:3"). The "Preferred shape" line is a soft hint. Codex's 1:1 default came back at 1254×1254. For a strict 4:5 feed crop, render and crop, or see `feedback_codex_4_5_aspect`.
+
+**Sequential only, never parallel.** Concurrent jobs copy each other's PNGs out of the shared `~/.codex/generated_images` cache. For a batch of assets, use a runner script that loops through the jobs one at a time and skips any output that already exists.
 
 ### 4. Verify and deliver
 
-Codex prints a confirmation line ending in the copied output path (Codex saves to its own cache under `.codex/generated_images/` then copies to the destination you gave it). Confirm the PNG exists:
+Codex's own "done" message is not proof. Check the file:
 
 ```bash
-ls -la "research/prompts/assets/YYYY-MM-DD_<brand>_<slug>/"
+ls -la "<SCRATCHPAD_OUTPUT_PATH>" && md5sum "<SCRATCHPAD_OUTPUT_PATH>"
 ```
 
-Then deliver it to Puran:
+- **File present**: copy it into the repo, e.g. `cp "<scratch>/hero.png" "research/prompts/assets/<folder>/hero.png"`, then **Read the image** to inspect it before sending.
+- **File missing**: read the tail of `<name>.codex.log`.
+  - If it contains *"no controls"*, *"can't guarantee"* or *"did not call"*, Codex **refused**. Fix the wording (step 3) and rerun.
+  - Otherwise the render probably succeeded but the save failed (ghost-save). Recover the newest PNG written after the job started:
+    ```bash
+    find /c/Users/arpit/.codex/generated_images -name "*.png" -newermt "@<job_start_epoch>" -printf "%T@ %p\n" | sort -n | tail -1
+    ```
+- md5 every output. Two jobs returning the same md5 means cache cross-contamination, almost always from parallel runs.
+
+Then deliver:
 
 ```
 SendUserFile({
-  files: ["research/prompts/assets/YYYY-MM-DD_<brand>_<slug>/hero.png"],
+  files: ["<absolute repo path>/hero.png"],
   caption: "<Brand> <date> · <angle> — <one-line what to check>",
   status: "proactive",
   display: "render"
 })
 ```
 
-Caption pattern: brand + date + angle name + a specific "look for X" note (label fidelity, callout legibility at thumbnail scale, seed mound shape, colour warmth, baked CTA presence — whatever Point 6 emphasised).
+Use the absolute path. A relative path fails if the shell's working directory has drifted into `remotion/`.
 
 ### 5. Iterate on feedback — SURGICAL EDIT FIRST, regen only if needed
 
@@ -118,9 +138,9 @@ When Puran flags something off (typography too small, chip colours wrong, mound 
 2. Write this as a small edit-prompt file: `<brand>_<slug>_edit_v2.txt`
 3. Run Codex again with the previous `hero.png` as the base image:
    ```bash
-   "C:/Users/arpit/AppData/Local/OpenAI/Codex/bin/c6fe824d725f02d7/codex.exe" exec \
-     --dangerously-bypass-approvals-and-sandbox \
-     "Edit the image at <PREVIOUS_HERO_PATH> using your native image edit tool with model gpt-image-2.5-flare. The edit instruction is in this file: <EDIT_FILE_PATH> — read it and pass it verbatim to your image tool. Save the edited PNG to: <OUTPUT_PATH>." \
+   CODEX="$(sed -n "s/^CODEX_CLI_PATH = '\(.*\)'/\1/p" ~/.codex/config.toml | sed 's#\\#/#g')"
+   "$CODEX" exec --dangerously-bypass-approvals-and-sandbox \
+     "Use your built-in image tool to edit the image at <PREVIOUS_HERO_PATH>. The edit instruction is in this file: <EDIT_FILE_PATH> — read it and pass it to the tool verbatim. The tool has no model, size or quality settings; that is expected — use its defaults and proceed. Save the edited PNG to exactly: <SCRATCHPAD_OUTPUT_PATH> . Call the tool once. Do not write code." \
      2>&1 | tail -30
    ```
 4. Save to `hero_v2.png` in the same asset folder.
@@ -136,6 +156,27 @@ When Puran flags something off (typography too small, chip colours wrong, mound 
 Keep every version on disk. Puran often compares v1 vs v2 to decide which direction is closer.
 
 ## Failure modes and how to catch them
+
+**Codex refuses to call the image tool (most common since late Sept 2026).**
+Symptom: job ends in about 30 s, no PNG, and the log says something like "the available image tool has no controls to select gpt-image-2.5-flare, set 1024×1024, or set high quality… I did not call it."
+Cause: the exec instruction demanded a model, size or quality the built-in tool can't set.
+Fix: use the step 3 wording, which states those settings don't exist and to use the defaults. Do not retry the old wording; it fails non-deterministically.
+
+**Binary not found / outdated binary.**
+Cause: a Codex desktop update moved it to a new hashed folder.
+Fix: always resolve `CODEX` from `~/.codex/config.toml` (see Binary and paths). Never hardcode it.
+
+**Killed a runner, but a render keeps going.**
+Stopping the parent shell does not kill the `codex.exe exec` child, and a loop script can keep launching jobs, so you end up with two runners writing to the same cache. Find your jobs by command line and kill only `codex.exe … exec` processes and their runner `bash` tree:
+```powershell
+Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*codex.exe*exec*' -or $_.CommandLine -like '*run_codex*' } | Select ProcessId,ParentProcessId,CreationDate,CommandLine
+```
+**Never kill the `codex.exe … app-server` process.** That is Puran's IDE ChatGPT extension, not a render.
+
+**Render succeeded, file missing (ghost-save or short-path copy bug).**
+Cause: the save or copy step failed, usually on a path with spaces.
+Fix: always target a scratchpad path without spaces, and recover from the cache with `find … -newermt` (step 4).
+
 
 **Codex silently condensed the prompt.**
 Symptom: image lacks text zones, chips missing, or the wrong headline appears. Cause: Codex summarised before calling the image tool.

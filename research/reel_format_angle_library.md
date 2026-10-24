@@ -143,3 +143,30 @@ Re-scrape and update this file every 30 days OR when:
 - A new Instagram format goes viral in India (check passionbits monthly)
 - One of the 5 Brahhm brands adds a new SKU category
 - A previous format we ran twice underperforms — retire it here
+
+---
+
+# ADDENDUM — October 8, 2026 refresh (Caveman lane)
+
+Source: `research/reel_scrape_2026-10-08_caveman_lane.md` (75 reels, Jul 27 → Oct 7, from slurrpfarm / yogabars.in / earlyfoods / thewholetruthfoods). Read that file for the full leaderboard and reasoning.
+
+## New formats
+
+| # | Format | Structure | Best angle | Notes |
+|---|---|---|---|---|
+| 31 | Label-Flip Weighing-Scale Audit | Pack flipped to back → declared % read aloud → product on weighing scale proving the gram claim → no verdict from presenter, the pack convicts itself | ATTACK — category lie, EDUCATE — decode | `thebombaydon` 239K in Hindi. Label Padhega India as physical demo. Most Caveman-native format in the scrape. Safer and stronger as a SELF-audit of our own pack than as a competitor attack |
+| 32 | Kid-Demand Quote Hook | Opens on quoted child dialogue ("Mumma, I'm hungry!") → answers it with the SKU → short stack of negative proofs (no maida, air-dried not fried, no preservatives) | RELATE — mom/parent | slurrpfarm's 5.17M and 2.37M reels both use this. Brand-owned, NOT UGC. Product arrives as the answer to a question already asked |
+| 33 | Mystery Ingredient Chef Experiment | N chefs handed one undisclosed ingredient, told to go wild → reveal at end | CONVERT — proof | TWT 522K. Needs real budget + chefs. Parked, not feasible yet |
+
+## Corrections to PART C
+
+**Finding #6 — REVISED.** Previously: "longer reels only work with a genuinely deep story." That is wrong. yogabars.in did **8.9M views at 90 seconds** on nothing but a withheld payoff ("the next breakthrough in protein wasn't more protein… watch till the end"). Length is bought by an unresolved question, not by duration discipline. A 90s open loop beat every short reel in the October cohort.
+
+**Finding #3 — REVISED.** Mom-UGC creator partnerships are no longer Slurrp Farm's scaling engine. Those posts still sit at 40K–256K exactly as recorded in July. Their **brand-owned** kid-quote launches now do 2.4M–5.2M — roughly 20x the UGC. The engine moved in-house.
+
+**Finding #7 — HOLDS, with nuance.** Hashtag count is not a lever at this scale. The 2.37M noodles reel ran zero; the 5.17M cookie reel ran five.
+
+**New finding #8 — negative proof outperforms positive claim.** Every slurrpfarm winner lists what is absent (no maida, no palm oil, not deep-fried) rather than what is present. Our Protocol 3 claims discipline and the higher-performing construction are the same construction.
+
+## Next re-scrape due
+**2026-11-07.** Re-run the same four accounts plus the organic-food cohort for the HF/Pusht/Biomart lanes, which were not covered in this refresh.

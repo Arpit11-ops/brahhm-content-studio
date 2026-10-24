@@ -1,0 +1,13 @@
+Track:    Folk Acoustic Upbeat
+Artist:   331music
+Source:   https://pixabay.com/music/folk-folk-acoustic-upbeat-591941/
+CDN URL:  https://cdn.pixabay.com/download/audio/2026/08/26/audio_4df2b7e73b.mp3
+File:     folk-acoustic-upbeat.mp3 (128.18s, 256 kbps)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Reused:   2026-10-16 for the Biomart Navratri "5 things that run out" countdown reel.
+          Originally downloaded 2026-10-07 for the Biomart four-millet reel; reused here
+          (Puran authorised "add suitable music"). Upbeat festive-leaning folk acoustic,
+          flat ~-16 dB from the first second, suits the countdown energy.
+Use:      plays from 0s, 0.8s fade-in, 1.0s fade-out at close, ducked under each Kokoro
+          VO line (~0.18 under speech, ~0.42 between lines).

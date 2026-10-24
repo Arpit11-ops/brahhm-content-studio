@@ -1,0 +1,120 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "hook": {
+      "duration": 1.88,
+      "words": [
+        {
+          "text": "Restaurant-style",
+          "start": 0.004,
+          "end": 0.704
+        },
+        {
+          "text": "paneer",
+          "start": 0.704,
+          "end": 1.067
+        },
+        {
+          "text": "makhani",
+          "start": 1.067,
+          "end": 1.904
+        }
+      ]
+    },
+    "deconstruct": {
+      "duration": 3.183,
+      "words": [
+        {
+          "text": "Real",
+          "start": 0.008,
+          "end": 0.282
+        },
+        {
+          "text": "tomatoes",
+          "start": 0.282,
+          "end": 0.857
+        },
+        {
+          "text": "cashew",
+          "start": 0.933,
+          "end": 1.332
+        },
+        {
+          "text": "garlic",
+          "start": 1.382,
+          "end": 2.058
+        },
+        {
+          "text": "Nothing",
+          "start": 2.195,
+          "end": 2.558
+        },
+        {
+          "text": "artificial",
+          "start": 2.558,
+          "end": 3.058
+        }
+      ]
+    },
+    "reveal": {
+      "duration": 1.74,
+      "words": [
+        {
+          "text": "Dinner",
+          "start": 0,
+          "end": 0.351
+        },
+        {
+          "text": "done",
+          "start": 0.426,
+          "end": 0.588
+        },
+        {
+          "text": "in",
+          "start": 0.588,
+          "end": 0.701
+        },
+        {
+          "text": "fifteen",
+          "start": 0.701,
+          "end": 1.088
+        },
+        {
+          "text": "minutes",
+          "start": 1.088,
+          "end": 1.701
+        }
+      ]
+    },
+    "cta": {
+      "duration": 1.641,
+      "words": [
+        {
+          "text": "Order",
+          "start": 0,
+          "end": 0.293
+        },
+        {
+          "text": "at",
+          "start": 0.293,
+          "end": 0.393
+        },
+        {
+          "text": "biomart",
+          "start": 0.393,
+          "end": 0.868
+        },
+        {
+          "text": "dot",
+          "start": 0.868,
+          "end": 1.143
+        },
+        {
+          "text": "in",
+          "start": 1.143,
+          "end": 1.593
+        }
+      ]
+    }
+  }
+}

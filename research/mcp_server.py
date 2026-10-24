@@ -193,18 +193,36 @@ def _pin_saves(pin: dict) -> int:
         saves = agg.get("saves")
     return saves or 0
 
+def _pin_url(pin: dict) -> str | None:
+    """Build a resolvable pinterest.com pin URL.
+
+    Apify's `url` field is constructed from the pin's encoded graph id
+    (e.g. "e1_AfqPSh..."), which is NOT Pinterest's canonical pin id and does
+    not resolve on pinterest.com — it bounces to the home feed. The canonical
+    pin URL uses the numeric pin id. For story/idea pins (which is what video
+    and reel references are) that numeric id is `story_pin_data_id`; some pins
+    also carry a numeric `id`. Prefer either numeric id; fall back to Apify's
+    encoded `url` only when no numeric id is available.
+    """
+    for candidate in (pin.get("story_pin_data_id"), pin.get("id")):
+        if candidate is not None and str(candidate).isdigit():
+            return f"https://www.pinterest.com/pin/{candidate}/"
+    return pin.get("url")
+
 def _normalize_pin(pin: dict) -> dict:
     image_url = pin.get("images.736x.url")
     if not image_url:
         images = pin.get("images") or {}
         image_url = (images.get("736x") or {}).get("url")
+    story_id = pin.get("story_pin_data_id")
     return {
         "id": pin.get("id"),
+        "pin_id": str(story_id) if story_id is not None else None,
         "title": (pin.get("title") or "").strip(),
         "description": (pin.get("description") or "").strip()[:280],
         "alt": (pin.get("auto_alt_text") or "").strip(),
         "image_url": image_url,
-        "pin_url": pin.get("url"),
+        "pin_url": _pin_url(pin),
         "saves": _pin_saves(pin),
         "domain": pin.get("domain"),
         "dominant_color": pin.get("dominant_color"),

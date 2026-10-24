@@ -1,0 +1,9 @@
+Track:    Upbeat Super Funky Groove Short
+Artist:   moodmode
+Source:   https://pixabay.com/music/funk-upbeat-super-funky-groove-short-236125/
+CDN URL:  https://cdn.pixabay.com/download/audio/2024/08/28/audio_1f4794a79b.mp3
+File:     super-funky-groove.mp3 (30.59s, 256 kbps)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-10-05, approved by Puran for the Caveman Jowar Pista Remotion poster reel
+Use:      plays from 0s with a short fade-in, fades out over the last second of the 9s reel

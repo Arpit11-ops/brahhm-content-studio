@@ -1,0 +1,11 @@
+Track:    Acoustic Guitar Sunrise Travel
+Artist:   alex-morgan
+Source:   https://pixabay.com/music/folk-acoustic-guitar-sunrise-travel-573651/
+CDN URL:  https://cdn.pixabay.com/download/audio/2026/07/25/audio_3217c7a2fe.mp3
+File:     acoustic-guitar-sunrise-travel.mp3 (148.92s, 256 kbps)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-10-05, selected by Claude for Pusht Red Basmati Remotion reel
+          (Puran delegated the choice: "choose a suitable music yourself")
+Use:      playing from the start, ducked under Kokoro VO, with a 1-second fade-in
+          at reel open and a 1-second fade-out at reel close

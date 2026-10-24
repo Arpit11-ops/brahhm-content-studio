@@ -1,0 +1,215 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "hook": {
+      "duration": 4.328,
+      "words": [
+        {
+          "text": "Five",
+          "start": 0.008,
+          "end": 0.333
+        },
+        {
+          "text": "things",
+          "start": 0.333,
+          "end": 0.646
+        },
+        {
+          "text": "every",
+          "start": 0.646,
+          "end": 0.958
+        },
+        {
+          "text": "Nuvraatri",
+          "start": 0.958,
+          "end": 1.483
+        },
+        {
+          "text": "kitchen",
+          "start": 1.483,
+          "end": 1.858
+        },
+        {
+          "text": "runs",
+          "start": 1.858,
+          "end": 2.108
+        },
+        {
+          "text": "out",
+          "start": 2.108,
+          "end": 2.321
+        },
+        {
+          "text": "of",
+          "start": 2.321,
+          "end": 2.733
+        },
+        {
+          "text": "One",
+          "start": 2.871,
+          "end": 3.146
+        },
+        {
+          "text": "sells",
+          "start": 3.146,
+          "end": 3.433
+        },
+        {
+          "text": "out",
+          "start": 3.433,
+          "end": 3.658
+        },
+        {
+          "text": "first",
+          "start": 3.658,
+          "end": 4.283
+        }
+      ]
+    },
+    "item5": {
+      "duration": 1.334,
+      "words": [
+        {
+          "text": "Sohnaa",
+          "start": 0.048,
+          "end": 0.323
+        },
+        {
+          "text": "muhsooree",
+          "start": 0.323,
+          "end": 0.673
+        },
+        {
+          "text": "rice",
+          "start": 0.673,
+          "end": 1.273
+        }
+      ]
+    },
+    "item4": {
+      "duration": 1.279,
+      "words": [
+        {
+          "text": "Black",
+          "start": 0,
+          "end": 0.281
+        },
+        {
+          "text": "mustard",
+          "start": 0.281,
+          "end": 0.681
+        },
+        {
+          "text": "oil",
+          "start": 0.681,
+          "end": 1.256
+        }
+      ]
+    },
+    "item3": {
+      "duration": 0.833,
+      "words": [
+        {
+          "text": "Baysun",
+          "start": 0.016,
+          "end": 0.84
+        }
+      ]
+    },
+    "item2": {
+      "duration": 0.972,
+      "words": [
+        {
+          "text": "kaa",
+          "start": 0,
+          "end": 0.115
+        },
+        {
+          "text": "laa",
+          "start": 0.115,
+          "end": 0.253
+        },
+        {
+          "text": "chaa",
+          "start": 0.253,
+          "end": 0.465
+        },
+        {
+          "text": "naa",
+          "start": 0.465,
+          "end": 0.928
+        }
+      ]
+    },
+    "item1": {
+      "duration": 1.062,
+      "words": [
+        {
+          "text": "saamak",
+          "start": 0.062,
+          "end": 0.412
+        },
+        {
+          "text": "millet",
+          "start": 0.412,
+          "end": 1.037
+        }
+      ]
+    },
+    "cta": {
+      "duration": 4.044,
+      "words": [
+        {
+          "text": "All",
+          "start": 0,
+          "end": 0.23
+        },
+        {
+          "text": "five",
+          "start": 0.23,
+          "end": 0.668
+        },
+        {
+          "text": "certified",
+          "start": 0.755,
+          "end": 1.255
+        },
+        {
+          "text": "organic",
+          "start": 1.255,
+          "end": 1.943
+        },
+        {
+          "text": "one",
+          "start": 2.08,
+          "end": 2.343
+        },
+        {
+          "text": "order",
+          "start": 2.343,
+          "end": 2.605
+        },
+        {
+          "text": "on",
+          "start": 2.605,
+          "end": 2.793
+        },
+        {
+          "text": "biomart",
+          "start": 2.793,
+          "end": 3.343
+        },
+        {
+          "text": "dot",
+          "start": 3.343,
+          "end": 3.58
+        },
+        {
+          "text": "in",
+          "start": 3.58,
+          "end": 4.068
+        }
+      ]
+    }
+  }
+}
