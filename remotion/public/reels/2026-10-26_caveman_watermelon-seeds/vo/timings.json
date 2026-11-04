@@ -1,0 +1,95 @@
+{
+  "voice": "am_fenrir",
+  "lines": {
+    "s2": {
+      "duration": 6.568,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.024,
+          "end": 0.299
+        },
+        {
+          "text": "roasted",
+          "start": 0.299,
+          "end": 0.799
+        },
+        {
+          "text": "seed",
+          "start": 0.799,
+          "end": 1.299
+        },
+        {
+          "text": "Nothing",
+          "start": 1.412,
+          "end": 1.812
+        },
+        {
+          "text": "added",
+          "start": 1.812,
+          "end": 2.349
+        },
+        {
+          "text": "You",
+          "start": 2.449,
+          "end": 2.562
+        },
+        {
+          "text": "have",
+          "start": 2.562,
+          "end": 2.737
+        },
+        {
+          "text": "eaten",
+          "start": 2.737,
+          "end": 3.062
+        },
+        {
+          "text": "watermelon",
+          "start": 3.062,
+          "end": 3.749
+        },
+        {
+          "text": "seeds",
+          "start": 3.749,
+          "end": 4.087
+        },
+        {
+          "text": "your",
+          "start": 4.087,
+          "end": 4.224
+        },
+        {
+          "text": "whole",
+          "start": 4.224,
+          "end": 4.474
+        },
+        {
+          "text": "life",
+          "start": 4.474,
+          "end": 4.774
+        },
+        {
+          "text": "on",
+          "start": 4.812,
+          "end": 5.037
+        },
+        {
+          "text": "every",
+          "start": 5.037,
+          "end": 5.412
+        },
+        {
+          "text": "Indian",
+          "start": 5.412,
+          "end": 5.874
+        },
+        {
+          "text": "sweet",
+          "start": 5.874,
+          "end": 6.624
+        }
+      ]
+    }
+  }
+}

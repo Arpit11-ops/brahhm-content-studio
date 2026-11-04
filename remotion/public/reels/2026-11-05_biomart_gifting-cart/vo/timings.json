@@ -1,0 +1,355 @@
+{
+  "voice": "aligned:Sulafat.wav",
+  "lines": {
+    "hook": {
+      "duration": 4.83,
+      "words": [
+        {
+          "text": "Most",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "text": "Diwali",
+          "start": 0.7,
+          "end": 1.22
+        },
+        {
+          "text": "gift",
+          "start": 1.22,
+          "end": 1.52
+        },
+        {
+          "text": "boxes",
+          "start": 1.52,
+          "end": 2.0
+        },
+        {
+          "text": "are",
+          "start": 2.0,
+          "end": 2.56
+        },
+        {
+          "text": "just",
+          "start": 2.56,
+          "end": 2.94
+        },
+        {
+          "text": "sugar",
+          "start": 2.94,
+          "end": 3.32
+        },
+        {
+          "text": "in",
+          "start": 3.32,
+          "end": 3.62
+        },
+        {
+          "text": "shiny",
+          "start": 3.62,
+          "end": 4.04
+        },
+        {
+          "text": "foil",
+          "start": 4.04,
+          "end": 5.06
+        }
+      ]
+    },
+    "turn": {
+      "duration": 2.89,
+      "words": [
+        {
+          "text": "Here's",
+          "start": 0.23,
+          "end": 0.61
+        },
+        {
+          "text": "the",
+          "start": 0.61,
+          "end": 0.75
+        },
+        {
+          "text": "box",
+          "start": 0.75,
+          "end": 0.95
+        },
+        {
+          "text": "I'd",
+          "start": 0.95,
+          "end": 1.39
+        },
+        {
+          "text": "actually",
+          "start": 1.39,
+          "end": 1.85
+        },
+        {
+          "text": "send",
+          "start": 1.85,
+          "end": 2.95
+        }
+      ]
+    },
+    "oil": {
+      "duration": 3.78,
+      "words": [
+        {
+          "text": "Cold-pressed",
+          "start": 0.06,
+          "end": 0.44
+        },
+        {
+          "text": "sesame",
+          "start": 0.72,
+          "end": 1.2
+        },
+        {
+          "text": "oil",
+          "start": 1.2,
+          "end": 1.9
+        },
+        {
+          "text": "the",
+          "start": 1.9,
+          "end": 1.9
+        },
+        {
+          "text": "kitchen",
+          "start": 1.9,
+          "end": 2.2
+        },
+        {
+          "text": "actually",
+          "start": 2.2,
+          "end": 2.8
+        },
+        {
+          "text": "finishes",
+          "start": 2.8,
+          "end": 3.86
+        }
+      ]
+    },
+    "rice": {
+      "duration": 3.3,
+      "words": [
+        {
+          "text": "Black",
+          "start": 0.08,
+          "end": 0.48
+        },
+        {
+          "text": "rice",
+          "start": 0.48,
+          "end": 1.12
+        },
+        {
+          "text": "so",
+          "start": 1.12,
+          "end": 1.32
+        },
+        {
+          "text": "the",
+          "start": 1.32,
+          "end": 1.5
+        },
+        {
+          "text": "showpiece",
+          "start": 1.5,
+          "end": 1.88
+        },
+        {
+          "text": "gets",
+          "start": 1.88,
+          "end": 2.16
+        },
+        {
+          "text": "cooked",
+          "start": 2.16,
+          "end": 2.42
+        },
+        {
+          "text": "too",
+          "start": 2.42,
+          "end": 3.36
+        }
+      ]
+    },
+    "cardamom": {
+      "duration": 2.24,
+      "words": [
+        {
+          "text": "Green",
+          "start": 0.06,
+          "end": 0.42
+        },
+        {
+          "text": "cardamom",
+          "start": 0.42,
+          "end": 1.0
+        },
+        {
+          "text": "for",
+          "start": 1.0,
+          "end": 1.22
+        },
+        {
+          "text": "the",
+          "start": 1.22,
+          "end": 1.38
+        },
+        {
+          "text": "kheer",
+          "start": 1.38,
+          "end": 2.3
+        }
+      ]
+    },
+    "tea": {
+      "duration": 2.91,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.06,
+          "end": 0.38
+        },
+        {
+          "text": "caffeine-free",
+          "start": 0.38,
+          "end": 0.8
+        },
+        {
+          "text": "cup",
+          "start": 1.08,
+          "end": 1.34
+        },
+        {
+          "text": "for",
+          "start": 1.34,
+          "end": 1.64
+        },
+        {
+          "text": "after",
+          "start": 1.64,
+          "end": 1.98
+        },
+        {
+          "text": "the",
+          "start": 1.98,
+          "end": 2.16
+        },
+        {
+          "text": "feast",
+          "start": 2.16,
+          "end": 2.9
+        }
+      ]
+    },
+    "cookies": {
+      "duration": 5.43,
+      "words": [
+        {
+          "text": "And",
+          "start": 0.21,
+          "end": 0.53
+        },
+        {
+          "text": "honest",
+          "start": 0.53,
+          "end": 1.27
+        },
+        {
+          "text": "cookies",
+          "start": 1.27,
+          "end": 2.51
+        },
+        {
+          "text": "Millet",
+          "start": 2.55,
+          "end": 3.25
+        },
+        {
+          "text": "real",
+          "start": 3.25,
+          "end": 3.55
+        },
+        {
+          "text": "butter",
+          "start": 3.55,
+          "end": 4.61
+        },
+        {
+          "text": "no",
+          "start": 4.61,
+          "end": 4.67
+        },
+        {
+          "text": "maida",
+          "start": 4.67,
+          "end": 4.93
+        }
+      ]
+    },
+    "cta": {
+      "duration": 5.3,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.16,
+          "end": 0.44
+        },
+        {
+          "text": "box",
+          "start": 0.44,
+          "end": 0.62
+        },
+        {
+          "text": "that",
+          "start": 0.62,
+          "end": 0.86
+        },
+        {
+          "text": "gets",
+          "start": 0.86,
+          "end": 1.12
+        },
+        {
+          "text": "used",
+          "start": 1.12,
+          "end": 1.96
+        },
+        {
+          "text": "not",
+          "start": 1.96,
+          "end": 2.26
+        },
+        {
+          "text": "re-gifted",
+          "start": 2.26,
+          "end": 2.54
+        },
+        {
+          "text": "On",
+          "start": 3.64,
+          "end": 3.82
+        },
+        {
+          "text": "biomart",
+          "start": 3.82,
+          "end": 4.46
+        },
+        {
+          "text": "dot",
+          "start": 4.46,
+          "end": 5.14
+        },
+        {
+          "text": "in",
+          "start": 4.46,
+          "end": 5.14
+        }
+      ]
+    }
+  }
+}

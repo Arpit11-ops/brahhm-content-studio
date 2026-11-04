@@ -1,0 +1,280 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "hook": {
+      "duration": 1.811,
+      "words": [
+        {
+          "text": "October",
+          "start": 0.018,
+          "end": 0.506
+        },
+        {
+          "text": "changes",
+          "start": 0.506,
+          "end": 0.931
+        },
+        {
+          "text": "what",
+          "start": 0.931,
+          "end": 1.068
+        },
+        {
+          "text": "you",
+          "start": 1.068,
+          "end": 1.193
+        },
+        {
+          "text": "cook",
+          "start": 1.193,
+          "end": 1.768
+        }
+      ]
+    },
+    "shelf": {
+      "duration": 2.093,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.014,
+          "end": 0.202
+        },
+        {
+          "text": "six",
+          "start": 0.202,
+          "end": 0.489
+        },
+        {
+          "text": "packs",
+          "start": 0.489,
+          "end": 0.814
+        },
+        {
+          "text": "go",
+          "start": 0.814,
+          "end": 0.989
+        },
+        {
+          "text": "back",
+          "start": 0.989,
+          "end": 1.227
+        },
+        {
+          "text": "on",
+          "start": 1.227,
+          "end": 1.327
+        },
+        {
+          "text": "the",
+          "start": 1.327,
+          "end": 1.427
+        },
+        {
+          "text": "shelf",
+          "start": 1.427,
+          "end": 2.064
+        }
+      ]
+    },
+    "laddoo": {
+      "duration": 2.153,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.005,
+          "end": 0.305
+        },
+        {
+          "text": "Peanuts",
+          "start": 0.38,
+          "end": 0.793
+        },
+        {
+          "text": "and",
+          "start": 0.793,
+          "end": 0.905
+        },
+        {
+          "text": "gur",
+          "start": 0.905,
+          "end": 1.23
+        },
+        {
+          "text": "for",
+          "start": 1.28,
+          "end": 1.405
+        },
+        {
+          "text": "laddoos",
+          "start": 1.405,
+          "end": 2.13
+        }
+      ]
+    },
+    "chai": {
+      "duration": 3.092,
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.007,
+          "end": 0.357
+        },
+        {
+          "text": "Cinnamon",
+          "start": 0.482,
+          "end": 1.032
+        },
+        {
+          "text": "clove",
+          "start": 1.144,
+          "end": 1.494
+        },
+        {
+          "text": "and",
+          "start": 1.494,
+          "end": 1.594
+        },
+        {
+          "text": "black",
+          "start": 1.594,
+          "end": 1.882
+        },
+        {
+          "text": "pepper",
+          "start": 1.882,
+          "end": 2.207
+        },
+        {
+          "text": "for",
+          "start": 2.257,
+          "end": 2.369
+        },
+        {
+          "text": "the",
+          "start": 2.369,
+          "end": 2.469
+        },
+        {
+          "text": "chai",
+          "start": 2.469,
+          "end": 3.082
+        }
+      ]
+    },
+    "gurtea": {
+      "duration": 1.546,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.061
+        },
+        {
+          "text": "gur",
+          "start": 0.061,
+          "end": 0.311
+        },
+        {
+          "text": "goes",
+          "start": 0.311,
+          "end": 0.573
+        },
+        {
+          "text": "in",
+          "start": 0.573,
+          "end": 0.648
+        },
+        {
+          "text": "the",
+          "start": 0.648,
+          "end": 0.736
+        },
+        {
+          "text": "chai",
+          "start": 0.736,
+          "end": 0.998
+        },
+        {
+          "text": "too",
+          "start": 0.998,
+          "end": 1.511
+        }
+      ]
+    },
+    "roti": {
+      "duration": 2.243,
+      "words": [
+        {
+          "text": "Three",
+          "start": 0.034,
+          "end": 0.434
+        },
+        {
+          "text": "Makki",
+          "start": 0.534,
+          "end": 0.797
+        },
+        {
+          "text": "atta",
+          "start": 0.797,
+          "end": 1.134
+        },
+        {
+          "text": "for",
+          "start": 1.184,
+          "end": 1.309
+        },
+        {
+          "text": "makki",
+          "start": 1.309,
+          "end": 1.609
+        },
+        {
+          "text": "roti",
+          "start": 1.609,
+          "end": 2.259
+        }
+      ]
+    },
+    "cta": {
+      "duration": 2.207,
+      "words": [
+        {
+          "text": "Restock",
+          "start": 0,
+          "end": 0.379
+        },
+        {
+          "text": "all",
+          "start": 0.379,
+          "end": 0.591
+        },
+        {
+          "text": "six",
+          "start": 0.591,
+          "end": 0.891
+        },
+        {
+          "text": "on",
+          "start": 0.891,
+          "end": 1.004
+        },
+        {
+          "text": "biomart",
+          "start": 1.004,
+          "end": 1.504
+        },
+        {
+          "text": "dot",
+          "start": 1.504,
+          "end": 1.741
+        },
+        {
+          "text": "in",
+          "start": 1.741,
+          "end": 2.204
+        }
+      ]
+    }
+  }
+}

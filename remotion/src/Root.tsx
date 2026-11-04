@@ -20,6 +20,12 @@ import {Reel as CavemanSheraReel, CAVEMAN_SHERA_DURATION} from './reels/2026-10-
 import {Reel as PushtArharDalReel, ARHAR_DAL_DURATION} from './reels/2026-10-21_pusht_arhar-dal/Reel';
 import {Reel as GreendipzBcVsPmReel, BC_VS_PM_DURATION} from './reels/2026-10-23_greendipz_bc-vs-pm/Reel';
 import {Reel as BiomartFestivalCartReel, FESTIVAL_CART_DURATION} from './reels/2026-10-24_biomart_festival-cart/Reel';
+import {Reel as CavemanWatermelonReel, WATERMELON_DURATION} from './reels/2026-10-26_caveman_watermelon-seeds/Reel';
+import {Reel as GreendipzSkipTakeawayReel, SKIP_TAKEAWAY_DURATION} from './reels/2026-10-27_greendipz_skip-the-takeaway/Reel';
+import {Reel as BiomartOctoberRestockReel, OCTOBER_RESTOCK_DURATION} from './reels/2026-10-30_biomart_october-restock/Reel';
+import {Reel as BiomartOctoberRestockV2, OCTOBER_RESTOCK_V2_DURATION} from './reels/2026-10-30_biomart_october-restock/v2/Reel';
+import {HFShilajitReel, HF_SHILAJIT_DURATION} from './reels/2026-10-31_healthfields_shilajit/Reel';
+import {GiftingReel as BiomartGiftingCartReel, REEL_FRAMES as GIFTING_CART_DURATION} from './reels/2026-11-05_biomart_gifting-cart/Reel';
 
 // Register every reel here as its own <Composition>, inside the "Reels" folder.
 // Each reel's code lives in src/reels/<YYYY-MM-DD>_<brand>_<slug>/ (see skills/remotion-reels/SKILL.md).
@@ -27,6 +33,51 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Reels">
+        <Composition
+          id="reel-2026-11-05-biomart-gifting-cart"
+          component={BiomartGiftingCartReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={GIFTING_CART_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-30-biomart-october-restock-v2"
+          component={BiomartOctoberRestockV2}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={OCTOBER_RESTOCK_V2_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-30-biomart-october-restock"
+          component={BiomartOctoberRestockReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={OCTOBER_RESTOCK_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-27-greendipz-skip-the-takeaway"
+          component={GreendipzSkipTakeawayReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={SKIP_TAKEAWAY_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-26-caveman-watermelon-seeds"
+          component={CavemanWatermelonReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={WATERMELON_DURATION}
+          defaultProps={{}}
+        />
         <Composition
           id="reel-2026-10-24-biomart-festival-cart"
           component={BiomartFestivalCartReel}
@@ -203,6 +254,15 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
           fps={30}
           durationInFrames={PANEER_MAKHANI_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-10-31-healthfields-shilajit"
+          component={HFShilajitReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={HF_SHILAJIT_DURATION}
           defaultProps={{}}
         />
       </Folder>

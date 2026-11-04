@@ -4,6 +4,7 @@ import {
 	AbsoluteFill,
 	Audio,
 	Easing,
+	Img,
 	interpolate,
 	Sequence,
 	staticFile,
@@ -73,7 +74,6 @@ const musicGain = (f: number) => {
 };
 
 const SHADOW = '0 4px 30px rgba(0,0,0,0.6), 0 1px 4px rgba(0,0,0,0.55)';
-const GOLD_GLOW = `0 0 2px rgba(0,0,0,0.5), 0 4px 30px rgba(0,0,0,0.55)`;
 
 const rise = (frame: number, delay: number) => {
 	const o = interpolate(frame, [delay, delay + 12], [0, 1], {
@@ -100,6 +100,48 @@ const BottomScrim: React.FC<{dur: number; strength?: number}> = ({dur, strength 
 				background: `linear-gradient(to bottom, rgba(10,8,4,0) 50%, rgba(10,8,4,${0.55 * strength}) 78%, rgba(10,8,4,${0.8 * strength}) 100%)`,
 			}}
 		/>
+	);
+};
+
+// Soft scrim at the TOP so light type reads over the cream festival wall.
+const TopScrim: React.FC<{strength?: number}> = ({strength = 0.75}) => {
+	const f = useCurrentFrame();
+	const o = interpolate(f, [0, 16], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+	return (
+		<AbsoluteFill
+			style={{
+				opacity: o,
+				background: `linear-gradient(to bottom, rgba(10,8,4,${0.74 * strength}) 0%, rgba(10,8,4,${0.42 * strength}) 32%, rgba(10,8,4,0) 58%)`,
+			}}
+		/>
+	);
+};
+
+// Animated "Shop now" pill button: springs in, then a gentle breathing pulse + nudging arrow.
+const ShopButton: React.FC<{delay: number}> = ({delay}) => {
+	const f = useCurrentFrame();
+	const t = f - delay;
+	const o = interpolate(t, [0, 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+	const pop = interpolate(t, [0, 16], [0.82, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.bezier(0.16, 1, 0.3, 1)});
+	const pulse = t > 16 ? 1 + 0.028 * Math.sin((t - 16) / 8) : 1;
+	const arrow = t > 16 ? 7 * Math.max(0, Math.sin((t - 16) / 7)) : 0;
+	return (
+		<div
+			style={{
+				opacity: o,
+				transform: `scale(${pop * pulse})`,
+				background: GREEN,
+				borderRadius: 999,
+				padding: '28px 56px',
+				display: 'flex',
+				alignItems: 'center',
+				gap: 16,
+				boxShadow: '0 14px 46px rgba(0,0,0,0.5), 0 0 0 4px rgba(255,255,255,0.16)',
+			}}
+		>
+			<span style={{fontFamily: SANS, fontWeight: 700, fontSize: 46, color: WHITE, letterSpacing: 0.5}}>Shop now on biomart.in</span>
+			<span style={{fontFamily: SANS, fontWeight: 700, fontSize: 46, color: WHITE, transform: `translateX(${arrow}px)`}}>→</span>
+		</div>
 	);
 };
 
@@ -133,14 +175,18 @@ const Tick: React.FC<{n: string}> = ({n}) => {
 
 const HookText: React.FC = () => {
 	const f = useCurrentFrame();
+	// Anchored to the TOP third over a scrim, clear of the green market bag (which sits lower-centre).
 	return (
-		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: 80}}>
-			<div style={{...rise(f, 6), textAlign: 'center'}}>
-				<div style={{fontFamily: DISPLAY, fontWeight: 600, fontSize: 96, lineHeight: 1.02, color: IVORY, textShadow: SHADOW, letterSpacing: 1}}>Three weekends</div>
-				<div style={{fontFamily: DISPLAY, fontWeight: 600, fontSize: 96, lineHeight: 1.04, color: IVORY, textShadow: SHADOW, letterSpacing: 1}}>of guests</div>
-				<div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 120, lineHeight: 1.02, color: GREEN, textShadow: GOLD_GLOW, letterSpacing: 1, marginTop: 18}}>ONE CART</div>
-			</div>
-		</AbsoluteFill>
+		<>
+			<TopScrim strength={0.85} />
+			<AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 205, paddingLeft: 70, paddingRight: 70}}>
+				<div style={{...rise(f, 6), textAlign: 'center'}}>
+					<div style={{fontFamily: DISPLAY, fontWeight: 600, fontSize: 92, lineHeight: 1.04, color: IVORY, textShadow: SHADOW, letterSpacing: 1}}>Three weekends</div>
+					<div style={{fontFamily: DISPLAY, fontWeight: 600, fontSize: 92, lineHeight: 1.06, color: IVORY, textShadow: SHADOW, letterSpacing: 1}}>of guests</div>
+					<div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 118, lineHeight: 1.02, color: GOLD, textShadow: '0 0 2px rgba(0,0,0,0.5), 0 6px 30px rgba(0,0,0,0.6)', letterSpacing: 1, marginTop: 16}}>ONE CART</div>
+				</div>
+			</AbsoluteFill>
+		</>
 	);
 };
 
@@ -164,20 +210,23 @@ const CtaText: React.FC<{dur: number}> = ({dur}) => {
 	const f = useCurrentFrame();
 	return (
 		<>
-			<BottomScrim dur={dur} strength={0.9} />
-			{/* headline upper */}
-			<AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 240, padding: 70}}>
-				<div style={{...rise(f, 6), textAlign: 'center'}}>
-					<div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 92, lineHeight: 1.0, color: IVORY, textShadow: SHADOW, letterSpacing: 1}}>ONE CART</div>
-					<div style={{fontFamily: DISPLAY, fontWeight: 600, fontSize: 70, lineHeight: 1.05, color: MINT, textShadow: SHADOW, marginTop: 6}}>three weeks sorted</div>
+			<TopScrim strength={1} />
+			<BottomScrim dur={dur} strength={0.95} />
+			{/* Biomart logo + headline + total price, upper */}
+			<AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 150, paddingLeft: 70, paddingRight: 70}}>
+				<Img src={file('biomart-logo-cut.png')} style={{width: 430, height: 'auto', ...rise(f, 2)}} />
+				<div style={{...rise(f, 10), textAlign: 'center', marginTop: 24}}>
+					<div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 84, lineHeight: 1.0, color: IVORY, textShadow: SHADOW, letterSpacing: 1}}>ONE CART</div>
+					<div style={{fontFamily: DISPLAY, fontWeight: 600, fontSize: 58, lineHeight: 1.05, color: MINT, textShadow: SHADOW, marginTop: 4}}>three weeks sorted</div>
+				</div>
+				<div style={{...rise(f, 18), marginTop: 22, display: 'flex', alignItems: 'baseline', gap: 14}}>
+					<span style={{fontFamily: SANS, fontWeight: 600, fontSize: 40, color: WHITE, textShadow: SHADOW}}>All four</span>
+					<span style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 66, color: GOLD, textShadow: SHADOW}}>₹1,308</span>
 				</div>
 			</AbsoluteFill>
-			{/* CTA bottom, above IG safe zone */}
-			<AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 420}}>
-				<div style={{...rise(f, s(1.6))}}>
-					<span style={{fontFamily: SANS, fontWeight: 700, fontSize: 50, color: WHITE, textShadow: SHADOW}}>Shop now on </span>
-					<span style={{fontFamily: SANS, fontWeight: 700, fontSize: 50, color: GREEN, textShadow: SHADOW}}>biomart.in</span>
-				</div>
+			{/* animated Shop-now button, above IG safe zone */}
+			<AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 370}}>
+				<ShopButton delay={s(1.4)} />
 			</AbsoluteFill>
 		</>
 	);

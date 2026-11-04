@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brahhm November Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  --ground:#F5F3EE; --panel:#FFFFFF; --panel-alt:#FBFAF6;
+  --ink:#141814; --ink-soft:#3A3F3A; --muted:#6B6F65; --faint:#A2A69C;
+  --rule:#E2DFD7; --rule-strong:#C7C4BA; --accent:#143C28;
+  --brand-biomart:#00A050; --brand-caveman:#D20000; --brand-hf:#007878;
+  --brand-pusht:#143C28; --brand-greendipz:#E85A2C;
+  --gold:#B49664;
+  --f-display:'Fraunces','Iowan Old Style',Georgia,serif;
+  --f-body:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --f-mono:'IBM Plex Mono','SF Mono',Menlo,Consolas,monospace;
+  --radius:4px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--ground);color:var(--ink);font-family:var(--f-body);font-size:13px;line-height:1.45;-webkit-font-smoothing:antialiased;}
+
+/* On-screen: show pages as cards */
+.sheet{
+  background:var(--panel);
+  width:1040px; max-width:calc(100% - 32px);
+  margin:24px auto;
+  padding:34px 38px 40px;
+  border:1px solid var(--rule);
+  border-radius:6px;
+  box-shadow:0 1px 3px rgba(0,0,0,.04);
+}
+
+/* HEADER */
+.hdr{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding-bottom:18px;border-bottom:2px solid var(--ink);margin-bottom:22px;}
+.hdr-eyebrow{font-family:var(--f-mono);font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);margin-bottom:9px;}
+.hdr-title{font-family:var(--f-display);font-weight:600;font-size:46px;line-height:.95;letter-spacing:-.02em;margin:0;}
+.hdr-sub{font-family:var(--f-display);font-weight:400;font-size:17px;font-style:italic;color:var(--muted);margin-top:9px;}
+.hdr-right{text-align:right;font-family:var(--f-mono);font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);line-height:1.7;}
+.hdr-right b{color:var(--ink);font-weight:600;}
+
+/* KPI */
+.kpi-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;margin-bottom:20px;}
+.kpi{background:var(--panel-alt);padding:13px 15px;display:flex;flex-direction:column;gap:5px;}
+.kpi-label{font-family:var(--f-mono);font-size:9.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);}
+.kpi-value{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-size:27px;font-weight:600;line-height:1;}
+.kpi-hint{font-size:10.5px;color:var(--muted);}
+
+/* SECTION LABEL */
+.sect{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 11px;}
+.sect-title{font-family:var(--f-display);font-weight:600;font-size:17px;letter-spacing:-.01em;margin:0;}
+.sect-title .num{font-family:var(--f-mono);font-weight:500;font-size:10px;color:var(--muted);letter-spacing:.1em;margin-right:9px;text-transform:uppercase;}
+.sect-hint{font-family:var(--f-mono);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;}
+
+/* FESTIVAL RIBBON */
+.ribbon{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;margin-bottom:22px;}
+.fest{background:var(--panel);padding:10px 12px;}
+.fest-date{font-family:var(--f-mono);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px;}
+.fest-name{font-size:12px;font-weight:500;line-height:1.2;}
+.fest.hero{background:#FBF7EF;}
+.fest.hero .fest-name{color:var(--gold);font-weight:700;}
+
+/* MONTH GRID */
+.month{border:1px solid var(--rule-strong);border-radius:var(--radius);overflow:hidden;}
+.month-head{display:grid;grid-template-columns:repeat(7,1fr);background:var(--ink);}
+.month-head div{font-family:var(--f-mono);font-size:9.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--ground);padding:8px 10px;}
+.month-grid{display:grid;grid-template-columns:repeat(7,1fr);}
+.cell{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);min-height:92px;padding:7px 8px 8px;display:flex;flex-direction:column;gap:5px;background:var(--panel);}
+.cell:nth-child(7n){border-right:0;}
+.cell.empty{background:var(--panel-alt);}
+.cell.fest-day{background:#FCFAF4;}
+.cell-top{display:flex;align-items:center;justify-content:space-between;gap:4px;}
+.cell-n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-size:14px;font-weight:600;line-height:1;}
+.cell-flags{display:flex;gap:3px;}
+.flag{display:inline-flex;align-items:center;justify-content:center;min-width:15px;height:15px;padding:0 4px;border-radius:3px;font-family:var(--f-mono);font-size:8.5px;font-weight:700;letter-spacing:.02em;}
+.flag.reel{background:var(--ink);color:var(--ground);}
+.flag.fest{background:var(--gold);color:#fff;}
+.cell-fest{font-size:9.5px;color:var(--gold);font-weight:700;line-height:1.15;}
+.cell-reel{font-family:var(--f-mono);font-size:8.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;}
+.cell-dots{display:flex;flex-wrap:wrap;gap:3px;margin-top:auto;}
+.dot{width:9px;height:9px;border-radius:2px;}
+.dot.biomart{background:var(--brand-biomart);} .dot.caveman{background:var(--brand-caveman);}
+.dot.hf{background:var(--brand-hf);} .dot.pusht{background:var(--brand-pusht);} .dot.greendipz{background:var(--brand-greendipz);}
+
+/* LEGEND INLINE */
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:12px 2px 0;font-family:var(--f-mono);font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);}
+.legend span{display:inline-flex;align-items:center;gap:6px;}
+.legend .sw{width:10px;height:10px;border-radius:2px;}
+
+/* AGENDA */
+.agenda-wrap{margin-top:4px;}
+.days{font-size:0;}
+.week-hdr{display:block;font-family:var(--f-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);font-weight:600;padding:9px 0 7px;border-bottom:2px solid var(--ink);margin-top:6px;}
+.daycard{display:inline-block;vertical-align:top;width:calc(50% - 7px);margin:0 14px 10px 0;font-size:13px;border:1px solid var(--rule);border-radius:var(--radius);padding:11px 13px 12px;background:var(--panel);break-inside:avoid;}
+.daycard:nth-of-type(2n){margin-right:0;}
+.daycard.festday{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold);}
+.dc-top{display:flex;align-items:baseline;gap:8px;margin-bottom:9px;padding-bottom:8px;border-bottom:1px solid var(--rule);}
+.dc-date{font-family:var(--f-display);font-weight:600;font-size:16px;}
+.dc-dow{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:12px;color:var(--muted);}
+.dc-fest{font-size:10px;color:var(--gold);font-weight:700;margin-left:auto;text-align:right;}
+.row{display:grid;grid-template-columns:72px 1fr;gap:10px;padding:7px 0;}
+.row + .row{border-top:1px solid var(--panel-alt);}
+.row-l{display:flex;flex-direction:column;gap:3px;align-items:flex-start;}
+.pill{font-family:var(--f-mono);font-size:8.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:3px 6px 4px;border-radius:3px;color:#fff;white-space:nowrap;}
+.pill.biomart{background:var(--brand-biomart);} .pill.caveman{background:var(--brand-caveman);}
+.pill.hf{background:var(--brand-hf);} .pill.pusht{background:var(--brand-pusht);} .pill.greendipz{background:var(--brand-greendipz);}
+.rtype{font-family:var(--f-mono);font-size:8.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600;}
+.r-angle{font-family:var(--f-mono);font-size:8.5px;color:var(--ink);text-transform:uppercase;letter-spacing:.09em;font-weight:700;margin-bottom:2px;}
+.r-hook{font-size:12px;line-height:1.35;margin-bottom:4px;text-wrap:pretty;}
+.r-meta{font-size:10px;color:var(--muted);}
+.r-meta b{font-family:var(--f-mono);font-size:9px;font-weight:600;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em;}
+
+/* FOOTER */
+.foot{margin-top:26px;padding-top:14px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);flex-wrap:wrap;gap:10px;}
+
+@media (max-width:760px){
+  .sheet{padding:22px 16px 28px;}
+  .hdr{grid-template-columns:1fr;}
+  .hdr-right{text-align:left;}
+  .kpi-strip{grid-template-columns:repeat(2,1fr);}
+  .ribbon{grid-template-columns:repeat(2,1fr);}
+  .days{grid-template-columns:1fr;}
+  .hdr-title{font-size:34px;}
+}
+
+/* PRINT — the proper client PDF */
+@media print{
+  @page{size:A4 landscape;margin:0;}
+  html,body{background:#fff;}
+  .sheet{position:relative;width:297mm;height:210mm;margin:0;padding:12mm 13mm;border:0;border-radius:0;box-shadow:none;overflow:hidden;box-sizing:border-box;}
+  .sheet + .sheet{break-before:page;}
+  .month,.kpi-strip,.ribbon,.legend{break-inside:avoid;}
+  /* force intended desktop grids in print (headless layout can trip the mobile breakpoint) */
+  .kpi-strip{grid-template-columns:repeat(5,1fr);}
+  .ribbon{grid-template-columns:repeat(5,1fr);}
+  .month-grid{grid-auto-rows:minmax(62px,auto);}
+  .cell{min-height:62px;padding:6px 7px 7px;}
+  .legend{margin-top:9px;}
+  .foot{position:absolute;bottom:12mm;left:13mm;right:13mm;margin:0;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 — OVERVIEW -->
+<section class="sheet">
+  <header class="hdr">
+    <div>
+      <div class="hdr-eyebrow">Brahhm Arpan Organic · Content Studio 3.4 · Client Board</div>
+      <h1 class="hdr-title">November 2026</h1>
+      <div class="hdr-sub">Dhanteras · Diwali · Govardhan · Bhai Dooj · Chhath · Dev Diwali</div>
+    </div>
+    <div class="hdr-right">
+      <div>5 Brands · Reel-led</div>
+      <div><b id="stamp"></b></div>
+      <div>Festival dates verified</div>
+    </div>
+  </header>
+
+  <div class="kpi-strip" id="kpi"></div>
+
+  <div class="sect"><h2 class="sect-title"><span class="num">01</span>Festivals &amp; observances</h2><span class="sect-hint">10 anchors</span></div>
+  <div class="ribbon" id="ribbon"></div>
+
+</section>
+
+<!-- PAGE 2 — CALENDAR -->
+<section class="sheet">
+  <div class="sect"><h2 class="sect-title"><span class="num">02</span>Month at a glance</h2><span class="sect-hint">R = reel · F = festival</span></div>
+  <div class="month">
+    <div class="month-head"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+    <div class="month-grid" id="grid"></div>
+  </div>
+  <div class="legend">
+    <span><i class="sw" style="background:var(--brand-biomart)"></i>Biomart</span>
+    <span><i class="sw" style="background:var(--brand-hf)"></i>Health Fields</span>
+    <span><i class="sw" style="background:var(--brand-pusht)"></i>Pusht</span>
+    <span><i class="sw" style="background:var(--brand-caveman)"></i>Caveman</span>
+    <span><i class="sw" style="background:var(--brand-greendipz)"></i>greendipz</span>
+  </div>
+</section>
+
+<script>
+const BRAND={biomart:'Biomart',caveman:'Caveman',hf:'Health Fields',pusht:'Pusht',greendipz:'greendipz'};
+const DOWS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const dow=d=>new Date(2026,10,d).getDay();
+
+const FEST=[
+ {d:5,n:'Govatsa Dwadashi',hero:0},{d:6,n:'Dhanteras',hero:1},{d:8,n:'Diwali · Lakshmi Puja',hero:1},
+ {d:10,n:'Govardhan Puja',hero:0},{d:11,n:'Bhai Dooj',hero:0},{d:14,n:"Children's Day",hero:0},
+ {d:15,n:'Chhath Puja',hero:1},{d:20,n:'Dev Uthani',hero:0},{d:21,n:'Tulsi Vivah',hero:0},
+ {d:24,n:'Dev Diwali · Guru Nanak',hero:1}
+];
+const festOf=d=>FEST.find(f=>f.d===d);
+
+const P=(brand,type,angle,hook,kpi,product)=>({brand,type,angle,hook,kpi,product});
+const DAYS={
+ 1:[P('hf','CAROUSEL','EDUCATE','The pantry checklist before the festival rush begins','Saves','Cross-range'),
+    P('pusht','POST','RELATE','Diwali cleaning is done — the pantry is next','Reach','Flours / dals'),
+    P('biomart','POST','EDUCATE','How to pick a festive gift that survives the sweets table','Saves','Gifting range')],
+ 2:[P('caveman','POST','ATTACK','The Diwali gift hamper is 80% sugar and palm oil','Saves + Comments','Cookies / seeds'),
+    P('greendipz','CAROUSEL','EDUCATE','Four festive dips before guests ring the bell','Saves','Sauces / dips'),
+    P('hf','POST','RELATE','The quiet cup before the house fills with people','Reach','Chamomile / green')],
+ 3:[P('pusht','CAROUSEL','EDUCATE','The four things a real festival ghee carries on its label','Saves','Bilona ghee'),
+    P('biomart','POST','RELATE','The gift that doesn’t end up re-gifted','Reach','Cross-brand bundle'),
+    P('caveman','POST','RELATE','The desk snack that gets you to Diwali week','Reach','Cookies')],
+ 4:[P('caveman','CAROUSEL','ATTACK','Read the gift-box label before you gift it — 5 red flags','Saves','Cookies'),
+    P('hf','POST','EDUCATE','Dhanteras is coming — the buys worth keeping','Saves','Honey / ghee / tea'),
+    P('greendipz','POST','RELATE','Midweek no-cook-mood dinner — one jar, done in 8','Reach','Any sauce')],
+ 5:[P('biomart','REEL #1','RELATE / EDUCATE','Puran POV — the Diwali gifting cart I’d actually send','Follows + Saves','Cross-brand gift cart'),
+    P('pusht','POST','RELATE','Govatsa Dwadashi — the cow, the ghee, the start of the lights','Reach','Bilona ghee'),
+    P('hf','POST','EDUCATE','"Since 2003" — what two decades of gifting taught us','Saves','Range')],
+ 6:[P('greendipz','REEL #2','RELATE','Guests on the way — one jar, three bowls on the table','Plays + Saves','Sauce (reuse → sign-off)'),
+    P('caveman','POST','RELATE','Dhanteras — gift a snack box, not another sugar box','Saves','Cookie + seed box'),
+    P('hf','POST','EDUCATE','Dhanteras buys to keep — the shelf that earns it','Saves','Honey / ghee / tea'),
+    P('biomart','STORY','CONVERT','Dhanteras gifting shelf → biomart.in','DM + Site','Gift range')],
+ 7:[P('pusht','REEL #3','RELATE / CRAFT','Bilona ghee diya lit, mithai set — slow golden-hour pour','Reach + Shares','Bilona ghee'),
+    P('biomart','CAROUSEL','EDUCATE','The Lakshmi-Puja pantry — five clean-label picks','Saves','Festival bundle'),
+    P('caveman','POST','RELATE','The Diwali snack board you prep tonight','Reach','Cookies / seeds')],
+ 8:[P('caveman','REEL #4','RELATE','The Diwali snack board that isn’t mithai','Plays + Saves','Cookies + roasted seeds'),
+    P('hf','REEL #5','RELATE','After the mithai — the cup that resets you','Plays + Follows','Green / tulsi tea'),
+    P('greendipz','POST','RELATE','Festive table, zero takeaway — the spread that cooked itself','Reach','Sauce range'),
+    P('biomart','STORY','RELATE','Happy Diwali from the shelf — greeting tile','DM','—')],
+ 9:[P('hf','POST','EDUCATE','The morning-after cup — what settles a festival stomach','Saves','Chamomile / tummy tea'),
+    P('biomart','CAROUSEL','RELATE','The post-Diwali reset shelf — back to real food','Saves','Cross-brand'),
+    P('pusht','POST','RELATE','Leftover mithai, fresh ghee — the second-day plate','Reach','Bilona ghee')],
+ 10:[P('greendipz','REEL #6','RELATE','The Annakut leftover feast — fridge-clear dinner that tastes new','Plays + Saves','Gravy (reuse → sign-off)'),
+    P('pusht','POST','RELATE','Annakut — the ghee that makes the 56-dish table','Reach','Bilona ghee'),
+    P('hf','POST','EDUCATE','After the feast — the two teas that help digestion','Saves','Tea range')],
+ 11:[P('biomart','REEL #7','RELATE','The box I actually sent my sister (founder/creator POV)','Follows + Comments','Bhai Dooj gift bundle'),
+    P('caveman','POST','RELATE','For the sibling who raids your snack drawer','Reach','Cookie + snack box'),
+    P('hf','POST','RELATE','Bhai Dooj — the gift a health-conscious sibling keeps','Saves','Tea + honey')],
+ 12:[P('pusht','CAROUSEL','EDUCATE','Festival’s over — the 4 pantry staples to restock first','Saves','Flours / dals / oil'),
+    P('greendipz','POST','RELATE','The week guests leave — easy dinners, loud flavour','Reach','Sauce range'),
+    P('caveman','POST','ATTACK','A "millet" cookie with 60% wheat is still a wheat cookie','Saves + Comments','Cookies')],
+ 13:[P('pusht','POST','RELATE','Chhath begins — the kitchen goes quiet and clean','Reach','Cold-pressed oil / wheat atta'),
+    P('hf','CAROUSEL','EDUCATE','The purity standard Chhath demands — and what a label should show','Saves','Unadulterated staples'),
+    P('biomart','POST','EDUCATE','Chhath essentials — the clean shelf','Saves','Oils / staples')],
+ 14:[P('caveman','REEL #8','RELATE','The lunchbox snack a kid actually finishes — no maida, no palm oil','Plays + Saves','Millet cookies'),
+    P('hf','POST','RELATE','The after-school cup — warm, not sugary','Reach','Caffeine-free infusion'),
+    P('biomart','CAROUSEL','EDUCATE','Children’s Day — 5 lunchbox swaps parents actually make','Saves','Cross-brand')],
+ 15:[P('pusht','REEL #9','RELATE / EDUCATE','Chhath purity — cold-pressed oil + thekua, nothing added','Plays + Follows','Cold-pressed oil'),
+    P('biomart','POST','RELATE','The cleanest shelf of the year — Chhath taught us that','Reach','Oils + staples'),
+    P('greendipz','POST','RELATE','Back to weeknights — the first easy dinner after the fast','Reach','Sauce range')],
+ 16:[P('hf','CAROUSEL','EDUCATE','Winter’s starting — the 5 teas that earn their shelf space','Saves','Tea range'),
+    P('caveman','POST','RELATE','Cold mornings, same snack drawer','Reach','Cookies / seeds'),
+    P('pusht','POST','RELATE','Cold mornings call for a heavier breakfast — the winter atta','Saves','Millet / wheat atta')],
+ 17:[P('greendipz','REEL #10','RELATE','Back to real weeknights — restaurant plate in the time takeaway takes','Plays + Saves','Sauce (reuse → sign-off)'),
+    P('pusht','POST','EDUCATE','The winter oil switch — why the kitchen changes with the season','Saves','Mustard / sesame oil'),
+    P('biomart','POST','RELATE','One cart, a week of winter dinners','Reach','Cross-brand')],
+ 18:[P('hf','REEL #11','EDUCATE / RELATE','The cup your winter mornings actually need','Plays + Follows','Tulsi / ginger-hint green tea'),
+    P('caveman','POST','ATTACK','"Winter immunity" biscuits are still biscuits — read the pack','Saves + Comments','Millet cookies'),
+    P('biomart','CAROUSEL','EDUCATE','Winter pantry — 6 swaps the cold weather asks for','Saves','Cross-brand')],
+ 19:[P('pusht','CAROUSEL','RELATE','The winter dal that warms the whole house','Saves','Dals / jaggery'),
+    P('greendipz','POST','RELATE','Cold night, loud dinner — the one-pan fix','Reach','Sauce range'),
+    P('hf','POST','EDUCATE','Shaadi season’s here — the gift a doctor approves of','Saves','Honey + tea')],
+ 20:[P('biomart','REEL #12','EDUCATE / CONVERT','Shaadi-season gifting hamper — clean label, one order','Plays + Saves','Cross-brand hamper'),
+    P('hf','POST','EDUCATE','The wedding gift that isn’t another box of mithai','Saves','Honey + tea gift pair'),
+    P('caveman','POST','RELATE','Winter fuel — the snack that beats the 4pm slump','Reach','Cookies / seeds')],
+ 21:[P('hf','REEL #13','RELATE','The tulsi plant in every courtyard — and the cup it belongs in','Reach + Follows','Tulsi green tea'),
+    P('pusht','POST','RELATE','Tulsi Vivah — the plant the whole family tended','Reach','Honey'),
+    P('biomart','CAROUSEL','CONVERT','The wedding-season gift shelf → biomart.in','Saves + Site','Gifting range')],
+ 22:[P('caveman','REEL #14','ATTACK / RELATE','The cold-weather snack drawer — no maida, no palm oil','Plays + Saves','Cookies / roasted seeds'),
+    P('biomart','POST','RELATE','The Sunday big-cook — what one order covers','Reach','Cross-brand'),
+    P('hf','POST','RELATE','Sunday slow tea before the week starts','Reach','Chamomile')],
+ 23:[P('greendipz','CAROUSEL','EDUCATE','Four cuisines, one week of dinners — the jar lineup','Saves','Sauce range'),
+    P('hf','POST','EDUCATE','What "since 2003" actually changed about how we test','Saves + Comments','Heritage / range'),
+    P('pusht','POST','RELATE','The oil your grandmother reached for in winter','Reach','Mustard oil')],
+ 24:[P('pusht','REEL #15','RELATE','Langar warmth — the dal and ghee of a meal shared with everyone','Reach + Shares','Dal + ghee'),
+    P('biomart','POST','RELATE','Dev Diwali — the lights come back for one more night','Reach','Cross-brand'),
+    P('hf','POST','EDUCATE','Kartik Purnima — the quiet close of the festival season','Saves','Tea / honey')],
+ 25:[P('caveman','CAROUSEL','EDUCATE','How to read a biscuit pack in 10 seconds (Cave voice)','Saves','Cookies'),
+    P('pusht','POST','RELATE','Winter tempering — the two-oil kitchen','Reach','Mustard + groundnut'),
+    P('greendipz','POST','RELATE','Wednesday one-pan — gravy over rice, 12 minutes','Reach','Gravy')],
+ 26:[P('hf','CAROUSEL','EDUCATE','The winter wellness shelf — 5 cups for 5 reasons','Saves','Tea range'),
+    P('greendipz','POST','RELATE','Thursday fridge-raid dinner — flavour, not effort','Reach','Sauce range'),
+    P('biomart','POST','EDUCATE','Restock day — the 5 packs that run out first in winter','Saves','Cross-brand')],
+ 27:[P('greendipz','REEL #16','RELATE','Three dinners, one jar — the weeknight proof','Plays + Saves','Sauce (reuse → sign-off)'),
+    P('caveman','POST','RELATE','Friday snack confession (Cave voice)','Reach + Comments','Cookies'),
+    P('pusht','POST','CRAFT','Friday tempering — the cold-pressed base','Reach','Cold-pressed oil')],
+ 28:[P('pusht','POST','RELATE','Saturday khichdi — the ghee and dal that make it','Saves','Dal + ghee'),
+    P('biomart','CAROUSEL','EDUCATE','The Saturday cart — a week of winter meals in one order','Saves','Cross-brand'),
+    P('hf','POST','RELATE','Saturday chai, slow morning','Reach','Tea range')],
+ 29:[P('biomart','REEL #17','EDUCATE','The November restock, explained — what moved + what winter needs next','Plays + Saves','Cross-brand'),
+    P('hf','POST','RELATE','The slow Sunday cup before December','Reach','Chamomile'),
+    P('caveman','POST','ATTACK','December gifting is coming — read before you buy','Saves + Comments','Cookies')],
+ 30:[P('greendipz','CAROUSEL','RELATE','December’s coming — the jar lineup for party season','Saves','Sauce range'),
+    P('pusht','POST','RELATE','Closing November — the pantry that carried the festivals','Reach','Staples'),
+    P('hf','POST','EDUCATE','December teaser — what winter wellness looks like next','Saves','Tea range')]
+};
+
+// stamp
+document.getElementById('stamp').textContent='Built 30 Oct 2026';
+
+// KPI (computed)
+let all=[];for(let d=1;d<=30;d++)all=all.concat(DAYS[d]||[]);
+const cnt=t=>all.filter(p=>p.type.startsWith(t)).length;
+const reels=all.filter(p=>p.type.startsWith('REEL')).length;
+const posts=all.filter(p=>p.type==='POST').length;
+const cars=all.filter(p=>p.type==='CAROUSEL').length;
+const KPI=[
+ ['Content items',all.length,'Across 5 brands'],
+ ['Reels',reels,'#1 → #17'],
+ ['Static posts',posts,'Feed-first'],
+ ['Carousels',cars,'Save-optimized'],
+ ['Festival anchors',FEST.length,'Dates verified']
+];
+document.getElementById('kpi').innerHTML=KPI.map(k=>`<div class="kpi"><div class="kpi-label">${k[0]}</div><div class="kpi-value">${k[1]}</div><div class="kpi-hint">${k[2]}</div></div>`).join('');
+
+// ribbon
+document.getElementById('ribbon').innerHTML=FEST.map(f=>`<div class="fest ${f.hero?'hero':''}"><div class="fest-date">Nov ${f.d} · ${DOWS[dow(f.d)]}</div><div class="fest-name">${f.n}</div></div>`).join('');
+
+// month grid
+let g='';const first=dow(1);
+for(let i=0;i<first;i++)g+='<div class="cell empty"></div>';
+for(let d=1;d<=30;d++){
+  const posts=DAYS[d]||[];const f=festOf(d);
+  const reel=posts.find(p=>p.type.startsWith('REEL'));
+  const brands=[...new Set(posts.map(p=>p.brand))];
+  const flags=[];if(reel)flags.push('<span class="flag reel">R</span>');if(f)flags.push('<span class="flag fest">F</span>');
+  g+=`<div class="cell ${f?'fest-day':''}">
+    <div class="cell-top"><span class="cell-n">${d}</span><span class="cell-flags">${flags.join('')}</span></div>
+    ${f?`<div class="cell-fest">${f.n}</div>`:''}
+    ${reel?`<div class="cell-reel">${reel.type} · ${BRAND[reel.brand]}</div>`:''}
+    <div class="cell-dots">${brands.map(b=>`<span class="dot ${b}" title="${BRAND[b]}"></span>`).join('')}</div>
+  </div>`;
+}
+document.getElementById('grid').innerHTML=g;
+</script>
+</body>
+</html>

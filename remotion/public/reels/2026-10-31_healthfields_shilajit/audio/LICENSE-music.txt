@@ -1,0 +1,12 @@
+Track:    The Investigation
+Artist:   RomanSenykMusic
+Source:   https://pixabay.com/music/pulses-the-investigation-124617/
+CDN URL:  https://cdn.pixabay.com/download/audio/2022/10/31/audio_404ca5f39d.mp3
+File:     the-investigation.mp3 (128.4s, 4.1 MB)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-10-31, Puran: "search, find suitable music and add it" (HF Shilajit Vox reel)
+Selection: measured against Minimal (SolarFLEX) and Atmospheric Documentary (leberch).
+          Pulse-driven explainer bed (~152 bpm / 76 half-time); silent 0-3s intro (cold open
+          on SFX), pulse lands at 4s, phrase lifts at 12 / 20 / 29s (file time).
+Alternate (not in repo): Atmospheric Documentary — leberch — https://pixabay.com/music/ambient-atmospheric-documentary-626200/

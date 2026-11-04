@@ -1,0 +1,410 @@
+{
+  "voice": "hf_beta",
+  "lines": {
+    "hook": {
+      "duration": 2.133,
+      "words": [
+        {
+          "text": "Looks",
+          "start": 0.078,
+          "end": 0.353
+        },
+        {
+          "text": "like",
+          "start": 0.353,
+          "end": 0.566
+        },
+        {
+          "text": "a",
+          "start": 0.566,
+          "end": 0.666
+        },
+        {
+          "text": "rock",
+          "start": 0.666,
+          "end": 1.003
+        },
+        {
+          "text": "It's",
+          "start": 1.053,
+          "end": 1.266
+        },
+        {
+          "text": "a",
+          "start": 1.266,
+          "end": 1.353
+        },
+        {
+          "text": "resin",
+          "start": 1.353,
+          "end": 2.128
+        }
+      ]
+    },
+    "where": {
+      "duration": 3.144,
+      "words": [
+        {
+          "text": "Himalayan",
+          "start": 0,
+          "end": 0.53
+        },
+        {
+          "text": "shilajit",
+          "start": 0.53,
+          "end": 1.13
+        },
+        {
+          "text": "comes",
+          "start": 1.13,
+          "end": 1.443
+        },
+        {
+          "text": "from",
+          "start": 1.443,
+          "end": 1.655
+        },
+        {
+          "text": "high",
+          "start": 1.655,
+          "end": 1.943
+        },
+        {
+          "text": "up",
+          "start": 1.943,
+          "end": 2.13
+        },
+        {
+          "text": "in",
+          "start": 2.13,
+          "end": 2.205
+        },
+        {
+          "text": "the",
+          "start": 2.205,
+          "end": 2.293
+        },
+        {
+          "text": "mountains",
+          "start": 2.293,
+          "end": 3.143
+        }
+      ]
+    },
+    "raw": {
+      "duration": 2.295,
+      "words": [
+        {
+          "text": "Raw",
+          "start": 0.069,
+          "end": 0.294
+        },
+        {
+          "text": "resin",
+          "start": 0.294,
+          "end": 0.756
+        },
+        {
+          "text": "comes",
+          "start": 0.756,
+          "end": 1.106
+        },
+        {
+          "text": "with",
+          "start": 1.106,
+          "end": 1.269
+        },
+        {
+          "text": "impurities",
+          "start": 1.269,
+          "end": 2.294
+        }
+      ]
+    },
+    "clean": {
+      "duration": 3.263,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.028,
+          "end": 0.203
+        },
+        {
+          "text": "ours",
+          "start": 0.203,
+          "end": 0.603
+        },
+        {
+          "text": "is",
+          "start": 0.603,
+          "end": 0.765
+        },
+        {
+          "text": "purified",
+          "start": 0.765,
+          "end": 1.403
+        },
+        {
+          "text": "and",
+          "start": 1.403,
+          "end": 1.54
+        },
+        {
+          "text": "filtered",
+          "start": 1.54,
+          "end": 2.078
+        },
+        {
+          "text": "to",
+          "start": 2.153,
+          "end": 2.278
+        },
+        {
+          "text": "take",
+          "start": 2.278,
+          "end": 2.515
+        },
+        {
+          "text": "them",
+          "start": 2.515,
+          "end": 2.703
+        },
+        {
+          "text": "out",
+          "start": 2.703,
+          "end": 3.253
+        }
+      ]
+    },
+    "stays": {
+      "duration": 3.143,
+      "words": [
+        {
+          "text": "What",
+          "start": 0.03,
+          "end": 0.23
+        },
+        {
+          "text": "stays",
+          "start": 0.23,
+          "end": 0.655
+        },
+        {
+          "text": "is",
+          "start": 0.655,
+          "end": 0.818
+        },
+        {
+          "text": "fulvic",
+          "start": 0.818,
+          "end": 1.243
+        },
+        {
+          "text": "acid",
+          "start": 1.243,
+          "end": 1.755
+        },
+        {
+          "text": "and",
+          "start": 1.855,
+          "end": 1.993
+        },
+        {
+          "text": "trace",
+          "start": 1.993,
+          "end": 2.38
+        },
+        {
+          "text": "minerals",
+          "start": 2.38,
+          "end": 3.155
+        }
+      ]
+    },
+    "none": {
+      "duration": 1.984,
+      "words": [
+        {
+          "text": "No",
+          "start": 0.057,
+          "end": 0.282
+        },
+        {
+          "text": "additives",
+          "start": 0.282,
+          "end": 0.857
+        },
+        {
+          "text": "No",
+          "start": 0.944,
+          "end": 1.169
+        },
+        {
+          "text": "fillers",
+          "start": 1.169,
+          "end": 1.957
+        }
+      ]
+    },
+    "how": {
+      "duration": 3.529,
+      "words": [
+        {
+          "text": "Take",
+          "start": 0,
+          "end": 0.148
+        },
+        {
+          "text": "a",
+          "start": 0.148,
+          "end": 0.211
+        },
+        {
+          "text": "pea",
+          "start": 0.211,
+          "end": 0.423
+        },
+        {
+          "text": "size",
+          "start": 0.423,
+          "end": 0.761
+        },
+        {
+          "text": "amount",
+          "start": 0.761,
+          "end": 1.161
+        },
+        {
+          "text": "in",
+          "start": 1.236,
+          "end": 1.386
+        },
+        {
+          "text": "warm",
+          "start": 1.386,
+          "end": 1.686
+        },
+        {
+          "text": "water",
+          "start": 1.686,
+          "end": 2.086
+        },
+        {
+          "text": "milk",
+          "start": 2.198,
+          "end": 2.511
+        },
+        {
+          "text": "or",
+          "start": 2.511,
+          "end": 2.661
+        },
+        {
+          "text": "green",
+          "start": 2.661,
+          "end": 3.023
+        },
+        {
+          "text": "tea",
+          "start": 3.023,
+          "end": 3.586
+        }
+      ]
+    },
+    "dose": {
+      "duration": 2.377,
+      "words": [
+        {
+          "text": "Once",
+          "start": 0.051,
+          "end": 0.338
+        },
+        {
+          "text": "or",
+          "start": 0.338,
+          "end": 0.426
+        },
+        {
+          "text": "twice",
+          "start": 0.426,
+          "end": 0.826
+        },
+        {
+          "text": "a",
+          "start": 0.826,
+          "end": 0.926
+        },
+        {
+          "text": "day",
+          "start": 0.926,
+          "end": 1.226
+        },
+        {
+          "text": "after",
+          "start": 1.301,
+          "end": 1.651
+        },
+        {
+          "text": "meals",
+          "start": 1.651,
+          "end": 2.376
+        }
+      ]
+    },
+    "cta": {
+      "duration": 4.167,
+      "words": [
+        {
+          "text": "Health",
+          "start": 0.005,
+          "end": 0.255
+        },
+        {
+          "text": "Fields",
+          "start": 0.255,
+          "end": 0.605
+        },
+        {
+          "text": "Himalayan",
+          "start": 0.605,
+          "end": 1.192
+        },
+        {
+          "text": "shilajit",
+          "start": 1.192,
+          "end": 1.88
+        },
+        {
+          "text": "Available",
+          "start": 2.017,
+          "end": 2.53
+        },
+        {
+          "text": "on",
+          "start": 2.53,
+          "end": 2.705
+        },
+        {
+          "text": "health",
+          "start": 2.705,
+          "end": 2.98
+        },
+        {
+          "text": "fields",
+          "start": 2.98,
+          "end": 3.342
+        },
+        {
+          "text": "dot",
+          "start": 3.342,
+          "end": 3.68
+        },
+        {
+          "text": "in",
+          "start": 3.68,
+          "end": 4.23
+        }
+      ]
+    }
+  }
+}
