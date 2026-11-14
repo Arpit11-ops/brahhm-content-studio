@@ -1,6 +1,7 @@
 # Nov 7 · BIOMART · CAROUSEL · EDUCATE
 ## "The Lakshmi-Puja pantry — 5 clean-label picks for the thali"
 **Generated:** 2026-11-03 · **Post date:** 2026-11-07 (Sat, Diwali eve) · **CTA site:** biomart.in · **Template:** T108 (Festival-Pantry Grouped Checklist Carousel — reuse)
+**RENDERED:** 2026-11-07 via codex-image-gen (gpt-image-2.5, `--sandbox workspace-write --skip-git-repo-check`). 7 slides → `research/prompts/assets/2026-11-07_biomart_lakshmi-pantry-carousel/slide1–7.png`, 7 unique md5s, native ~4:5. Prices kept per Puran's session instruction and all 5 re-verified live on biomart.in (₹699/₹110/₹299/₹450/₹125, unchanged). Slide 4 regenerated as a surgical edit (v2) to remove a literal "Whole Foods" store sign that leaked from the style-tag cluster into the background; rejected v1 kept as `slide4_v1_wholefoods.png`.
 
 ---
 

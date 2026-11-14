@@ -1,0 +1,235 @@
+{
+  "voice": "aligned:Sulafat.wav",
+  "lines": {
+    "hook": {
+      "duration": 3.98,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "text": "Diwali",
+          "start": 0.6,
+          "end": 1.64
+        },
+        {
+          "text": "Every",
+          "start": 1.64,
+          "end": 2.04
+        },
+        {
+          "text": "hour",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "text": "has",
+          "start": 2.44,
+          "end": 2.8
+        },
+        {
+          "text": "its",
+          "start": 2.8,
+          "end": 3.02
+        },
+        {
+          "text": "cup",
+          "start": 3.02,
+          "end": 4.06
+        }
+      ]
+    },
+    "calm": {
+      "duration": 1.95,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.08,
+          "end": 0.38
+        },
+        {
+          "text": "for",
+          "start": 0.38,
+          "end": 0.62
+        },
+        {
+          "text": "the",
+          "start": 0.62,
+          "end": 0.78
+        },
+        {
+          "text": "quiet",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "text": "minute",
+          "start": 1.08,
+          "end": 1.98
+        }
+      ]
+    },
+    "welcome": {
+      "duration": 1.71,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.03,
+          "end": 0.43
+        },
+        {
+          "text": "for",
+          "start": 0.43,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.65,
+          "end": 0.77
+        },
+        {
+          "text": "welcome",
+          "start": 0.77,
+          "end": 1.77
+        }
+      ]
+    },
+    "sweets": {
+      "duration": 2.45,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.06,
+          "end": 0.56
+        },
+        {
+          "text": "for",
+          "start": 0.58,
+          "end": 0.82
+        },
+        {
+          "text": "after",
+          "start": 0.82,
+          "end": 1.18
+        },
+        {
+          "text": "the",
+          "start": 1.18,
+          "end": 1.38
+        },
+        {
+          "text": "sweets",
+          "start": 1.38,
+          "end": 2.56
+        }
+      ]
+    },
+    "night": {
+      "duration": 2.96,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "for",
+          "start": 0.41,
+          "end": 0.69
+        },
+        {
+          "text": "the",
+          "start": 0.69,
+          "end": 0.83
+        },
+        {
+          "text": "slow",
+          "start": 0.83,
+          "end": 1.25
+        },
+        {
+          "text": "end",
+          "start": 1.25,
+          "end": 1.69
+        },
+        {
+          "text": "of",
+          "start": 1.69,
+          "end": 1.87
+        },
+        {
+          "text": "the",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "text": "night",
+          "start": 1.99,
+          "end": 3.09
+        }
+      ]
+    },
+    "close": {
+      "duration": 6.63,
+      "words": [
+        {
+          "text": "Five",
+          "start": 0.13,
+          "end": 0.43
+        },
+        {
+          "text": "cups",
+          "start": 0.43,
+          "end": 1.27
+        },
+        {
+          "text": "one",
+          "start": 1.27,
+          "end": 1.45
+        },
+        {
+          "text": "shelf",
+          "start": 1.45,
+          "end": 2.93
+        },
+        {
+          "text": "Organic",
+          "start": 2.93,
+          "end": 2.93
+        },
+        {
+          "text": "since",
+          "start": 2.93,
+          "end": 3.33
+        },
+        {
+          "text": "2003",
+          "start": 3.33,
+          "end": 4.29
+        },
+        {
+          "text": "on",
+          "start": 4.29,
+          "end": 5.05
+        },
+        {
+          "text": "healthfields",
+          "start": 5.05,
+          "end": 5.63
+        },
+        {
+          "text": "dot",
+          "start": 5.63,
+          "end": 6.61
+        },
+        {
+          "text": "in",
+          "start": 5.63,
+          "end": 6.61
+        }
+      ]
+    }
+  }
+}

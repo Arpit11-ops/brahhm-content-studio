@@ -30,7 +30,10 @@ def _load_dotenv():
             if not line or line.startswith("#") or "=" not in line:
                 continue
             k, _, v = line.partition("=")
-            os.environ.setdefault(k.strip(), v.strip())
+            # .env is authoritative: overwrite any stale value already in the
+            # process environment (e.g. an expired Windows user-scope token),
+            # which setdefault would otherwise keep and silently 401.
+            os.environ[k.strip()] = v.strip()
 
 _load_dotenv()
 

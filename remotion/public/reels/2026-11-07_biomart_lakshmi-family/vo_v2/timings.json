@@ -1,0 +1,405 @@
+{
+  "voice": "aligned:Sulafat.wav",
+  "lines": {
+    "1": {
+      "duration": 3.63,
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "text": "Diwali",
+          "start": 0.52,
+          "end": 0.92
+        },
+        {
+          "text": "you",
+          "start": 0.92,
+          "end": 1.28
+        },
+        {
+          "text": "light",
+          "start": 1.28,
+          "end": 1.52
+        },
+        {
+          "text": "every",
+          "start": 1.52,
+          "end": 2.08
+        },
+        {
+          "text": "corner",
+          "start": 2.08,
+          "end": 2.44
+        },
+        {
+          "text": "of",
+          "start": 2.44,
+          "end": 2.7
+        },
+        {
+          "text": "the",
+          "start": 2.7,
+          "end": 2.8
+        },
+        {
+          "text": "house",
+          "start": 2.8,
+          "end": 3.82
+        }
+      ]
+    },
+    "2": {
+      "duration": 3.49,
+      "words": [
+        {
+          "text": "Corner",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "text": "by",
+          "start": 0.33,
+          "end": 0.69
+        },
+        {
+          "text": "corner",
+          "start": 0.69,
+          "end": 1.67
+        },
+        {
+          "text": "nothing",
+          "start": 1.67,
+          "end": 1.93
+        },
+        {
+          "text": "left",
+          "start": 1.93,
+          "end": 2.31
+        },
+        {
+          "text": "in",
+          "start": 2.31,
+          "end": 2.55
+        },
+        {
+          "text": "the",
+          "start": 2.55,
+          "end": 2.65
+        },
+        {
+          "text": "dark",
+          "start": 2.65,
+          "end": 3.61
+        }
+      ]
+    },
+    "3": {
+      "duration": 4.55,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.12,
+          "end": 0.34
+        },
+        {
+          "text": "the",
+          "start": 0.34,
+          "end": 0.5
+        },
+        {
+          "text": "kitchen",
+          "start": 0.5,
+          "end": 0.74
+        },
+        {
+          "text": "is",
+          "start": 0.74,
+          "end": 1.06
+        },
+        {
+          "text": "the",
+          "start": 1.06,
+          "end": 1.26
+        },
+        {
+          "text": "same",
+          "start": 1.26,
+          "end": 1.48
+        },
+        {
+          "text": "idea",
+          "start": 1.48,
+          "end": 2.48
+        },
+        {
+          "text": "the",
+          "start": 2.48,
+          "end": 2.62
+        },
+        {
+          "text": "puja",
+          "start": 2.62,
+          "end": 2.96
+        },
+        {
+          "text": "shelf",
+          "start": 2.96,
+          "end": 3.26
+        },
+        {
+          "text": "already",
+          "start": 3.26,
+          "end": 3.76
+        },
+        {
+          "text": "set",
+          "start": 3.76,
+          "end": 4.66
+        }
+      ]
+    },
+    "4": {
+      "duration": 4.64,
+      "words": [
+        {
+          "text": "Rice",
+          "start": 0.11,
+          "end": 0.39
+        },
+        {
+          "text": "for",
+          "start": 0.39,
+          "end": 0.67
+        },
+        {
+          "text": "the",
+          "start": 0.67,
+          "end": 0.81
+        },
+        {
+          "text": "bhog",
+          "start": 0.81,
+          "end": 1.59
+        },
+        {
+          "text": "gur",
+          "start": 1.59,
+          "end": 1.85
+        },
+        {
+          "text": "for",
+          "start": 1.85,
+          "end": 2.13
+        },
+        {
+          "text": "the",
+          "start": 2.13,
+          "end": 2.35
+        },
+        {
+          "text": "prasad",
+          "start": 2.35,
+          "end": 3.15
+        },
+        {
+          "text": "besan",
+          "start": 3.15,
+          "end": 3.43
+        },
+        {
+          "text": "for",
+          "start": 3.43,
+          "end": 3.65
+        },
+        {
+          "text": "the",
+          "start": 3.65,
+          "end": 3.79
+        },
+        {
+          "text": "laddoos",
+          "start": 3.79,
+          "end": 4.71
+        }
+      ]
+    },
+    "5": {
+      "duration": 4.77,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.07,
+          "end": 0.27
+        },
+        {
+          "text": "little",
+          "start": 0.27,
+          "end": 0.47
+        },
+        {
+          "text": "cardamom",
+          "start": 0.47,
+          "end": 1.35
+        },
+        {
+          "text": "a",
+          "start": 1.35,
+          "end": 1.47
+        },
+        {
+          "text": "handful",
+          "start": 1.47,
+          "end": 1.81
+        },
+        {
+          "text": "of",
+          "start": 1.81,
+          "end": 2.23
+        },
+        {
+          "text": "cashews",
+          "start": 2.23,
+          "end": 3.09
+        },
+        {
+          "text": "all",
+          "start": 3.09,
+          "end": 3.31
+        },
+        {
+          "text": "of",
+          "start": 3.31,
+          "end": 3.45
+        },
+        {
+          "text": "it",
+          "start": 3.45,
+          "end": 3.59
+        },
+        {
+          "text": "organic",
+          "start": 3.59,
+          "end": 4.89
+        }
+      ]
+    },
+    "6": {
+      "duration": 4.23,
+      "words": [
+        {
+          "text": "By",
+          "start": 0.12,
+          "end": 0.24
+        },
+        {
+          "text": "the",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "text": "time",
+          "start": 0.4,
+          "end": 0.68
+        },
+        {
+          "text": "the",
+          "start": 0.68,
+          "end": 0.9
+        },
+        {
+          "text": "family",
+          "start": 0.9,
+          "end": 1.16
+        },
+        {
+          "text": "gathers",
+          "start": 1.16,
+          "end": 2.28
+        },
+        {
+          "text": "every",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "text": "corner",
+          "start": 2.52,
+          "end": 2.86
+        },
+        {
+          "text": "is",
+          "start": 2.86,
+          "end": 3.22
+        },
+        {
+          "text": "ready",
+          "start": 3.22,
+          "end": 4.36
+        }
+      ]
+    },
+    "7": {
+      "duration": 4.86,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.13,
+          "end": 0.41
+        },
+        {
+          "text": "shelf",
+          "start": 0.41,
+          "end": 1.11
+        },
+        {
+          "text": "the",
+          "start": 1.11,
+          "end": 1.21
+        },
+        {
+          "text": "whole",
+          "start": 1.21,
+          "end": 1.47
+        },
+        {
+          "text": "puja",
+          "start": 1.47,
+          "end": 2.51
+        },
+        {
+          "text": "Shop",
+          "start": 2.51,
+          "end": 2.65
+        },
+        {
+          "text": "now",
+          "start": 2.65,
+          "end": 2.95
+        },
+        {
+          "text": "on",
+          "start": 2.95,
+          "end": 3.39
+        },
+        {
+          "text": "biomart",
+          "start": 3.39,
+          "end": 3.87
+        },
+        {
+          "text": "dot",
+          "start": 3.87,
+          "end": 4.41
+        },
+        {
+          "text": "in",
+          "start": 3.87,
+          "end": 4.41
+        }
+      ]
+    }
+  }
+}

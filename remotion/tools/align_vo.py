@@ -34,7 +34,29 @@ lines = json.loads(args.script.read_text(encoding='utf-8'))
 plain = lambda t: re.sub(r'\[([^\]]+)\]\(/[^)]*/\)', r'\1', t)
 ALIAS = {'shilajeet': 'shilajit', 'shalajit': 'shilajit', 'chilajit': 'shilajit', 'shilaji': 'shilajit',
          'meh': 'maida', 'mehda': 'maida', 'myda': 'maida', 'mida': 'maida', 'maidaa': 'maida',
-         'keer': 'kheer', 'kir': 'kheer', 'kheera': 'kheer'}
+         'keer': 'kheer', 'kir': 'kheer', 'kheera': 'kheer',
+         # Lakshmi-puja pantry reel (Nov 7 Biomart): Hindi puja words Whisper small.en mangles
+         'good': 'gur', 'goor': 'gur', 'gir': 'gur', 'ger': 'gur', 'guru': 'gur',
+         'bog': 'bhog', 'bohg': 'bhog', 'vogue': 'bhog', 'bhoj': 'bhog', 'bogue': 'bhog', 'boke': 'bhog',
+         'prashad': 'prasad', 'prasaad': 'prasad', 'prasada': 'prasad', 'pursad': 'prasad',
+         'basin': 'besan', 'bason': 'besan', 'baisan': 'besan', 'bessan': 'besan', 'baysun': 'besan',
+         'ladoos': 'laddoos', 'ladus': 'laddoos', 'laddus': 'laddoos', 'ladders': 'laddoos', 'ladoo': 'laddoos',
+         'tali': 'thali', 'thaali': 'thali', 'tally': 'thali', 'thalia': 'thali', 'tharli': 'thali',
+         'booja': 'puja', 'pooja': 'puja', 'buja': 'puja', 'poojah': 'puja', 'boojah': 'puja', 'poo': 'puja',
+         'laxmi': 'lakshmi', 'lakhsmi': 'lakshmi', 'lakshmi': 'lakshmi',
+         # greendipz Annakut reel (Nov 10): festive-food words Whisper small.en mangles / splits
+         'annakut': 'annakut', 'anakut': 'annakut', 'annaku': 'annakut', 'annacut': 'annakut', 'anakoot': 'annakut', 'annakoot': 'annakut', 'anna': 'annakut',
+         'schezwan': 'schezwan', 'shezwan': 'schezwan', 'sheswan': 'schezwan', 'shesawan': 'schezwan', 'shehzwan': 'schezwan', 'session': 'schezwan', 'shezuan': 'schezwan',
+         'manchurian': 'manchurian', 'manchurian': 'manchurian', 'mancunian': 'manchurian', 'mancharian': 'manchurian',
+         'kung': 'kung', 'pao': 'pao', 'pow': 'pao', 'pau': 'pao', 'pou': 'pao', 'bao': 'pao',
+         'kungpao': 'kungpao', 'kangpao': 'kungpao', 'kongpao': 'kungpao', 'kungpow': 'kungpao', 'kampao': 'kungpao',
+         'chilli': 'chilli', 'chili': 'chilli', 'chilly': 'chilli', 'chile': 'chilli',
+         'paneer': 'paneer', 'panir': 'paneer', 'panier': 'paneer', 'pioneer': 'paneer', 'paner': 'paneer',
+         'makhani': 'makhani', 'makani': 'makhani', 'mukhani': 'makhani', 'mokani': 'makhani', 'mohani': 'makhani', 'makhni': 'makhani',
+         'biryani': 'biryani', 'briyani': 'biryani', 'biriyani': 'biryani', 'biriani': 'biryani', 'biranni': 'biryani',
+         'greendipz': 'greendipz', 'greendips': 'greendipz', 'grindipz': 'greendipz', 'grindips': 'greendipz', 'green': 'greendipz', 'greandipz': 'greendipz',
+         'biomart': 'biomart', 'biomar': 'biomart', 'bio': 'biomart', 'biomarkt': 'biomart',
+         '7': 'seven', '1': 'one', '2': 'two', '3': 'three', '4': 'four', '5': 'five', '6': 'six'}
 
 
 def toks(t):

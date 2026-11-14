@@ -1,0 +1,260 @@
+{
+  "voice": "af_heart",
+  "lines": {
+    "l1": {
+      "duration": 2.715,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0,
+          "end": 0.239
+        },
+        {
+          "text": "morning",
+          "start": 0.239,
+          "end": 0.739
+        },
+        {
+          "text": "she",
+          "start": 0.839,
+          "end": 0.989
+        },
+        {
+          "text": "packed",
+          "start": 0.989,
+          "end": 1.276
+        },
+        {
+          "text": "the",
+          "start": 1.276,
+          "end": 1.364
+        },
+        {
+          "text": "lunchbox",
+          "start": 1.364,
+          "end": 1.926
+        },
+        {
+          "text": "with",
+          "start": 1.926,
+          "end": 2.089
+        },
+        {
+          "text": "love",
+          "start": 2.089,
+          "end": 2.689
+        }
+      ]
+    },
+    "l2": {
+      "duration": 1.959,
+      "words": [
+        {
+          "text": "And",
+          "start": 0,
+          "end": 0.126
+        },
+        {
+          "text": "half",
+          "start": 0.126,
+          "end": 0.376
+        },
+        {
+          "text": "of",
+          "start": 0.376,
+          "end": 0.451
+        },
+        {
+          "text": "it",
+          "start": 0.451,
+          "end": 0.539
+        },
+        {
+          "text": "came",
+          "start": 0.539,
+          "end": 0.789
+        },
+        {
+          "text": "home",
+          "start": 0.789,
+          "end": 1.089
+        },
+        {
+          "text": "by",
+          "start": 1.089,
+          "end": 1.264
+        },
+        {
+          "text": "evening",
+          "start": 1.264,
+          "end": 1.964
+        }
+      ]
+    },
+    "l3": {
+      "duration": 1.579,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.028,
+          "end": 0.128
+        },
+        {
+          "text": "she",
+          "start": 0.128,
+          "end": 0.278
+        },
+        {
+          "text": "packed",
+          "start": 0.278,
+          "end": 0.578
+        },
+        {
+          "text": "these",
+          "start": 0.578,
+          "end": 0.803
+        },
+        {
+          "text": "instead",
+          "start": 0.803,
+          "end": 1.528
+        }
+      ]
+    },
+    "l4": {
+      "duration": 2.347,
+      "words": [
+        {
+          "text": "Sorghum",
+          "start": 0.052,
+          "end": 0.402
+        },
+        {
+          "text": "millet",
+          "start": 0.402,
+          "end": 0.827
+        },
+        {
+          "text": "coconut",
+          "start": 0.927,
+          "end": 1.452
+        },
+        {
+          "text": "a",
+          "start": 1.489,
+          "end": 1.539
+        },
+        {
+          "text": "little",
+          "start": 1.539,
+          "end": 1.727
+        },
+        {
+          "text": "honey",
+          "start": 1.727,
+          "end": 2.352
+        }
+      ]
+    },
+    "l5": {
+      "duration": 1.529,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.018,
+          "end": 0.206
+        },
+        {
+          "text": "it",
+          "start": 0.206,
+          "end": 0.293
+        },
+        {
+          "text": "comes",
+          "start": 0.293,
+          "end": 0.543
+        },
+        {
+          "text": "home",
+          "start": 0.543,
+          "end": 0.818
+        },
+        {
+          "text": "empty",
+          "start": 0.818,
+          "end": 1.493
+        }
+      ]
+    },
+    "l6": {
+      "duration": 5.303,
+      "words": [
+        {
+          "text": "Caveman",
+          "start": 0.001,
+          "end": 0.476
+        },
+        {
+          "text": "Coconut",
+          "start": 0.476,
+          "end": 0.976
+        },
+        {
+          "text": "Cookies",
+          "start": 0.976,
+          "end": 1.676
+        },
+        {
+          "text": "Happy",
+          "start": 1.776,
+          "end": 2.064
+        },
+        {
+          "text": "Children's",
+          "start": 2.064,
+          "end": 2.576
+        },
+        {
+          "text": "Day",
+          "start": 2.576,
+          "end": 3.051
+        },
+        {
+          "text": "Now",
+          "start": 3.189,
+          "end": 3.426
+        },
+        {
+          "text": "on",
+          "start": 3.426,
+          "end": 3.626
+        },
+        {
+          "text": "caveman",
+          "start": 3.626,
+          "end": 4.101
+        },
+        {
+          "text": "dot",
+          "start": 4.101,
+          "end": 4.376
+        },
+        {
+          "text": "co",
+          "start": 4.376,
+          "end": 4.601
+        },
+        {
+          "text": "dot",
+          "start": 4.601,
+          "end": 4.839
+        },
+        {
+          "text": "in",
+          "start": 4.839,
+          "end": 5.301
+        }
+      ]
+    }
+  }
+}
