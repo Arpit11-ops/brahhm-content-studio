@@ -56,6 +56,9 @@ ALIAS = {'shilajeet': 'shilajit', 'shalajit': 'shilajit', 'chilajit': 'shilajit'
          'biryani': 'biryani', 'briyani': 'biryani', 'biriyani': 'biryani', 'biriani': 'biryani', 'biranni': 'biryani',
          'greendipz': 'greendipz', 'greendips': 'greendipz', 'grindipz': 'greendipz', 'grindips': 'greendipz', 'green': 'greendipz', 'greandipz': 'greendipz',
          'biomart': 'biomart', 'biomar': 'biomart', 'bio': 'biomart', 'biomarkt': 'biomart',
+         # Pusht rajma cook-along reel (Nov 16): Hindi food words Whisper small.en mangles
+         'raja': 'rajma', 'rajman': 'rajma', 'ragma': 'rajma', 'rajima': 'rajma', 'rajmah': 'rajma', 'rajm': 'rajma', 'rogma': 'rajma', 'rudjma': 'rajma', 'rajma': 'rajma', 'rajmaa': 'rajma',
+         'pusht': 'pusht', 'pushed': 'pusht', 'push': 'pusht', 'posht': 'pusht', 'pushet': 'pusht', 'pusth': 'pusht', 'pursht': 'pusht', 'poosht': 'pusht', 'pushd': 'pusht',
          '7': 'seven', '1': 'one', '2': 'two', '3': 'three', '4': 'four', '5': 'five', '6': 'six'}
 
 

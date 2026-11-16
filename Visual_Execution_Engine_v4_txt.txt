@@ -3027,4 +3027,40 @@ First used: greendipz Children's Day Nov 14 greeting Story (greendipz_vector.png
 
 ----------------------------------------------------------------------
 
-Next new template: T140
+TEMPLATE T140 — SANDHYA ARGHYA SOOP-RAISE HERO (RELATE)
+Assigned: 2026-11-15 · Brand: Health Fields (RELATE, single-SKU festival hero) · Ratio: 4:5 (native 1122×1402)
+Purpose: a respectful festival hero that puts the product INSIDE the ritual offering rather than selling at the viewer. Reverse-engineered from Pinterest c40 (Apis Organic Honey Chhath ad: devotee raising the soop with the jar in it, serif headline on warm haze), rebuilt in HF's teal world as a deliberate pattern-break against the all-orange Chhath feed.
+Structure: one GPT Image 2.5 create-new scene + 1 pack ref + preservation clause. A devotee in back three-quarter profile (face turned away), waist-deep in the river, raises a bamboo soop toward the low sun on the right. The soop holds thekua, bananas, a coconut, sugarcane, a diya and the real jar upright with its label fully lit. Small red spaced-caps kicker, giant 2-line cream serif headline (line 2 italic) in the upper-left sky, a middot descriptor line, and a quiet bottom-left CTA. 5 render-exactly-once zones.
+World + light: HF cluster. Teal-sage river + pale peach-gold sky, muted deep-teal saree with a gold border (NOT red/orange), gold only in the sun, its reflection and the diya, soft Aesop diffused light with a warm rim. Bright, never moody. No rustic set props (the soop is the ritual subject; the jar's burlap cap belongs to the pack). NO DOTS.
+Pricing/claims: no price. KEEP only: A2 Gir cow ghee, bilona made, nothing added (live healthfields.in). All promotional/health copy stripped.
+Model/quality: gpt-image-2.5-sunburst, xhigh. codex-image-gen (WindowsApps build 26.1111, --sandbox workspace-write), first pass clean, jar faithful.
+Reusable for: any river/sun festival (Chhath, Kartik Purnima, Ganga Dussehra, Makar Sankranti) single-SKU hero. Swap the pack + kicker + headline, recolour the saree/world to the brand; keep "devotee in profile raising offering with product inside + giant serif headline in the sky + descriptor + CTA".
+First used: Health Fields A2 Gir Cow Ghee "Some things aren't rushed" Nov 15 Chhath Puja (Sandhya Arghya) RELATE post (assets/2026-11-15_healthfields_chhath-a2-ghee/hero.png).
+
+----------------------------------------------------------------------
+
+TEMPLATE T141 — FESTIVAL KITCHEN INGREDIENT-MOUND HERO (RELATE)
+Assigned: 2026-11-15 · Brand: Pusht Organic (RELATE, single-SKU festival kitchen) · Ratio: 4:5 (native 1122×1402)
+Purpose: shows the KITCHEN half of a festival (prasad being made) instead of the ritual site everyone else posts. Hybrid of Pinterest c53 (Annapurna Ghee Chhath: hands shaping prasad at a sunlit window) + c56/c60 (thekua macro with giant type).
+Structure: one GPT Image 2.5 create-new scene + 1 pack ref + preservation clause. Three-quarter overhead counter: bangled hands press a mould pattern into thekua dough on a brass thali, a stack of fried thekua behind, the real pouch upright on the right with a mounded heap of the raw ingredient on a brass plate in front of it, one marigold sprig as the only festive cue. Wheat-gold spaced kicker, giant 2-line condensed caps headline (forest green L1, wheat-gold L2) on the cream wall, an italic serif use-line, ONE bold-caps hairline no-chip callout from the mound, and a quiet bottom-left CTA. 6 render-exactly-once zones.
+World + light: Pusht cluster. Warm cream lime-wash wall, one diagonal golden window shaft from the left, forest green #143C28 type, Kodak Portra 400 grain. No jute/wood/clay props (the brass thali is the ritual vessel). NO DOTS.
+Pricing/claims: no price. KEEP only: on-pack "Unrefined · Unbleached · Uncoated", organic sugarcane juice, open iron pans, no chemicals/preservatives, PGS-India + Jaivik Bharat. Nutrient/"refined sugar substitute" claims stripped.
+Model/quality: gpt-image-2.5-sunburst, xhigh. codex-image-gen first pass, pouch faithful, callout legible.
+Reusable for: any festival-food kitchen hero (thekua, laddoo, til-gud, gujiya, modak). Swap the dish + ingredient pack + mound; keep "hands making the dish + pouch on ingredient mound + giant 2-line headline + one hairline callout + CTA".
+First used: Pusht Organic Jaggery Powder "Chhath runs on gur" Nov 15 Chhath Puja RELATE post (assets/2026-11-15_pusht_chhath-jaggery/hero.png).
+
+----------------------------------------------------------------------
+
+TEMPLATE T142 — GHAT-STEP STAPLES STORY (RELATE)
+Assigned: 2026-11-15 · Brand: Biomart (RELATE, 2-SKU festival-staples Story) · Ratio: 9:16 (native 941×1672)
+Purpose: a marketplace Story that shows the staples a festival needs WITHOUT placing packaged goods inside a sacred offering. Adapted from Pinterest c64 (Yore Spices: soop of fruit on the river at dusk with the jar inside), corrected so the packs sit BESIDE the soop.
+Structure: one GPT Image 2.5 create-new scene + 2 pack refs role-assigned Image 1–2 + per-pack preservation + never-swap line. Low eye-level ghat step: a soop with fruit, thekua and a diya on the left, the two real packs upright on the step to its right, the river at sunset with devotees and floating diyas behind. Gold spaced kicker, 2-line cream serif headline (line 2 italic) naming each pack's job, and a quiet bottom-centre CTA. 4 render-exactly-once zones.
+World + light: Biomart cluster. Market-green sky band fading into a warm-gold sunset, gold light on the stone and packs, clean (no jute/clay). NO DOTS.
+Pricing/claims: no price, no claims beyond product jobs. biomart.in has no ghee, so ghee is deliberately absent.
+Model/quality: gpt-image-2.5-sunburst, xhigh. codex-image-gen first pass, both packs faithful, no swap.
+Reusable for: any festival-staples Story for a multi-brand store. Swap the packs + headline jobs; keep "ritual object on the left + packs beside it (never inside) + 2-line job headline + CTA".
+First used: Biomart Chhath Puja Story Nov 15 — Pusht Jaggery Powder + Pusht Cold Pressed Black Mustard Oil "Gur for the thekua / oil for after the fast" (assets/2026-11-15_chhath-stories/biomart.png). Same batch reused T138 (Caveman giant-type greeting, Cave Red sun) and T139 (greendipz torn-tape vector collage) as greeting-only Stories with no product, per the Chhath purity rule.
+
+----------------------------------------------------------------------
+
+Next new template: T143
