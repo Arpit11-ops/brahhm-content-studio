@@ -34,6 +34,9 @@ import {DiwaliTeaReel, REEL_FRAMES as DIWALI_TEA_DURATION} from './reels/2026-11
 import {AnnakutReel, REEL_FRAMES as ANNAKUT_DURATION} from './reels/2026-11-10_greendipz_annakut/Reel';
 import {Reel as CavemanCoconutLunchboxReel, COCONUT_LUNCHBOX_DURATION} from './reels/2026-11-14_caveman_coconut-lunchbox/Reel';
 import {Reel as PushtRajmaCookalongReel, REEL_FRAMES as RAJMA_COOKALONG_DURATION} from './reels/2026-11-16_pusht_rajma-cookalong/Reel';
+import {Reel as GreendipzArrabbiataReel, REEL_FRAMES as ARRABBIATA_DURATION} from './reels/2026-11-17_greendipz_arrabbiata-weeknight/Reel';
+import {Reel as HealthFieldsShilajitGuardiansReel, REEL_FRAMES as SHILAJIT_GUARDIANS_DURATION} from './reels/2026-11-17_healthfields_shilajit-guardians/Reel';
+import {Reel as CavemanMilletEraDropReel, REEL_FRAMES as MILLET_ERA_DROP_DURATION} from './reels/2026-11-19_caveman_millet-era-dropreel/Reel';
 
 // Register every reel here as its own <Composition>, inside the "Reels" folder.
 // Each reel's code lives in src/reels/<YYYY-MM-DD>_<brand>_<slug>/ (see skills/remotion-reels/SKILL.md).
@@ -41,6 +44,33 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Reels">
+        <Composition
+          id="reel-2026-11-19-caveman-millet-era-dropreel"
+          component={CavemanMilletEraDropReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={MILLET_ERA_DROP_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-17-healthfields-shilajit-guardians"
+          component={HealthFieldsShilajitGuardiansReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={SHILAJIT_GUARDIANS_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-17-greendipz-arrabbiata-weeknight"
+          component={GreendipzArrabbiataReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={ARRABBIATA_DURATION}
+          defaultProps={{}}
+        />
         <Composition
           id="reel-2026-11-16-pusht-rajma-cookalong"
           component={PushtRajmaCookalongReel}
