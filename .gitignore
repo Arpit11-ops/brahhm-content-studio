@@ -31,3 +31,6 @@ desktop.ini
 .codex/
 .codex-remote-attachments/
 AGENTS.md
+
+# Third-party video tool repos (cloned, not ours)
+vendor/

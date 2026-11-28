@@ -10,3 +10,5 @@ import { Config } from "@remotion/cli/config";
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
+// WebGL2 for @remotion/effects (light leaks, grain, glow, shine…) and @remotion/three.
+Config.setChromiumOpenGlRenderer("angle");
