@@ -30,7 +30,7 @@ def key_white(rgb):
     return col, alpha
 
 
-def split(sheet_path, set_name, out_root, min_area):
+def split(sheet_path, set_name, out_root, min_area, solid_interior=False):
     img = np.array(Image.open(sheet_path).convert('RGB'))
     col, alpha = key_white(img)
     solid = ndimage.binary_closing(alpha > 0.35, iterations=2)
@@ -57,7 +57,17 @@ def split(sheet_path, set_name, out_root, min_area):
             continue
         own = ndimage.binary_dilation(labels[y0:y1, x0:x1] == i, iterations=3)
         a = alpha[y0:y1, x0:x1] * own
-        rgba = np.dstack([col[y0:y1, x0:x1], a * 255.0]).astype(np.uint8)
+        if solid_interior:
+            # White food (coconut flesh, honey highlights) keys out with the background.
+            # Only the silhouette edge should be soft: everything inside the piece stays opaque.
+            inner = ndimage.binary_erosion(labels[y0:y1, x0:x1] == i, iterations=3)
+            a = np.maximum(a, inner.astype(np.float32))
+            # interior pixels must keep their true colour, not the un-premultiplied one
+            c = col[y0:y1, x0:x1].copy()
+            c[inner] = img[y0:y1, x0:x1][inner]
+        else:
+            c = col[y0:y1, x0:x1]
+        rgba = np.dstack([c, a * 255.0]).astype(np.uint8)
         kept += 1
         Image.fromarray(rgba, 'RGBA').save(os.path.join(out_dir, f'{kept:02d}.png'))
     print(f'{set_name}: {n} components, kept {kept}')
@@ -89,7 +99,8 @@ if __name__ == '__main__':
     p.add_argument('--out', required=True)
     p.add_argument('--ts')
     p.add_argument('--min-area', type=float, default=0.0008)
+    p.add_argument('--solid-interior', action='store_true', help='keep white areas inside each piece opaque (coconut, honey highlights)')
     args = p.parse_args()
-    split(args.sheet, args.name, args.out, args.min_area)
+    split(args.sheet, args.name, args.out, args.min_area, args.solid_interior)
     if args.ts:
         write_manifest(args.out, args.ts)

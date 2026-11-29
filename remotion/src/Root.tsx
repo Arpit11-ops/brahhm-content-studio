@@ -37,6 +37,12 @@ import {Reel as PushtRajmaCookalongReel, REEL_FRAMES as RAJMA_COOKALONG_DURATION
 import {Reel as GreendipzArrabbiataReel, REEL_FRAMES as ARRABBIATA_DURATION} from './reels/2026-11-17_greendipz_arrabbiata-weeknight/Reel';
 import {Reel as HealthFieldsShilajitGuardiansReel, REEL_FRAMES as SHILAJIT_GUARDIANS_DURATION} from './reels/2026-11-17_healthfields_shilajit-guardians/Reel';
 import {Reel as CavemanMilletEraDropReel, REEL_FRAMES as MILLET_ERA_DROP_DURATION} from './reels/2026-11-19_caveman_millet-era-dropreel/Reel';
+import {Reel as HFTulsiVivahReel, REEL_FRAMES as TULSI_VIVAH_DURATION} from './reels/2026-11-21_healthfields_tulsi-vivah-aangan/Reel';
+import {Reel as BiomartWedGiftReel, REEL_FRAMES as WEDGIFT_DURATION} from './reels/2026-11-20_biomart_wedding-gifting-hamper/Reel';
+import {Reel as PushtColdPressedExplainedReel, REEL_FRAMES as COLD_PRESSED_EXPLAINED_DURATION} from './reels/2026-11-24_pusht_cold-pressed-explained/Reel';
+import {Reel as PushtHaldiEveryPotReel, REEL_FRAMES as HALDI_EVERY_POT_DURATION} from './reels/2026-11-27_pusht_haldi-every-pot/Reel';
+import {CavemanJeeraReel, JEERA_DURATION} from './reels/2026-11-28_caveman_jeera-motion/Reel';
+import {CavemanCoconutReel, COCONUT_DURATION} from './reels/2026-11-29_caveman_coconut-motion/Reel';
 
 // Register every reel here as its own <Composition>, inside the "Reels" folder.
 // Each reel's code lives in src/reels/<YYYY-MM-DD>_<brand>_<slug>/ (see skills/remotion-reels/SKILL.md).
@@ -44,6 +50,24 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Reels">
+        <Composition
+          id="reel-2026-11-27-pusht-haldi-every-pot"
+          component={PushtHaldiEveryPotReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={HALDI_EVERY_POT_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-24-pusht-cold-pressed-explained"
+          component={PushtColdPressedExplainedReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={COLD_PRESSED_EXPLAINED_DURATION}
+          defaultProps={{}}
+        />
         <Composition
           id="reel-2026-11-19-caveman-millet-era-dropreel"
           component={CavemanMilletEraDropReel}
@@ -373,6 +397,42 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
           fps={30}
           durationInFrames={ASHWA_ORIGIN_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-21-healthfields-tulsi-vivah"
+          component={HFTulsiVivahReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={TULSI_VIVAH_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-20-biomart-wedding-gifting-hamper"
+          component={BiomartWedGiftReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={WEDGIFT_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-28-caveman-jeera-motion"
+          component={CavemanJeeraReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={JEERA_DURATION}
+          defaultProps={{}}
+        />
+        <Composition
+          id="reel-2026-11-29-caveman-coconut-motion"
+          component={CavemanCoconutReel}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={COCONUT_DURATION}
           defaultProps={{}}
         />
       </Folder>

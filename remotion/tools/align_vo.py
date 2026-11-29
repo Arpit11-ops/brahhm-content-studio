@@ -32,7 +32,8 @@ args = ap.parse_args()
 
 lines = json.loads(args.script.read_text(encoding='utf-8'))
 plain = lambda t: re.sub(r'\[([^\]]+)\]\(/[^)]*/\)', r'\1', t)
-ALIAS = {'shilajeet': 'shilajit', 'shalajit': 'shilajit', 'chilajit': 'shilajit', 'shilaji': 'shilajit',
+ALIAS = {'doll': 'dal', 'dahl': 'dal', 'daal': 'dal', 'dol': 'dal',
+         'shilajeet': 'shilajit', 'shalajit': 'shilajit', 'chilajit': 'shilajit', 'shilaji': 'shilajit',
          'meh': 'maida', 'mehda': 'maida', 'myda': 'maida', 'mida': 'maida', 'maidaa': 'maida',
          'keer': 'kheer', 'kir': 'kheer', 'kheera': 'kheer',
          # Lakshmi-puja pantry reel (Nov 7 Biomart): Hindi puja words Whisper small.en mangles
@@ -59,6 +60,13 @@ ALIAS = {'shilajeet': 'shilajit', 'shalajit': 'shilajit', 'chilajit': 'shilajit'
          # Pusht rajma cook-along reel (Nov 16): Hindi food words Whisper small.en mangles
          'raja': 'rajma', 'rajman': 'rajma', 'ragma': 'rajma', 'rajima': 'rajma', 'rajmah': 'rajma', 'rajm': 'rajma', 'rogma': 'rajma', 'rudjma': 'rajma', 'rajma': 'rajma', 'rajmaa': 'rajma',
          'pusht': 'pusht', 'pushed': 'pusht', 'push': 'pusht', 'posht': 'pusht', 'pushet': 'pusht', 'pusth': 'pusht', 'pursht': 'pusht', 'poosht': 'pusht', 'pushd': 'pusht',
+         # Biomart wedding-gift hamper reel (Nov 20): shaadi/tadka/chai Whisper small.en mangles
+         'shoddy': 'shaadi', 'shady': 'shaadi', 'sadi': 'shaadi', 'saadi': 'shaadi', 'shaadi': 'shaadi', 'shadi': 'shaadi', 'shaddi': 'shaadi', 'shoddi': 'shaadi',
+         'tadka': 'tadka', 'tarka': 'tadka', 'tudka': 'tadka', 'tatka': 'tadka', 'thadka': 'tadka', 'tadca': 'tadka', 'tadga': 'tadka', 'tadka,': 'tadka',
+         'chai': 'chai', 'chy': 'chai', 'tie': 'chai', 'chye': 'chai', 'chaai': 'chai', 'chi': 'chai',
+         # Caveman Bakkit Jeera chai reel (Nov 28): "four thirty" heard as digits, jeera mangled
+         '30': 'thirty', '430': 'four', 'jira': 'jeera', 'zira': 'jeera', 'zeera': 'jeera', 'jera': 'jeera', 'gira': 'jeera',
+         'jeerah': 'jeera', 'jiraa': 'jeera', 'gyra': 'jeera', 'jeara': 'jeera', 'jerra': 'jeera', 'cavemen': 'caveman',
          '7': 'seven', '1': 'one', '2': 'two', '3': 'three', '4': 'four', '5': 'five', '6': 'six'}
 
 

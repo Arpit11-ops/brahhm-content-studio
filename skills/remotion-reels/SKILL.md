@@ -17,8 +17,9 @@ This skill is an alternative production path to Protocol 8. Instead of GPT still
 ## 1. Load these before writing reel code
 
 1. The Content Studio pre-flight still applies to any reel copy (hook, on-screen text, VO lines, caption). Read the 4 mandatory skills plus `./skills/marketingskills-main/skills/video/SKILL.md`, and output the `PRE-FLIGHT ✅` receipt.
-2. **Remotion knowledge:** invoke the `remotion-best-practices` skill (installed in `.claude/skills/`, sources in `.agents/skills/`). It routes to `remotion-markup` (animation, audio, fonts, transitions, images, multi-scene), `remotion-render`, `remotion-studio`, `remotion-captions` and the rest. Load the specific reference you need before using a feature you haven't used this session.
+2. **Remotion knowledge:** invoke the `remotion-best-practices` skill (registered in `.claude/skills/`, canonical copy in `.agents/skills/`). It routes to `remotion-markup` (animation, audio, fonts, transitions, effects, motion blur, light leaks, 3D, Lottie, images, multi-scene), `remotion-render`, `remotion-studio`, `remotion-captions` and the rest. Load the specific reference you need before using a feature you haven't used this session.
 3. The active brand's Brand Bible (`./<Brand>_Brand_Bible_v2.txt`). Only the active brand.
+4. `./VIDEO_TOOLKIT.md` — the full toolkit manual (installed packages, tools, skills, the reference-recreation workflow, HQ render command, gotchas). If Puran sends reference videos, start with `remotion/tools/ref_breakdown.py` (VIDEO_TOOLKIT.md §6).
 
 Core Remotion rules (non-negotiable for correct renders):
 - Animate only with `useCurrentFrame()` + `interpolate()` / `Easing`. CSS `transition` / `animation` and Tailwind animate classes do **not** render.
@@ -40,10 +41,16 @@ Core Remotion rules (non-negotiable for correct renders):
 | Certification logos (Jaivik Bharat, APEDA, India Organic, PGS) | `C:\Users\arpit\Documents\storage\arpan organic\` (root) |
 | Existing GPT stills (reusable as backgrounds/beats) | `research/prompts/assets/<date>_<brand>_<slug>/` |
 | Post packages | `research/prompts/generated_<date>_<brand>_<slug>.md` |
-| Final delivered reel | `research/prompts/assets/<date>_<brand>_<slug>/reel.mp4` (`reel_v2.mp4`, … on iterations) |
-| Python tools env (Kokoro TTS + rembg) | `remotion/.tts/` (gitignored), run as `.tts/Scripts/python` from `remotion/` |
-| Voiceover tool | `remotion/tools/voiceover.py` |
+| Final delivered reel | `research/prompts/assets/<date>_<brand>_<slug>/reel.mp4` (review; `reel_v2.mp4`, … on iterations) + `reel_final_HQ.mp4` (delivery) |
+| Python tools env (Kokoro, rembg, Whisper, faster-whisper + CUDA) | `remotion/.tts/` (gitignored), run as `.tts/Scripts/python -I` from `remotion/` |
+| Shared motion kit | `remotion/src/kit/motion.tsx` (Riser, RiseLines, WordRise, FadeUp, kenBurns) · `remotion/src/kit/timing.ts` (easing, seededRandom) |
+| Reusable effect pieces (fly-through, screen-fill/part, slam + burst lines, splash wipe, arrows, iris) | `remotion/src/reels/2026-11-29_caveman_coconut-motion/parts.tsx` + `Reel.tsx` |
+| Reference breakdown | `remotion/tools/ref_breakdown.py` |
+| Codex batch renders (plates, sprite sheets, patterns) | `remotion/tools/codex_batch.sh` |
+| Sprites | `remotion/tools/split_sprites.py` (+ `--solid-interior`) · check with `remotion/tools/sprite_check.py` |
+| Voiceover tools | `remotion/tools/voiceover.py` (Kokoro) · `remotion/tools/gemini_tts_<reel>.py` (Gemini Sulafat) · `remotion/tools/transcribe.py` · `remotion/tools/manual_vo_cut.py` · `remotion/tools/align_vo.py` |
 | Pack cut-out tool | `remotion/tools/cutout.py` |
+| Render verification | `remotion/tools/contact_sheet.py` |
 
 Use the same `<date>_<brand>_<slug>` folder name across code, assets and the final delivery, so one reel is traceable end to end.
 
@@ -105,9 +112,11 @@ cd remotion
 .tts/Scripts/python tools/cutout.py "C:/Users/arpit/Documents/storage/arpan organic/health fields/pumpkin-seed-front.webp" --out public/reels/<folder>/packs
 ```
 
-The default model `u2net` was tested best on Health Fields pouches (`isnet-general-use` cut away printed wood texture). Use `--method white` for simple pure-white studio shots. **Always inspect the cut-out on a dark background** before using it, by compositing with ffmpeg and reading the image.
+The default model `u2net` was tested best on Health Fields pouches (`isnet-general-use` cut away printed wood texture). Use `--method white` for simple pure-white studio shots — **Caveman carton boxes need `--method white`** (u2net deleted the black lower band of the Jeera box). **Always inspect the cut-out on a dark or brand-colour background** before using it (`tools/sprite_check.py <folder> --bg "#BE1A1A"`).
 
-**GPT stills.** Any existing or new GPT Image still can be used as a background or a beat. Copy it into `public/reels/<folder>/`.
+**GPT stills / plates.** Any existing or new GPT Image still can be used as a background or a beat. Copy it into `public/reels/<folder>/`. For several renders use `bash tools/codex_batch.sh <scratch>/prompts --ref <pack.png> --shape "1024x1536 (vertical)"` (sequential, skips existing PNGs, recovers ghost-saves). A vertical request returns native 9:16 (941×1672). Keep plates text-free and put type in Remotion.
+
+**Ingredient sprites (motion-graphics reels).** Render sprite sheets on pure white with generous spacing (pack attached as reference-only Image 1 so cookies/ingredients match it), then `tools/split_sprites.py <sheet> <set> --out public/reels/<f>/sprites --ts src/reels/<f>/sprites.ts --min-area 0.004`. Add `--solid-interior` for white food (coconut flesh, rice, milk, honey highlights) or it keys out and the background shows through. Name pieces by index after checking them with `sprite_check.py`.
 
 ---
 
@@ -126,6 +135,12 @@ cd remotion
 - **Sync technique (optional, strongly recommended):** derive reveal frames from the word timings, e.g. `lineStart + Math.round(VO.key.words[i].start * fps)`, so on-screen words appear as they're spoken and regenerating the VO re-syncs the reel automatically.
 - Kokoro output varies by a few milliseconds between runs. That's harmless if timings are always read from the generated file.
 
+**Gemini Sulafat (the warm Indian-English female voice used on most recent reels).** Copy the latest `tools/gemini_tts_<reel>.py` (e.g. `gemini_tts_coconut.py`), rewrite the AUDIO PROFILE, DIRECTOR'S NOTES and pronunciation lines, and generate ONE take for the whole script (per-line calls hit 429). Needs `GOOGLE_API_KEY`. Then slice it:
+1. `tools/transcribe.py <take.wav> --model small --lang en --out words.json` — GPU faster-whisper, ~3s, hears brand words correctly.
+2. `ffmpeg -i <take.wav> -af silencedetect=noise=-35dB:d=0.15 -f null -` — boundary silences.
+3. `tools/manual_vo_cut.py --script vo.json --audio <take.wav> --out <dir>/vo --ts src/reels/<f>/vo-timings.ts --gaps "a-b,c-d,…"` (N lines → N−1 gaps, chosen from steps 1–2).
+`align_vo.py` does this automatically but fails on Hindi/brand words (Whisper small.en heard "jeera" as "gee rah"). Don't speak a brand word whose pronunciation is unconfirmed (e.g. "Bakkit") — show it on screen instead.
+
 ---
 
 ## 8. Music and SFX
@@ -143,15 +158,18 @@ cd remotion
 cd remotion
 npx tsc --noEmit                                   # type-check
 npm run dev                                        # Remotion Studio preview (browser)
-npx remotion render <composition-id> out/<folder>.mp4
+npx remotion render src/index.ts <composition-id> out/<folder>.mp4 --timeout 120000          # review render
+npx remotion render src/index.ts <composition-id> out/<folder>_HQ.mp4 --image-format=png --codec=h264 \
+   --crf=12 --x264-preset=slow --audio-bitrate=320k --pixel-format=yuv420p --timeout 120000  # final delivery (~23 Mbps)
 ```
+Before the full render, render 10–17 stills across every beat (`npx remotion still src/index.ts <id> f.png --frame=N`) and contact-sheet them — most fixes are cheaper there.
 
 **Verify before delivering:**
-- Pull frames with `ffmpeg -ss <t> -i out/<folder>.mp4 -frames:v 1 -vf scale=360:-1 <png>`, tile them into a contact sheet (`-vf tile=4x5`) and read it. Check the hook frame, the pack beats (label sharp, full pack visible), text inside the safe zones, and the end-frame CTA.
-- Loudness: `ffmpeg -i out/<folder>.mp4 -af ebur128=peak=true -f null -`.
+- `.tts/Scripts/python -I tools/contact_sheet.py out/<folder>.mp4 --every 1.2 --out sheet.jpg` and Read it. Check the hook frame, the pack beats (label sharp, full pack visible), text inside the safe zones, and the end-frame CTA.
+- Loudness: `ffmpeg -i out/<folder>.mp4 -af ebur128=peak=true -f null -` — target −14 to −16 LUFS, true peak below −1 dBFS (if it clips: `ffmpeg -i in.mp4 -c:v copy -af "alimiter=limit=0.84:level=disabled" -c:a aac -b:a 320k out.mp4`).
 
 **Deliver:**
-1. Copy the render to `research/prompts/assets/<folder>/reel.mp4` (`reel_v2.mp4`, … for iterations; keep every version).
+1. Copy the review render to `research/prompts/assets/<folder>/reel.mp4` (`reel_v2.mp4`, … for iterations; keep every version), and the approved final as `reel_final_HQ.mp4`.
 2. `SendUserFile` with a caption: brand + date + angle + what to check.
 3. Update the post package `.md` and the known used reel products list in CLAUDE.md.
 
@@ -163,7 +181,10 @@ npx remotion render <composition-id> out/<folder>.mp4
 - ffmpeg's `drawtext` filter crashes here (Fontconfig error). Build contact sheets without text labels.
 - Run ffmpeg `loudnorm` as its own step before mixing. Inside a larger filter graph it breaks MP3 timestamps.
 - `getPointAtLength` from `@remotion/paths` is typed as possibly `null`, so give it a fallback.
-- The Python tools need the `remotion/.tts` interpreter (CPython 3.11). Don't use the global Python, which belongs to another app's virtual environment.
+- The Python tools need the `remotion/.tts` interpreter (CPython 3.11). Don't use the global Python, which belongs to another app's virtual environment, and never `python3` (a Windows Store stub that hangs).
+- `interpolate()` input ranges must increase; `<Sequence layout="none">` rejects `premountFor` (put it on the `<Audio>` inside); `@remotion/effects` needs the `angle` GL renderer (already set in `remotion.config.ts`); `<HtmlInCanvasMotionBlur>` renders fine but its live preview needs Chrome flag `#canvas-draw-element`.
+- Codex follows exclusion lists loosely — Read every plate (a "chai alone" plate came back with cookies and killed the joke).
+- Package smoke test for the motion stack: `npx remotion still src/kit/__smoke__/index.ts KitSmoke out.png --frame=20`.
 - `.tts/` is gitignored. To rebuild it: `py -V:Astral/CPython3.11.15 -m venv .tts`, then `pip install torch --index-url https://download.pytorch.org/whl/cpu`, `pip install "kokoro>=0.9.4" soundfile "rembg[cpu]"`.
 
 ## 11. Licence note

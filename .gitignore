@@ -34,3 +34,6 @@ AGENTS.md
 
 # Third-party video tool repos (cloned, not ours)
 vendor/
+
+# Playwright MCP browser logs/snapshots
+.playwright-mcp/

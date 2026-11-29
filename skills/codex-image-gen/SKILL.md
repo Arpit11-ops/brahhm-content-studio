@@ -36,10 +36,13 @@ Puran can override ("run xhigh" / "max quality") or the skill auto-bumps to xhig
 
 ## Binary and paths
 
-- **Codex CLI binary: never hardcode it. Resolve it from config on every run.** The desktop app moves the binary to a new hashed folder on each update (`c6fe…` → `a51e…` → `5ea2…` within two weeks), so any path written here goes stale. Always run:
+- **Codex CLI binary: never hardcode it. Resolve it on every run.** The desktop app moves the binary to a new hashed folder on each update, and as of Nov 2026 `~/.codex/config.toml` no longer contains `CODEX_CLI_PATH` (the old `sed` one-liner also breaks inside the Bash tool). Use:
   ```bash
-  CODEX="$(sed -n "s/^CODEX_CLI_PATH = '\(.*\)'/\1/p" ~/.codex/config.toml | sed 's#\\#/#g')"
+  CODEX="$(grep -oE "^CODEX_CLI_PATH = '[^']+'" ~/.codex/config.toml 2>/dev/null | cut -d"'" -f2 | tr '\\' '/')"
+  [ -f "$CODEX" ] || CODEX="$(ls -d /c/Program\ Files/WindowsApps/OpenAI.Codex_*_x64__*/app/resources/codex.exe | sort -V | tail -1)"
   ```
+  Or just use `bash remotion/tools/codex_batch.sh <prompts_dir> --ref <pack.png> --shape "…"`, which does this resolution plus the sequential loop, skip-existing and cache recovery for you (see `VIDEO_TOOLKIT.md` §4).
+- **Exec flags:** `--dangerously-bypass-approvals-and-sandbox` is blocked by the Claude Code harness. Use `exec --sandbox workspace-write --skip-git-repo-check` and run Codex from the scratchpad folder (that is what `codex_batch.sh` does).
   Never use the sandbox binary at `/c/Users/arpit/.codex/.sandbox-bin/codex.exe`. Its model whitelist went stale server-side on 2026-09-25.
 - **Codex saves to a path without spaces; you copy it into the repo.** Codex's internal `cmd.exe /c copy` breaks on paths with spaces (`NITRO 4 BACKUP`, `IMPORTANT WORK`). The render succeeds but delivery fails. So point Codex at the session scratchpad, which has no spaces, then `cp` the PNG into the repo asset folder yourself.
 - Scratchpad root: `C:\Users\arpit\AppData\Local\Temp\claude\C--NITRO-4-BACKUP-IMPORTANT-WORK-brahhm-content-studio\<session>\scratchpad\`. Use whatever value appears in the `Scratchpad Directory` note at the top of the session.
@@ -74,11 +77,11 @@ Use the same folder across iterations of the same post so `hero.png`, `hero_v2.p
 
 ### 3. Invoke Codex
 
-Call Codex CLI with `exec --dangerously-bypass-approvals-and-sandbox` so it runs non-interactively. The instruction must be direct (read the prompt file verbatim, attach refs in order, call the tool once, save to the given path) and must **not** ask for a model, size or quality the tool can't set.
+Call Codex CLI with `exec --sandbox workspace-write --skip-git-repo-check`, run from the scratchpad folder, so it runs non-interactively. The instruction must be direct (read the prompt file verbatim, attach refs in order, call the tool once, save to the given path) and must **not** ask for a model, size or quality the tool can't set.
 
 ```bash
-CODEX="$(sed -n "s/^CODEX_CLI_PATH = '\(.*\)'/\1/p" ~/.codex/config.toml | sed 's#\\#/#g')"
-"$CODEX" exec --dangerously-bypass-approvals-and-sandbox \
+CODEX="$(grep -oE "^CODEX_CLI_PATH = '[^']+'" ~/.codex/config.toml 2>/dev/null | cut -d"'" -f2 | tr '\\' '/')"; [ -f "$CODEX" ] || CODEX="$(ls -d /c/Program\ Files/WindowsApps/OpenAI.Codex_*_x64__*/app/resources/codex.exe | sort -V | tail -1)"
+"$CODEX" exec --sandbox workspace-write --skip-git-repo-check \
   "Use your built-in image generation tool to create exactly one image. The full image prompt is in this file: <PROMPT_FILE_PATH> — read it and pass it to the image tool verbatim, character for character, without condensing or rewriting it. Use the reference image(s) at these paths, attached in this exact order: Image 1 = <PACK_1_PATH>, Image 2 = <PACK_2_PATH>. Your image tool has no model, size or quality settings; that is expected and fine — use its defaults and proceed with the call. Preferred shape for this image: <1024x1024 | 1024x1536 | 1536x1024>. After the tool returns, save the resulting PNG to exactly this path: <SCRATCHPAD_OUTPUT_PATH_NO_SPACES> . Call the image tool exactly once. Do not write code, do not use Python, do not call any API directly." \
   > "<SCRATCHPAD>/<name>.codex.log" 2>&1
 ```
@@ -138,8 +141,8 @@ When Puran flags something off (typography too small, chip colours wrong, mound 
 2. Write this as a small edit-prompt file: `<brand>_<slug>_edit_v2.txt`
 3. Run Codex again with the previous `hero.png` as the base image:
    ```bash
-   CODEX="$(sed -n "s/^CODEX_CLI_PATH = '\(.*\)'/\1/p" ~/.codex/config.toml | sed 's#\\#/#g')"
-   "$CODEX" exec --dangerously-bypass-approvals-and-sandbox \
+   CODEX="$(grep -oE "^CODEX_CLI_PATH = '[^']+'" ~/.codex/config.toml 2>/dev/null | cut -d"'" -f2 | tr '\\' '/')"; [ -f "$CODEX" ] || CODEX="$(ls -d /c/Program\ Files/WindowsApps/OpenAI.Codex_*_x64__*/app/resources/codex.exe | sort -V | tail -1)"
+   "$CODEX" exec --sandbox workspace-write --skip-git-repo-check \
      "Use your built-in image tool to edit the image at <PREVIOUS_HERO_PATH>. The edit instruction is in this file: <EDIT_FILE_PATH> — read it and pass it to the tool verbatim. The tool has no model, size or quality settings; that is expected — use its defaults and proceed. Save the edited PNG to exactly: <SCRATCHPAD_OUTPUT_PATH> . Call the tool once. Do not write code." \
      2>&1 | tail -30
    ```

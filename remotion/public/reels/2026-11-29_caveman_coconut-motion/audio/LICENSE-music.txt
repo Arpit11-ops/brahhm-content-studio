@@ -1,0 +1,9 @@
+Track:    Upbeat Super Funky Groove Short
+Artist:   moodmode
+Source:   https://pixabay.com/music/funk-upbeat-super-funky-groove-short-236125/
+CDN URL:  https://cdn.pixabay.com/download/audio/2024/08/28/audio_1f4794a79b.mp3
+File:     super-funky-groove.mp3 (30.59s, 256 kbps)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-10-05 (Caveman Jowar Pista reel). Reused 2026-11-29 for the Caveman Bakkit Coconut hybrid motion reel
+Use:      bed under Sulafat VO, ducked under speech, faded out at the end

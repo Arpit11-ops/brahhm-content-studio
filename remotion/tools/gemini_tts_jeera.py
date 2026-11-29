@@ -1,0 +1,57 @@
+"""Gemini TTS for the Caveman Bakkit Jeera "Chai's new plus-one" studio-commercial motion reel (Nov 28).
+
+  .tts/Scripts/python -I tools/gemini_tts_jeera.py <script.json> <out_dir> [voice]
+
+ONE narration take (per-line calls 429), # AUDIO PROFILE / #### TRANSCRIPT structure so the
+director notes are not read aloud. Saved as <voice>.wav, then sliced with tools/align_vo.py.
+"""
+import base64, json, os, re, sys, time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+key = os.environ['GOOGLE_API_KEY']
+script = Path(sys.argv[1]); out = Path(sys.argv[2])
+voice = sys.argv[3] if len(sys.argv) > 3 else 'Sulafat'
+lines = json.loads(script.read_text(encoding='utf-8'))
+plain = lambda t: re.sub(r'\[([^\]]+)\]\(/[^)]*/\)', r'\1', t)
+transcript = ' '.join(plain(v) for v in lines.values()).rstrip(' .') + '.'
+
+DIRECTOR = f"""# AUDIO PROFILE: Meera
+A confident, playful Indian woman in her late twenties, recording the voiceover for a punchy 19-second snack commercial for Caveman Organic, a bold young millet-cookie brand. The reel is set at 4:30 in the afternoon: the chai is ready, and the cookie is the hero. She sounds like a friend with a dry sense of humour who knows exactly what goes with chai.
+
+### DIRECTOR'S NOTES
+Accent: natural, educated urban Indian English, crisp and modern.
+Tone: bright, confident and a little cheeky, with a smile in the voice. Never salesy, never shouty, never breathy.
+Pacing: brisk and rhythmic, like a commercial read cut to music, with a short beat between sentences. Land "The biscuit isn't" as a deadpan punchline. Slow down a touch on the last two lines so they feel warm and final.
+Pronunciation: "jeera" is "JEE-raa". "chai" is "chaay". Say "Caveman dot co dot in" slowly and clearly as "cave-man dot co dot in".
+Read the transcript exactly as written, every sentence through to the last one. Say nothing else, and do not read these notes aloud.
+
+#### TRANSCRIPT
+{transcript}"""
+
+url = f'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:generateContent?key={key}'
+body = {'contents': [{'parts': [{'text': DIRECTOR}]}],
+        'generationConfig': {'responseModalities': ['AUDIO'],
+                             'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
+for attempt in range(4):
+    try:
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
+        part = json.load(urllib.request.urlopen(req, timeout=180))['candidates'][0]['content']['parts'][0]['inlineData']
+        break
+    except urllib.error.HTTPError as e:
+        print('HTTP', e.code, 'attempt', attempt + 1)
+        if e.code != 429 or attempt == 3:
+            raise
+        time.sleep(30 * (attempt + 1))
+out.mkdir(parents=True, exist_ok=True)
+raw = base64.b64decode(part['data'])
+mime = part.get('mimeType', '')
+if 'L16' in mime or 'pcm' in mime:  # raw PCM -> wrap as WAV
+    import wave
+    rate = int(re.search(r'rate=(\d+)', mime).group(1)) if 'rate=' in mime else 24000
+    with wave.open(str(out / f'{voice}.wav'), 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(raw)
+else:
+    (out / f'{voice}.wav').write_bytes(raw)
+print('saved', voice, mime)
