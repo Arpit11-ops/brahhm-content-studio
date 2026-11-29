@@ -1,0 +1,330 @@
+{
+  "voice": "aligned:Sulafat.wav",
+  "lines": {
+    "b1": {
+      "duration": 3.46,
+      "words": [
+        {
+          "text": "Festival's",
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "text": "over",
+          "start": 0.74,
+          "end": 1.38
+        },
+        {
+          "text": "The",
+          "start": 1.38,
+          "end": 1.48
+        },
+        {
+          "text": "takeaway",
+          "start": 1.48,
+          "end": 1.9
+        },
+        {
+          "text": "app",
+          "start": 1.9,
+          "end": 2.16
+        },
+        {
+          "text": "says",
+          "start": 2.16,
+          "end": 2.38
+        },
+        {
+          "text": "40",
+          "start": 2.38,
+          "end": 2.8
+        },
+        {
+          "text": "minutes",
+          "start": 2.8,
+          "end": 3.58
+        }
+      ]
+    },
+    "b2": {
+      "duration": 3.52,
+      "words": [
+        {
+          "text": "Water",
+          "start": 0.12,
+          "end": 0.36
+        },
+        {
+          "text": "on",
+          "start": 0.36,
+          "end": 1.22
+        },
+        {
+          "text": "200",
+          "start": 1.22,
+          "end": 1.62
+        },
+        {
+          "text": "grams",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "text": "of",
+          "start": 1.84,
+          "end": 2.16
+        },
+        {
+          "text": "penne",
+          "start": 2.16,
+          "end": 2.6
+        },
+        {
+          "text": "10",
+          "start": 2.6,
+          "end": 2.86
+        },
+        {
+          "text": "minutes",
+          "start": 2.86,
+          "end": 3.6
+        }
+      ]
+    },
+    "b3": {
+      "duration": 3.06,
+      "words": [
+        {
+          "text": "Olive",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "text": "oil",
+          "start": 0.36,
+          "end": 1.1
+        },
+        {
+          "text": "two",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "text": "cloves",
+          "start": 1.24,
+          "end": 1.48
+        },
+        {
+          "text": "of",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "garlic",
+          "start": 1.64,
+          "end": 2.14
+        },
+        {
+          "text": "a",
+          "start": 2.14,
+          "end": 2.24
+        },
+        {
+          "text": "pinch",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "text": "of",
+          "start": 2.4,
+          "end": 2.58
+        },
+        {
+          "text": "chilli",
+          "start": 2.58,
+          "end": 3.18
+        }
+      ]
+    },
+    "b4": {
+      "duration": 2.12,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.12,
+          "end": 0.28
+        },
+        {
+          "text": "the",
+          "start": 0.28,
+          "end": 0.46
+        },
+        {
+          "text": "whole",
+          "start": 0.46,
+          "end": 0.82
+        },
+        {
+          "text": "jar",
+          "start": 0.82,
+          "end": 1.04
+        },
+        {
+          "text": "of",
+          "start": 1.04,
+          "end": 1.36
+        },
+        {
+          "text": "arrabbiata",
+          "start": 1.36,
+          "end": 2.3
+        }
+      ]
+    },
+    "b5": {
+      "duration": 3.59,
+      "words": [
+        {
+          "text": "Penne",
+          "start": 0.18,
+          "end": 0.3
+        },
+        {
+          "text": "in",
+          "start": 0.3,
+          "end": 0.9
+        },
+        {
+          "text": "a",
+          "start": 0.9,
+          "end": 1.06
+        },
+        {
+          "text": "splash",
+          "start": 1.06,
+          "end": 1.3
+        },
+        {
+          "text": "of",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "text": "pasta",
+          "start": 1.5,
+          "end": 1.7
+        },
+        {
+          "text": "water",
+          "start": 1.7,
+          "end": 2.58
+        },
+        {
+          "text": "toss",
+          "start": 2.58,
+          "end": 3.48
+        }
+      ]
+    },
+    "b6": {
+      "duration": 3.49,
+      "words": [
+        {
+          "text": "Basil",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "text": "parmesan",
+          "start": 0.0,
+          "end": 0.99
+        },
+        {
+          "text": "The",
+          "start": 0.99,
+          "end": 1.19
+        },
+        {
+          "text": "rider's",
+          "start": 1.19,
+          "end": 1.65
+        },
+        {
+          "text": "still",
+          "start": 1.65,
+          "end": 1.91
+        },
+        {
+          "text": "12",
+          "start": 1.91,
+          "end": 2.35
+        },
+        {
+          "text": "minutes",
+          "start": 2.35,
+          "end": 2.69
+        },
+        {
+          "text": "out",
+          "start": 2.69,
+          "end": 3.59
+        }
+      ]
+    },
+    "b7": {
+      "duration": 3.76,
+      "words": [
+        {
+          "text": "Restaurant",
+          "start": 0.1,
+          "end": 0.1
+        },
+        {
+          "text": "plate",
+          "start": 0.1,
+          "end": 0.74
+        },
+        {
+          "text": "your",
+          "start": 0.74,
+          "end": 0.92
+        },
+        {
+          "text": "kitchen",
+          "start": 0.92,
+          "end": 1.82
+        },
+        {
+          "text": "Shop",
+          "start": 1.82,
+          "end": 1.84
+        },
+        {
+          "text": "now",
+          "start": 1.84,
+          "end": 2.12
+        },
+        {
+          "text": "on",
+          "start": 2.12,
+          "end": 2.42
+        },
+        {
+          "text": "biomart",
+          "start": 2.42,
+          "end": 2.9
+        },
+        {
+          "text": "dot",
+          "start": 2.9,
+          "end": 3.74
+        },
+        {
+          "text": "in",
+          "start": 2.9,
+          "end": 3.74
+        }
+      ]
+    }
+  }
+}

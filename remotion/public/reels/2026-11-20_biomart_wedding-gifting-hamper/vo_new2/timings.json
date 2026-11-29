@@ -1,0 +1,365 @@
+{
+  "voice": "aligned:Sulafat.wav",
+  "lines": {
+    "b1": {
+      "duration": 4.33,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "text": "shaadi",
+          "start": 0.78,
+          "end": 1.88
+        },
+        {
+          "text": "the",
+          "start": 1.88,
+          "end": 2.08
+        },
+        {
+          "text": "same",
+          "start": 2.08,
+          "end": 2.62
+        },
+        {
+          "text": "gift",
+          "start": 2.62,
+          "end": 2.9
+        },
+        {
+          "text": "box",
+          "start": 2.9,
+          "end": 3.24
+        },
+        {
+          "text": "does",
+          "start": 3.24,
+          "end": 3.5
+        },
+        {
+          "text": "the",
+          "start": 3.5,
+          "end": 3.7
+        },
+        {
+          "text": "rounds",
+          "start": 3.7,
+          "end": 4.44
+        }
+      ]
+    },
+    "b2": {
+      "duration": 4.1,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.11,
+          "end": 0.41
+        },
+        {
+          "text": "build",
+          "start": 0.41,
+          "end": 0.85
+        },
+        {
+          "text": "one",
+          "start": 0.85,
+          "end": 1.09
+        },
+        {
+          "text": "they",
+          "start": 1.09,
+          "end": 1.25
+        },
+        {
+          "text": "will",
+          "start": 1.25,
+          "end": 1.43
+        },
+        {
+          "text": "actually",
+          "start": 1.43,
+          "end": 2.01
+        },
+        {
+          "text": "open",
+          "start": 2.01,
+          "end": 2.53
+        },
+        {
+          "text": "twice",
+          "start": 2.53,
+          "end": 4.07
+        }
+      ]
+    },
+    "b3": {
+      "duration": 2.72,
+      "words": [
+        {
+          "text": "Forest",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "text": "honey",
+          "start": 0.0,
+          "end": 0.23
+        },
+        {
+          "text": "for",
+          "start": 0.23,
+          "end": 0.73
+        },
+        {
+          "text": "the",
+          "start": 0.73,
+          "end": 0.89
+        },
+        {
+          "text": "first",
+          "start": 0.89,
+          "end": 1.21
+        },
+        {
+          "text": "morning",
+          "start": 1.21,
+          "end": 1.61
+        },
+        {
+          "text": "spoon",
+          "start": 1.61,
+          "end": 2.89
+        }
+      ]
+    },
+    "b4": {
+      "duration": 3.39,
+      "words": [
+        {
+          "text": "Cold",
+          "start": 0.17,
+          "end": 0.33
+        },
+        {
+          "text": "pressed",
+          "start": 0.33,
+          "end": 0.63
+        },
+        {
+          "text": "sesame",
+          "start": 0.63,
+          "end": 1.15
+        },
+        {
+          "text": "oil",
+          "start": 1.15,
+          "end": 1.53
+        },
+        {
+          "text": "for",
+          "start": 1.53,
+          "end": 1.99
+        },
+        {
+          "text": "the",
+          "start": 1.99,
+          "end": 2.13
+        },
+        {
+          "text": "everyday",
+          "start": 2.13,
+          "end": 2.59
+        },
+        {
+          "text": "tadka",
+          "start": 2.59,
+          "end": 3.59
+        }
+      ]
+    },
+    "b5": {
+      "duration": 3.75,
+      "words": [
+        {
+          "text": "Green",
+          "start": 0.2,
+          "end": 0.3
+        },
+        {
+          "text": "cardamom",
+          "start": 0.3,
+          "end": 0.8
+        },
+        {
+          "text": "for",
+          "start": 0.8,
+          "end": 1.28
+        },
+        {
+          "text": "the",
+          "start": 1.28,
+          "end": 1.46
+        },
+        {
+          "text": "first",
+          "start": 1.46,
+          "end": 1.82
+        },
+        {
+          "text": "chai",
+          "start": 1.82,
+          "end": 2.26
+        },
+        {
+          "text": "of",
+          "start": 2.26,
+          "end": 2.48
+        },
+        {
+          "text": "a",
+          "start": 2.48,
+          "end": 2.58
+        },
+        {
+          "text": "new",
+          "start": 2.58,
+          "end": 2.74
+        },
+        {
+          "text": "home",
+          "start": 2.74,
+          "end": 3.94
+        }
+      ]
+    },
+    "b6": {
+      "duration": 2.61,
+      "words": [
+        {
+          "text": "Millet",
+          "start": 0.19,
+          "end": 0.35
+        },
+        {
+          "text": "cookies",
+          "start": 0.35,
+          "end": 0.63
+        },
+        {
+          "text": "for",
+          "start": 0.63,
+          "end": 1.19
+        },
+        {
+          "text": "the",
+          "start": 1.19,
+          "end": 1.37
+        },
+        {
+          "text": "tea-time",
+          "start": 1.37,
+          "end": 1.55
+        },
+        {
+          "text": "plate",
+          "start": 1.83,
+          "end": 2.65
+        }
+      ]
+    },
+    "b7": {
+      "duration": 2.52,
+      "words": [
+        {
+          "text": "And",
+          "start": 0.12,
+          "end": 0.24
+        },
+        {
+          "text": "a",
+          "start": 0.24,
+          "end": 0.38
+        },
+        {
+          "text": "quiet",
+          "start": 0.38,
+          "end": 0.86
+        },
+        {
+          "text": "caffeine",
+          "start": 0.86,
+          "end": 1.62
+        },
+        {
+          "text": "free",
+          "start": 1.62,
+          "end": 1.94
+        },
+        {
+          "text": "cup",
+          "start": 1.94,
+          "end": 2.6
+        }
+      ]
+    },
+    "b8": {
+      "duration": 4.79,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.2,
+          "end": 0.44
+        },
+        {
+          "text": "clean",
+          "start": 0.44,
+          "end": 0.86
+        },
+        {
+          "text": "label",
+          "start": 0.86,
+          "end": 1.16
+        },
+        {
+          "text": "hamper",
+          "start": 1.16,
+          "end": 1.98
+        },
+        {
+          "text": "One",
+          "start": 2.26,
+          "end": 2.42
+        },
+        {
+          "text": "order",
+          "start": 2.42,
+          "end": 2.78
+        },
+        {
+          "text": "on",
+          "start": 2.78,
+          "end": 3.34
+        },
+        {
+          "text": "biomart",
+          "start": 3.34,
+          "end": 3.92
+        },
+        {
+          "text": "dot",
+          "start": 3.92,
+          "end": 4.76
+        },
+        {
+          "text": "in",
+          "start": 3.92,
+          "end": 4.76
+        }
+      ]
+    }
+  }
+}

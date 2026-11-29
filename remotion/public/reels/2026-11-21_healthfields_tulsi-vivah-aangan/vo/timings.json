@@ -1,0 +1,285 @@
+{
+  "voice": "aligned:Sulafat.wav",
+  "lines": {
+    "b1": {
+      "duration": 2.81,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "text": "Indian",
+          "start": 0.58,
+          "end": 0.94
+        },
+        {
+          "text": "courtyard",
+          "start": 0.94,
+          "end": 1.36
+        },
+        {
+          "text": "had",
+          "start": 1.36,
+          "end": 1.76
+        },
+        {
+          "text": "one",
+          "start": 1.76,
+          "end": 2.08
+        },
+        {
+          "text": "plant",
+          "start": 2.08,
+          "end": 3.0
+        }
+      ]
+    },
+    "b2": {
+      "duration": 4.54,
+      "words": [
+        {
+          "text": "Tulsi",
+          "start": 0.19,
+          "end": 0.85
+        },
+        {
+          "text": "Watered",
+          "start": 0.93,
+          "end": 1.19
+        },
+        {
+          "text": "at",
+          "start": 1.19,
+          "end": 1.47
+        },
+        {
+          "text": "first",
+          "start": 1.47,
+          "end": 1.89
+        },
+        {
+          "text": "light",
+          "start": 1.89,
+          "end": 2.95
+        },
+        {
+          "text": "circled",
+          "start": 2.95,
+          "end": 3.05
+        },
+        {
+          "text": "before",
+          "start": 3.05,
+          "end": 3.53
+        },
+        {
+          "text": "the",
+          "start": 3.53,
+          "end": 3.71
+        },
+        {
+          "text": "day",
+          "start": 3.71,
+          "end": 3.89
+        },
+        {
+          "text": "began",
+          "start": 3.89,
+          "end": 4.65
+        }
+      ]
+    },
+    "b3": {
+      "duration": 2.24,
+      "words": [
+        {
+          "text": "Today",
+          "start": 0.11,
+          "end": 0.35
+        },
+        {
+          "text": "we",
+          "start": 0.35,
+          "end": 0.59
+        },
+        {
+          "text": "dress",
+          "start": 0.59,
+          "end": 0.87
+        },
+        {
+          "text": "it",
+          "start": 0.87,
+          "end": 1.21
+        },
+        {
+          "text": "and",
+          "start": 1.21,
+          "end": 1.57
+        },
+        {
+          "text": "marry",
+          "start": 1.57,
+          "end": 1.81
+        },
+        {
+          "text": "it",
+          "start": 1.81,
+          "end": 2.35
+        }
+      ]
+    },
+    "b4": {
+      "duration": 3.72,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "text": "same",
+          "start": 0.27,
+          "end": 0.63
+        },
+        {
+          "text": "leaf",
+          "start": 0.63,
+          "end": 0.95
+        },
+        {
+          "text": "is",
+          "start": 0.95,
+          "end": 1.21
+        },
+        {
+          "text": "now",
+          "start": 1.21,
+          "end": 1.47
+        },
+        {
+          "text": "the",
+          "start": 1.47,
+          "end": 1.67
+        },
+        {
+          "text": "first",
+          "start": 1.67,
+          "end": 2.05
+        },
+        {
+          "text": "warm",
+          "start": 2.05,
+          "end": 2.51
+        },
+        {
+          "text": "cup",
+          "start": 2.51,
+          "end": 2.75
+        },
+        {
+          "text": "you",
+          "start": 2.75,
+          "end": 2.99
+        },
+        {
+          "text": "reach",
+          "start": 2.99,
+          "end": 3.25
+        },
+        {
+          "text": "for",
+          "start": 3.25,
+          "end": 3.87
+        }
+      ]
+    },
+    "b5": {
+      "duration": 5.55,
+      "words": [
+        {
+          "text": "Health",
+          "start": 0.15,
+          "end": 0.63
+        },
+        {
+          "text": "Fields",
+          "start": 0.15,
+          "end": 0.63
+        },
+        {
+          "text": "Organic",
+          "start": 0.63,
+          "end": 1.07
+        },
+        {
+          "text": "Tulsi",
+          "start": 1.07,
+          "end": 1.59
+        },
+        {
+          "text": "Green",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "text": "Tea",
+          "start": 1.77,
+          "end": 2.87
+        },
+        {
+          "text": "Certified",
+          "start": 2.87,
+          "end": 2.87
+        },
+        {
+          "text": "organic",
+          "start": 2.87,
+          "end": 3.37
+        },
+        {
+          "text": "since",
+          "start": 3.37,
+          "end": 3.91
+        },
+        {
+          "text": "2003",
+          "start": 3.91,
+          "end": 5.47
+        }
+      ]
+    },
+    "b6": {
+      "duration": 1.68,
+      "words": [
+        {
+          "text": "Available",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "text": "on",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "text": "healthfields",
+          "start": 0.32,
+          "end": 0.86
+        },
+        {
+          "text": "dot",
+          "start": 0.86,
+          "end": 1.66
+        },
+        {
+          "text": "in",
+          "start": 0.86,
+          "end": 1.66
+        }
+      ]
+    }
+  }
+}

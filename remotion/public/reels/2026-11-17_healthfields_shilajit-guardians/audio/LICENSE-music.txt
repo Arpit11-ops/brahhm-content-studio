@@ -1,0 +1,11 @@
+Track:    Epic Trailer
+Artist:   The_Mountain
+Source:   https://pixabay.com/music/build-up-scenes-epic-trailer-576568/
+CDN URL:  https://cdn.pixabay.com/audio/2026/07/29/audio_f672f7e324.mp3
+File:     epic-trailer.mp3 (115.1s, 3.7 MB)
+License:  Pixabay Content License (free for commercial use, no attribution required)
+          https://pixabay.com/service/license-summary/
+Downloaded: 2026-11-17, Puran: "add suitable music" (HF Shilajit "Chaar Pehredaar" myth reel)
+Selection: measured against An Epic Heroes (_musicdream_) and Cinematic Trailer (AtlasAudio).
+          Steady build from about -19 LUFS (0-12s) to about -10 LUFS by 40s and -8 LUFS by 60s, matching
+          the reel's quiet myth opening, the guardian escalation and the merge/jar peak.
