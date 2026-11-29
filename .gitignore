@@ -37,3 +37,7 @@ vendor/
 
 # Playwright MCP browser logs/snapshots
 .playwright-mcp/
+
+# Oversized reel masters kept on disk only (GitHub rejects files > 100 MB)
+*.mov
+research/prompts/assets/2026-10-23_greendipz_bc-vs-pm/reel_v2.mp4
